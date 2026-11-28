@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "Compare 40 AI tools that let PMs and designers change an existing web app, side by side: where the agent runs, live preview or pull request, and who ships.",
   date: "2026-10-28",
-  updated: "2026-11-28",
+  updated: "2026-11-29",
   author: "The Butterneck team",
   tags: ["comparison", "AI tools", "AI change requests", "product teams", "non-developers"],
   cover: {
@@ -246,7 +246,7 @@ The person who asks opens a link (or labels a Jira ticket and assigns it) and ch
 
 Check dates: prices and quotes were re-read on each tool's own pages on 29 October 2026, except Itera (see the note under the table). Hexby, Figma Make, Inspect, Vision, Remix, Lightsprint, Sparkles, Alloy and medit were checked on 30 October 2026; Builder.io, Netlify Agent Runners, Kosuke and PulseDev on 31 October 2026, and Netlify Agent Runners' pricing and agent list again on 19 November 2026; Revise on 6 November 2026; Productmind on 7 November 2026. PulseDev and ronda were checked again on 9 November 2026, and PulseDev, ronda, Productmind, Revyse and Vixentio were re-read on 11 November 2026; Frend on 22 November 2026; Modeinspect and Onlook on 24 November 2026; Soffi on 25 November 2026; medit again on 26 November 2026; Lightsprint and Productmind again on 27 November 2026. Prices and features change. Tell us if something here is out of date and we'll fix it.
 
-For a product manager who wants to try Claude Code without setting up the repo, see [Claude Code for product managers](/blog/claude-code-for-product-managers).
+For a product manager who wants to try Claude Code without setting up the repo, see [Claude Code for product managers](/blog/claude-code-for-product-managers). For how far a PM can go without engineering, and where a developer still decides, see [can product managers change the app without engineering?](/blog/let-product-managers-change-the-app-without-engineering)
 
 ## FAQ
 
