@@ -6,7 +6,7 @@ export const post: BlogPost = {
   seoTitle: "How to let non-engineers ship frontend changes as pull requests",
   description: "Let PMs and designers check a change on a live preview, then a developer opens the PR. Plus the GitHub setup: protected main, CODEOWNERS, required review.",
   date: "2026-11-03",
-  updated: "2026-11-27",
+  updated: "2026-11-30",
   author: "The Butterneck team",
   tags: ["pull requests", "non-developers", "answer", "designers"],
   cover: {
@@ -16,7 +16,7 @@ export const post: BlogPost = {
     height: 630,
   },
   body: `
-**Short answer:** have the non-engineer make and check the change on a live preview first, then let a developer turn the result into the pull request. The PR stays a code review step owned by someone who can read code. The non-engineer's job is to confirm the change looks and reads right before that PR exists.
+**Short answer:** have the non-engineer make and check the change on a live preview first, then let a developer turn the result into the pull request. The PR stays a code review step owned by someone who can read code. The non-engineer's job is to confirm the change looks and reads right before that PR exists. To make sure nothing reaches main without that review, protect the main branch, require an approving review, and add a CODEOWNERS file so the right developer is asked (details in the FAQ below).
 
 ## Why not let them open the PR directly?
 
