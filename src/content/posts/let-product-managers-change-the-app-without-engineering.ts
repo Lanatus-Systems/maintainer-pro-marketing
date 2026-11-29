@@ -6,7 +6,7 @@ export const post: BlogPost = {
   seoTitle: "Can product managers build apps without engineering?",
   description: "Yes, for small changes: a PM asks an AI coding agent on a live copy of the app and checks the result, and a developer decides what ships. Setup and cost.",
   date: "2026-11-03",
-  updated: "2026-11-27",
+  updated: "2026-11-29",
   author: "The Butterneck team",
   tags: ["product managers", "AI change requests", "answer", "AI app builder", "AI prototyping for product managers"],
   cover: {
@@ -60,7 +60,7 @@ Butterneck is one. A developer connects a computer where the app already runs, a
 
 ### Can product managers build apps without engineering or writing code?
 
-A new app, often yes: AI app builders can generate a prototype or an internal tool from a plain-language description, and many also host it. The product your customers already use is different. It has a codebase, tests and a release process, so the realistic version is the setup above: the PM describes the change and checks it on a live copy, the team's own coding agent edits the existing project, and a developer decides what ships. See [AI app builder or change the app you already have?](/blog/ai-app-builder-vs-changing-your-existing-app). If you are weighing Lovable for this, see [our comparison for teams with an existing app](/blog/lovable-alternative).
+A new app, often yes: AI app builders can generate a prototype or an internal tool from a plain-language description, and many also host it. The product your customers already use is different. It has a codebase, tests and a release process, so the realistic version is the setup above: the PM describes the change and checks it on a live copy, the team's own coding agent edits the existing project, and a developer decides what ships. An internal tool your developers already run from code works the same way; see [Can operations teams request changes to an internal admin tool?](/blog/ai-change-requests-for-product-teams#can-operations-teams-request-changes-to-an-internal-admin-tool). See [AI app builder or change the app you already have?](/blog/ai-app-builder-vs-changing-your-existing-app). If you are weighing Lovable for this, see [our comparison for teams with an existing app](/blog/lovable-alternative).
 
 ### Can product managers prototype in the real codebase instead of a mockup?
 
