@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "What AI change requests are, how product teams automate the request-to-preview handoff safely on a live copy, what guardrails to check, and a rollout plan.",
   date: "2026-10-27",
-  updated: "2026-11-27",
+  updated: "2026-11-29",
   author: "The Butterneck team",
   tags: ["AI change requests", "product teams", "human in the loop", "change request process", "AI automation for product teams", "AI change requests for support teams"],
   cover: {
@@ -178,6 +178,10 @@ Yes, for the small fixes behind repeat tickets: a confusing label, a missing hin
 ### Can marketing or growth teams request changes to our marketing site?
 
 Yes, if the site is code your developers run, for example a Next.js app in your repository. Butterneck works with a web app that the connected computer can start with a command and that serves pages on a local port, so a marketing site works the same way as the product: a product marketer or growth lead opens the share link, asks for the new headline or button label in the chat beside the live preview, and checks the result on screen, including at a phone-sized width. A developer still reviews the change and decides whether it ships; Butterneck doesn't commit, push, open a pull request, merge or deploy.
+
+### Can operations teams request changes to an internal admin tool?
+
+Yes, if the admin tool is a web app your developers already run from code. An internal admin screen works the same way as the product: an operations or support lead opens the share link, asks for a clearer column name, filter label or help text in the chat beside the live preview, and checks the result on screen. The preview shows whatever data the developer's copy of the app has, so use seed data and development keys there, not production data. Anything that touches permissions, billing, refunds or customer records stays with a developer, and a developer still reviews every change and decides whether it ships; Butterneck doesn't commit, push, open a pull request, merge or deploy.
 
 ### Is the AI allowed to deploy?
 
