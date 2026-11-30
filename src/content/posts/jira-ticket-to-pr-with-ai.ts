@@ -163,6 +163,10 @@ Some ticket-to-PR tools can be set to pause until a person approves the agent's 
 
 Add the label \`butterneck\` and assign the ticket to a teammate whose Jira account is mapped to a computer that has the project. Mapping each developer's Jira account to their computer is part of connecting Jira.
 
+### Who can start a run?
+
+A run starts only in a linked Jira project, when the ticket has the \`butterneck\` label and is assigned to a mapped user.
+
 ### Can a product owner start a change from a Jira ticket?
 
 Yes. The person who asks doesn't need to be a developer. A product owner, PM or designer writes the ticket as usual: where it is, what it says now, what it should say and what must stay the same. Then they add the label \`butterneck\` and assign the ticket to a teammate whose Jira account is mapped to a computer that has the project. When the AI is done, a short note and a link to the preview go back on the ticket, so the product owner can check the change on the running app and keep refining it in plain words. A developer then reads the diff and decides whether it ships. Butterneck never opens a pull request, merges or deploys.
@@ -170,6 +174,10 @@ Yes. The person who asks doesn't need to be a developer. A product owner, PM or 
 ### Does the AI read the ticket's comments and attachments?
 
 Yes. The ticket's title, description, latest comments and attached files become the request, so a screenshot on the ticket reaches the coding agent. Leave secrets and production data out of the ticket.
+
+### Does Butterneck read the ticket's acceptance criteria?
+
+Yes, if they are in the ticket's description or a comment. The request starts from the ticket's title and description, and the AI also gets the latest comments and attached files. A separate acceptance-criteria custom field is not read, so paste the criteria into the description. Write each one as something the person who asked can check on the live preview, such as "the button says Book a call on mobile and desktop". Butterneck doesn't turn them into a test checklist or mark them as passed. The person who asked checks the preview, and a developer reviews the change before anything ships.
 
 ### Which Jira tickets should you give an AI coding agent?
 
@@ -186,6 +194,10 @@ Not automatically. Jira Cloud is the only issue tracker Butterneck connects to t
 ### What happens if the ticket is edited later?
 
 Updating the same ticket does not open a second copy.
+
+### Can several tickets be worked on at once?
+
+Yes. Each ticket labelled \`butterneck\` opens its own copy, named after the ticket, and that copy's preview link goes back on the same ticket, so two tickets in progress don't share one staging site. Updating the same ticket later doesn't open a second copy. Copies count toward your plan; see [pricing](/pricing).
 
 ### Which AI coding agents does it use?
 
