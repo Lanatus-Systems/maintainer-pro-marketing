@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "Use your team's Claude Code or Cursor with no terminal or repo: ask on a live preview, the developer's agent edits, and a developer decides what ships.",
   date: "2026-10-28",
-  updated: "2026-11-25",
+  updated: "2026-11-30",
   author: "The Butterneck team",
   tags: ["Claude Code for product managers", "Cursor for PMs", "AI for product managers", "AI change requests", "product teams", "AI coding agent for product managers", "Claude Code for designers", "IDE for product managers"],
   cover: {
@@ -121,7 +121,7 @@ No. It edits files in the connected project and stops. A developer decides wheth
 
 ### Can product managers use Google Antigravity this way?
 
-Yes. Google's [Antigravity for product management](https://antigravity.google/use-cases/product-management/) page covers a PM running Antigravity themselves, for example to draft PRDs grounded in the codebase or put together prototypes. With Butterneck the PM doesn't open Antigravity at all: a developer connects a computer that has the project and the Antigravity CLI (\`agy\`) signed in, the PM types the change in a chat on a live preview of the existing app, and Antigravity makes the edit on that computer. The plan note above applies to Antigravity too. Butterneck does not commit, push or open a pull request, and a developer decides what ships.
+Yes. Google's [Antigravity for product management](https://antigravity.google/use-cases/product-management/) page covers a PM running Antigravity themselves, for example to draft PRDs grounded in the codebase or put together prototypes. Since 9 November 2026, the Antigravity app also has a Knowledge Work layout that hides Git branch pickers and inline code diffs and moves the terminal under Advanced Settings ([Google Antigravity blog](https://antigravity.google/blog/antigravity-for-knowledge-work/)). The PM still installs Antigravity and works directly in the project folders. With Butterneck the PM doesn't open Antigravity at all: a developer connects a computer that has the project and the Antigravity CLI (\`agy\`) signed in, the PM types the change in a chat on a live preview of the existing app, and Antigravity makes the edit on that computer. The plan note above applies to Antigravity too. Butterneck does not commit, push or open a pull request, and a developer decides what ships.
 
 ### Is there an AI coding agent for product managers that works on our existing codebase?
 
