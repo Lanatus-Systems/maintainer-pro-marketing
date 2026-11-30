@@ -6,7 +6,7 @@ import { PostBody } from "@/components/PostBody";
 import { formatDate, formatUpdatedDate, getPost, POSTS, postPath, readingMinutes } from "@/content/blog";
 import { brand, isAasaanWeb } from "@/lib/brand";
 import { postFaqJsonLd } from "@/lib/schema";
-import { appUrl, SITE_URL, siteUrl, X_HANDLE } from "@/lib/site";
+import { appUrl, SITE_URL, siteUrl, WALKTHROUGH_URL, X_HANDLE } from "@/lib/site";
 import { AasaanWebBlogPost, aasaanWebPostMeta } from "@/components/aasaanweb/AasaanWebBlog";
 import { AASAANWEB_BLOG_PREVIEW, AASAANWEB_ROUTABLE_POSTS } from "@/content/aasaanweb-blog";
 import { getAasaanWebPost } from "@/lib/aasaanweb-blog";
@@ -147,6 +147,22 @@ export default async function BlogPostPage({ params }: Params) {
               Try an example change on a sample shop, no account needed
             </a>{" "}
             before you connect a computer. Your own project still needs a connected computer; Starter is free.
+          </p>
+        )}
+        {/* Demo line, unless the post body already links the same booking page (no duplicate demo link). */}
+        {!isAasaanWeb && WALKTHROUGH_URL && !post.body.includes(WALKTHROUGH_URL) && (
+          <p className="landing-quiet landing-trial-note">
+            Prefer a guided look?{" "}
+            <a
+              href={WALKTHROUGH_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-ga-event="book_walkthrough_click"
+              data-ga-location="blog_post_cta"
+            >
+              Book a 30-minute demo
+            </a>
+            .
           </p>
         )}
       </aside>

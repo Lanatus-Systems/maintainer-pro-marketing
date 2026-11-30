@@ -6,7 +6,7 @@ import { brand, isAasaanWeb } from "@/lib/brand";
 import { breadcrumbJsonLd } from "@/lib/schema";
 import { DEFINITION } from "@/content/landing";
 import { pageMeta } from "@/lib/meta";
-import { siteUrl } from "@/lib/site";
+import { appUrl, siteUrl, WALKTHROUGH_URL } from "@/lib/site";
 import { AasaanWebBlogIndex, aasaanWebBlogIndexMeta } from "@/components/aasaanweb/AasaanWebBlog";
 
 const title = "Blog";
@@ -71,6 +71,33 @@ export default function BlogIndex() {
           </li>
         ))}
       </ul>
+      {/* Same CTA pair as /integrations/jira, plus the sample-shop note used in the blog-post CTA. */}
+      <aside className="blog-cta">
+        <h2>Try {brand.name} on your own project</h2>
+        <div className="landing-cta">
+          <a href={appUrl("/signup")} className="landing-btn primary" data-ga-location="blog_index">
+            Create a free workspace
+          </a>
+          {WALKTHROUGH_URL && (
+            <a
+              href={WALKTHROUGH_URL}
+              className="landing-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-ga-event="book_walkthrough_click"
+              data-ga-location="blog_index"
+            >
+              Book a walkthrough
+            </a>
+          )}
+        </div>
+        <p className="landing-quiet landing-trial-note">
+          <a href={appUrl("/trial")} data-ga-event="trial_click" data-ga-location="blog_index">
+            Try an example change on a sample shop, no account needed
+          </a>{" "}
+          before you connect a computer. Your own project still needs a connected computer; Starter is free.
+        </p>
+      </aside>
     </main>
   );
 }
