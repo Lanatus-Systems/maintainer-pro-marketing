@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "Need a Lovable alternative for an existing codebase? How Lovable and Butterneck differ: PMs ask on a live preview, a developer decides what ships.",
   date: "2026-11-05",
-  updated: "2026-11-25",
+  updated: "2026-11-30",
   author: "The Butterneck team",
   tags: ["Lovable alternative", "comparison", "AI app builder", "AI change requests", "product teams", "Lovable for existing codebase"],
   cover: {
@@ -21,15 +21,15 @@ If you want another app builder, a tool that starts a new app from a description
 
 If you're looking at Lovable and wondering whether an alternative fits your team better, this post compares Lovable and Butterneck. We make Butterneck, so we are not neutral. The two products mostly solve different problems, and for many teams Lovable is the better choice. We've tried to stick to what Lovable says publicly and to be clear about where each one fits.
 
-Everything about Lovable below comes from its public website, [lovable.dev](https://lovable.dev), and its [GitHub integration docs](https://docs.lovable.dev/integrations/github) and its [import guide](https://docs.lovable.dev/features/projects/import-project), as read on 18 November 2026. Lovable changes quickly, so check its site for current details.
+Everything about Lovable below comes from its public website, [lovable.dev](https://lovable.dev), its [Git sync overview](https://docs.lovable.dev/integrations/git-sync-overview), its [GitHub integration docs](https://docs.lovable.dev/integrations/github) and its [import guide](https://docs.lovable.dev/features/projects/import-project), as read on 18 November 2026 (home page and Git sync re-checked 29 November 2026). Lovable changes quickly, so check its site for current details.
 
-> **Lovable vs Butterneck, in short:** Lovable is an AI app builder: you describe what you want and it builds, hosts and runs the app, with optional two-way sync to a new GitHub repository. Butterneck is for teams whose app already exists: a PM asks for a change on a live preview of the running app, the coding agent a developer already uses edits the existing project on a developer's connected computer, Butterneck does not commit, push or open a pull request, and a developer decides what ships.
+> **Lovable vs Butterneck, in short:** Lovable is an AI app builder: you describe what you want and it builds, hosts and runs the app, with optional two-way sync to a new GitHub, GitLab or Bitbucket repository. Butterneck is for teams whose app already exists: a PM asks for a change on a live preview of the running app, the coding agent a developer already uses edits the existing project on a developer's connected computer, Butterneck does not commit, push or open a pull request, and a developer decides what ships.
 
 ## What Lovable says it does
 
-Lovable's home page says "If you can describe it, you can build it" and describes creating, running and managing "entire products and businesses from scratch". You describe what you want in plain language and Lovable builds it with you in real time. Lovable says it handles "hosting, SSL, and backend infrastructure", along with authentication, payments and integrations.
+Lovable's home page says "Build something Lovable" and offers to "Bring a new product, internal tool, or entire company to life." You describe what you want in plain language and Lovable builds it with you in real time. Lovable says it handles "hosting, SSL, and backend infrastructure", along with authentication, payments and integrations.
 
-On code, its GitHub docs say that "your project code is stored and managed inside the Lovable platform", and that you can export and two-way sync it with GitHub. A few details from those docs matter for teams with an existing codebase:
+On code, its GitHub docs say that "your project code is stored and managed inside the Lovable platform", and that you can export and two-way sync it with GitHub, GitLab or Bitbucket. A few details from those docs matter for teams with an existing codebase:
 
 - Git sync "always creates a new repository"; connecting a project to a repository that already exists isn't supported.
 - To start from code you already have, the docs say to download the repository as a ZIP and import it, which "copies the code into a new project". Lovable's import guide says it then rebuilds the app "on TanStack Start" and moves the database and the app's users to Lovable's built-in backend; passwords and sessions don't carry over.
@@ -41,7 +41,7 @@ On code, its GitHub docs say that "your project code is stored and managed insid
 - You're building a new product, prototype or internal tool.
 - You want hosting and backend infrastructure handled for you.
 - You don't have a developer computer that can run the project and stay on.
-- You're happy for the app's code to start and live in Lovable, synced to GitHub if you want.
+- You're happy for the app's code to start and live in Lovable, synced to GitHub, GitLab or Bitbucket if you want.
 
 ## Where Butterneck fits instead
 
@@ -63,7 +63,7 @@ Butterneck does not host your app, and it does not commit, push, open pull reque
 | Existing code | Import rebuilds the code as a new Lovable project (TanStack Start) and moves the database and users to Lovable's backend; Git sync creates a new repo | Works on the existing project on a developer's connected computer |
 | Who makes the edit | Lovable's AI | The developer's own Claude Code, Cursor or Antigravity |
 | Hosting | Lovable handles hosting, SSL and backend infrastructure | None; your team deploys as it already does |
-| Git | Two-way sync with a new GitHub repo; its GitHub app can open PRs | Edits files only; a developer commits and opens the PR |
+| Git | Two-way sync with a new GitHub, GitLab or Bitbucket repo; its GitHub app can open PRs | Edits files only; a developer commits and opens the PR |
 | Who decides what ships | Depends on your setup | A developer |
 
 **See it before you set anything up:** [try an example change on a sample shop](https://app.butterneck.com/trial) before connecting a computer. No account is needed. On your own project, the edit runs on a developer's connected computer, and a developer still decides what ships.
@@ -87,7 +87,7 @@ Yes, if the tool works on the code your team already runs instead of starting a 
 
 ### Can Lovable connect to a GitHub repository I already have?
 
-Not through Git sync, per Lovable's GitHub docs: Git sync always creates a new repository. The docs describe downloading an existing repository as a ZIP and importing it, which copies the code into a new Lovable project.
+Not through Git sync, per Lovable's GitHub docs: Git sync always creates a new repository. Its Git sync overview says the same for every provider: sync is "Export only", and "Lovable creates the repository when you first connect a project." The docs describe downloading an existing repository as a ZIP and importing it, which copies the code into a new Lovable project.
 
 ### Is Butterneck an AI app builder?
 
