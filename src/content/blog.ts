@@ -1,5 +1,4 @@
 import { post as pmNoEng } from "@/content/posts/let-product-managers-change-the-app-without-engineering";
-import { post as aiJira } from "@/content/posts/ai-change-requests-in-jira";
 import { post as nonEngPr } from "@/content/posts/how-non-engineers-can-ship-frontend-changes-as-pull-requests";
 import { post as adaptl } from "@/content/posts/adaptl-alternative";
 import { post as itera } from "@/content/posts/itera-alternative";
@@ -51,7 +50,7 @@ export type BlogPost = {
   body: string;
 };
 
-export const POSTS: BlogPost[] = [supportTeams, clickToComment, whoLetsNonEng, reporterChecks, lovableAlt, aiAppBuilder, agenticCoding, vibeTeams, adaptl, pmNoEng, aiJira, nonEngPr, toolsLandscape, previewBeforePr, pmPilot, changeRequestTemplate, claudeCodePms, clogless, aiPrsOwner, policyTemplate, pmsShipCode, itera, pms, jira, aicr, sandboxOnYourMachine, hitlArchitecture, humanInTheLoop, shareLocalApp].sort((a, b) =>
+export const POSTS: BlogPost[] = [supportTeams, clickToComment, whoLetsNonEng, reporterChecks, lovableAlt, aiAppBuilder, agenticCoding, vibeTeams, adaptl, pmNoEng, nonEngPr, toolsLandscape, previewBeforePr, pmPilot, changeRequestTemplate, claudeCodePms, clogless, aiPrsOwner, policyTemplate, pmsShipCode, itera, pms, jira, aicr, sandboxOnYourMachine, hitlArchitecture, humanInTheLoop, shareLocalApp].sort((a, b) =>
   b.date.localeCompare(a.date)
 );
 

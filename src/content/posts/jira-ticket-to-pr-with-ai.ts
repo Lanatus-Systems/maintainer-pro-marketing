@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "AI change requests from a Jira ticket: a label starts the work, the requester checks a live preview, and a developer decides whether to open the PR.",
   date: "2026-10-27",
-  updated: "2026-11-28",
+  updated: "2026-11-30",
   author: "The Butterneck team",
   tags: ["Jira ticket to pull request", "Jira to PR with AI", "Jira AI automation", "AI coding agents", "code review", "link Jira ticket to PR", "Jira tickets for AI agents"],
   cover: {
@@ -74,7 +74,7 @@ The coding agent runs on the assignee's computer, in that copy's folder, using t
 
 ### The preview goes back on the ticket
 
-When the AI is done, a short note and a link to the preview are posted back to the Jira ticket. The full conversation stays on the live copy, where anyone allowed can keep refining in chat. Updating the same ticket later does not open a second copy.
+When the AI is done, a short note and a link to the preview are posted back to the Jira ticket. The full conversation stays on the live copy, where anyone allowed can keep refining in chat. Updating the same ticket later does not open a second copy. The ticket stays the record; the preview is where the change gets checked.
 
 You can also paste a ticket number into an existing chat to load that ticket.
 
@@ -116,7 +116,8 @@ The agent reads the title, description, latest comments, and attachments. Ticket
 - Name the page or screen: "Checkout, step 2".
 - Say what is there now and what it should be: "Button says Continue. Should say Review order."
 - Attach a screenshot when the location is not obvious.
-- Keep one change per ticket. Small tickets give small, reviewable diffs.
+- Write the ticket so a new teammate could act on it.
+- Keep one change per ticket. One ticket starts one run. Small tickets give small, reviewable diffs.
 - Leave out anything that needs secrets or production data.
 
 For a copy-ready version, put the five-line template from [how to write a change request for an AI coding agent](/blog/how-to-write-a-change-request-for-ai) in the ticket description.
@@ -127,6 +128,7 @@ For the full picture of folders, the ignore list and what leaves the machine, re
 
 - The agent works only in the folder tied to the copy.
 - \`.env\` files and team-defined globs are on an ignore list given to the agent as an instruction. It is not a hard sandbox, so keep production secrets off the bridge machine.
+- Use a dedicated dev machine for the connected computer, with no production secrets.
 - The coding CLI sends prompts and code context to its own AI provider, under your agreement with that provider.
 - Chat messages and preview traffic pass through Butterneck's server.
 - Every turn takes a baseline first, so a stopped turn usually rolls its file changes back. If the rollback can't be completed, for example because a changed file was too large to snapshot, the chat says so.

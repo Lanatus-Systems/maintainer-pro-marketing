@@ -43,7 +43,7 @@ A developer connects a computer that already has the project. The running app ge
 
 The support lead checks the wording on the running screen: the exact text, the spacing around it, and a phone-sized width, and that nothing else on the page moved. If it's off, they ask again on the same request. When it's right, they say so in writing where they asked. A developer then reads the diff and decides what ships. Butterneck never commits, pushes, opens a pull request, merges or deploys.
 
-The same request can start from Jira. Add the label \`butterneck\` and assign the ticket to a teammate whose Jira account is mapped to a computer that has the project. The ticket becomes the request, and a preview link is posted back when the AI is done. If the assignee isn't mapped, nothing starts. Details are in [AI change requests in Jira](/blog/ai-change-requests-in-jira) and on the [Jira integration](/integrations/jira).
+The same request can start from Jira. Add the label \`butterneck\` and assign the ticket to a teammate whose Jira account is mapped to a computer that has the project. The ticket becomes the request, and a preview link is posted back when the AI is done. If the assignee isn't mapped, nothing starts. Details are in [from a Jira ticket to a reviewable change](/blog/jira-ticket-to-pr-with-ai) and on the [Jira integration](/integrations/jira).
 
 ## Let the reporter check the fix
 

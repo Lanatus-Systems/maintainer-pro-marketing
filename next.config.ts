@@ -112,6 +112,16 @@ const nextConfig: NextConfig = {
         statusCode: 301,
       },
       {
+        source: "/blog/ai-change-requests-in-jira",
+        destination: "/blog/jira-ticket-to-pr-with-ai",
+        statusCode: 301,
+      },
+      {
+        source: "/blogs/ai-change-requests-in-jira",
+        destination: "/blog/jira-ticket-to-pr-with-ai",
+        statusCode: 301,
+      },
+      {
         source: "/blog/looking-for-an-affordable-clickup-alternative",
         destination: "/blog",
         statusCode: 301,
