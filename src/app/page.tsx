@@ -104,18 +104,20 @@ export default function HomePage() {
 
       <ToolMarquee label="The AI coding agent the developer already uses, and Jira Cloud" items={TOOLS} />
 
-      <section id="demo" className="landing-section landing-demo" aria-labelledby="demo-heading">
+      <section className="landing-section landing-demo" aria-labelledby="demo-heading">
         <h2 id="demo-heading">See a request go from chat to preview</h2>
         <p className="landing-section-lead">
           A request typed on the live copy, the AI editing the project, and the updated preview.
         </p>
-        <DemoVideo
-          src="/media/hero-demo-vo.mp4"
-          poster="/media/hero-demo-poster.webp"
-          width={1920}
-          height={1080}
-          label="Butterneck demo: a change request typed on a live preview and the AI updating the app"
-        />
+        <div id="demo" className="landing-demo-anchor">
+          <DemoVideo
+            src="/media/hero-demo-vo.mp4"
+            poster="/media/hero-demo-poster.webp"
+            width={1920}
+            height={1080}
+            label="Butterneck demo: a change request typed on a live preview and the AI updating the app"
+          />
+        </div>
         <div className="landing-cta">
           <a href={appUrl("/signup")} className="landing-btn primary" data-ga-location="home_demo">
             Create a free workspace

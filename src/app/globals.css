@@ -1236,6 +1236,17 @@ h3 {
   background: #000;
   aspect-ratio: 16 / 9;
 }
+
+/* Homepage #demo sits on a stable wrapper around the video, not the video
+   itself: the video gets a 22px .bn-reveal translate that would make in-page
+   clicks overshoot once .bn-in removes it. html already has scroll-padding-top
+   5.25rem (84px). The sticky header is ~62px, so a small negative scroll-margin
+   leaves a 12–16px gap under the header instead of stacking with the section's
+   5.5rem scroll-margin (which previously left a ~110px gap and showed the
+   previous block). */
+.landing-demo-anchor {
+  scroll-margin-top: -10px;
+}
 .landing-demo .landing-cta { justify-content: center; }
 
 /* Trial link under CTAs (try a request before connecting a computer) */
