@@ -165,7 +165,7 @@ A change request asks to alter something that already exists and works: a label,
 
 ### Do requesters need technical skills?
 
-No. They use a share link in a browser, or a Jira label.
+No. They use a share link in a browser, or a Jira label. For what a product manager can and can't do without engineering, see [can product managers change the app without engineering?](/blog/let-product-managers-change-the-app-without-engineering).
 
 ### How should a non-technical stakeholder review an AI-generated UI change?
 
