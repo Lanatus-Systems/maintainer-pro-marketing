@@ -173,7 +173,7 @@ On the running app, not in the code. Open the changed screen on the live preview
 
 ### Can support teams use AI change requests to fix confusing labels and error messages?
 
-Yes, for the small fixes behind repeat tickets: a confusing label, a missing hint on a form, an unclear error message. The support lead opens the share link, types the change in the chat beside the live preview (a customer's screenshot can be attached), and checks the result on screen. A developer still reviews it and decides whether it ships. Keep anything that touches billing, refunds, permissions or customer data with a developer. When the ticket is a bug report, let the person who reported it check the fix on the preview before a developer ships it; see [let the reporter check the fix before it ships](/blog/reporter-checks-the-fix).
+Yes, for the small fixes behind repeat tickets: a confusing label, a missing hint on a form, an unclear error message. The support lead opens the share link, types the change in the chat beside the live preview (a customer's screenshot can be attached), and checks the result on screen. A developer still reviews it and decides whether it ships. Keep anything that touches billing, refunds, permissions or customer data with a developer. For which tickets are really product wording, and how a support lead writes the request, see [AI change requests for support teams](/blog/ai-change-requests-for-support-teams). When the ticket is a bug report, let the person who reported it check the fix on the preview before a developer ships it; see [let the reporter check the fix before it ships](/blog/reporter-checks-the-fix).
 
 ### Can marketing or growth teams request changes to our marketing site?
 
