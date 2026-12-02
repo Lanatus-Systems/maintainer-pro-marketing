@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "A five-line AI change request template: how PMs and designers can prompt an AI coding agent to change an existing app, and what to leave to a developer.",
   date: "2026-10-28",
-  updated: "2026-12-01",
+  updated: "2026-12-02",
   author: "The Butterneck team",
   tags: ["AI change request template", "change requests", "AI for product managers", "AI change requests", "product teams"],
   cover: {
@@ -155,6 +155,10 @@ Say what must stay the same on the Keep line, and say how far the change goes: "
 ### Can I use the same template in a Jira ticket?
 
 Yes. With Butterneck's Jira integration, the ticket's title, description, latest comments and attached files become the request, so put the five lines in the description.
+
+### Can I use this template for a UI change request to a developer?
+
+Yes. The five lines are what any reviewer needs, whether a developer or a coding agent reads them: where the change is, what it says or does now, what you want instead, what must stay the same, and how you'll check it. Quoting the exact text helps a developer find it in the code, just as it helps the agent. For changes that should start with a developer, such as sign-in, billing or data, put the same five lines in the ticket. See [What to leave to a developer](#what-to-leave-to-a-developer).
 
 ### How do I ask for a change to translated text?
 
