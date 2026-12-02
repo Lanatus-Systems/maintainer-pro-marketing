@@ -49,6 +49,8 @@ export const legalPages = {
           "On butterneck.com, including the blog, Google Analytics uses cookies to count visits and see which pages people read. It does not run inside the app or on share previews.",
           "Separately, our servers send Google Analytics a few product events: sign-up, workspace created, first change request, trial started, and paid. We use them to measure how many people go from sign-up to a paid plan. These events carry an anonymous ID and the event name, not the content of your change requests or any of your code.",
           "If you try the sample shop without an account, we keep a visitor record tied to a cookie in your browser: your IP address, the country it maps to, your browser and language, your time zone and window size, the page that sent you and the link you opened. If you then create an account, we link that record to it.",
+          "When you create an account, we keep where your first visit came from: the page that sent you, the link you opened and any campaign tags on it. A cookie in your browser holds this for up to 90 days so it is still there when you sign up.",
+          "If we send you an email with a link to Butterneck, we keep your email address with that link. If you open it, we connect your visit, and any account you then create, to that email address.",
         ],
       },
       {
