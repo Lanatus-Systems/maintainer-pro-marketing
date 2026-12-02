@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "AI pull requests wait longer to be picked up than unassisted ones. 2026 figures from LinearB, CircleCI, DX and CMU/Stanford, and what an owner changes.",
   date: "2026-10-27",
-  updated: "2026-11-25",
+  updated: "2026-12-02",
   author: "The Butterneck team",
   tags: [
     "AI code review bottleneck",
@@ -181,6 +181,10 @@ AI coding agents now open pull requests faster than people can review them, so t
 ### How can teams reduce the AI PR review bottleneck?
 
 Give every AI PR a named human owner, keep AI changes small, sort changes into review lanes by risk, and have the person who asked check the result before a developer reviews it. Our [policy template for AI change requests](/blog/ai-change-request-policy-template) includes a review-tier table you can adapt.
+
+### What if one tech lead has to review every AI pull request?
+
+Then that one person's review queue sets the pace for the whole team. Sort changes into review lanes so the lead reads only the risky ones: a small, low-risk change (copy, a label, a color) takes a light path, most changes get a standard developer review, and anything touching auth, billing, data or infrastructure gets the lead's deep review. If a PM or designer asked for the change, have them check it running first, so the "that's not what I meant" round happens before review, not during it. Our [policy template for AI change requests](/blog/ai-change-request-policy-template) has a review-tier table you can adapt.
 
 ### Who should own an AI-generated pull request?
 
