@@ -43,7 +43,7 @@ A consultancy saw the same thing on its own website. At Mechanical Rock, a small
 
 Paper cuts also lose every prioritisation call. Next to a feature or a bug, "rename this button" never looks urgent, so it waits behind work that does. Nobody decided the fix wasn't worth doing. It was just never worth a developer's context switch. That is the gap [AI change requests for product teams](/blog/ai-change-requests-for-product-teams) are meant to close: the person who spotted the problem asks for it directly, and a developer only steps in to decide.
 
-There is a second wait after the ticket is written. Small fixes join the same review queue as larger AI-written pull requests, and that review bottleneck is why a typo can still sit for days. We collected the 2026 figures in [The AI PR review bottleneck](/blog/ai-prs-need-an-owner).
+There is a second wait after the ticket is written. We collected the 2026 figures in [The AI PR review bottleneck](/blog/ai-prs-need-an-owner).
 
 ## What "without waiting on engineering" should mean
 
