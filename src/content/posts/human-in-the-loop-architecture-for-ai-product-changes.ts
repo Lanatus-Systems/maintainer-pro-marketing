@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "A human-in-the-loop architecture for AI coding agents: the requester checks a live preview, a developer reviews and ships, and Butterneck opens no PRs.",
   date: "2026-10-27",
-  updated: "2026-11-21",
+  updated: "2026-12-04",
   author: "The Butterneck team",
   tags: ["human in the loop", "AI coding agents", "software architecture", "product management", "AI safety", "human in the loop AI governance"],
   cover: {
@@ -99,6 +99,8 @@ The folder isolation and undo pieces of this architecture are described in [how 
 ## "Isn't the human the bottleneck now?"
 
 The developer's job changes from "find, edit, send link, wait, repeat" to "look, decide". That's the trade. The expensive loop moves to the agent and the requester, who iterate on the preview until it's right. The developer sees it once, at the end.
+
+The aim is to keep the human decision, not to turn the developer into the review bottleneck. For the data on AI pull requests waiting to be picked up, see [The AI PR review bottleneck](/blog/ai-prs-need-an-owner).
 
 Teams that want ticket-to-merge automation exist, and there are tools for them. This design is for teams where the person asking can't review code and someone still owns what ships.
 

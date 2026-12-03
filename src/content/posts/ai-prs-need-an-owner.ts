@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "AI pull requests wait longer to be picked up than unassisted ones. 2026 figures from LinearB, CircleCI, DX and CMU/Stanford, and what an owner changes.",
   date: "2026-10-27",
-  updated: "2026-12-02",
+  updated: "2026-12-04",
   author: "The Butterneck team",
   tags: [
     "AI code review bottleneck",
@@ -176,7 +176,7 @@ More detail in [how Butterneck runs an AI coding agent in a sandbox on your mach
 
 ### What is the AI PR review bottleneck?
 
-AI coding agents now open pull requests faster than people can review them, so the slow step has moved from writing code to reviewing and merging it. In LinearB's 2026 benchmarks, AI PRs merged within 30 days 32.7% of the time, against 84.4% for manual PRs.
+AI coding agents now open pull requests faster than people can review them, so the slow step has moved from writing code to reviewing and merging it. That AI review bottleneck is a queue: the work waits on a person, not on the agent. In LinearB's 2026 benchmarks, AI PRs merged within 30 days 32.7% of the time, against 84.4% for manual PRs.
 
 ### How can teams reduce the AI PR review bottleneck?
 
