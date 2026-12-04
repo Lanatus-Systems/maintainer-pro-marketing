@@ -9,6 +9,7 @@ import {
   faqPageJsonLd,
   organizationJsonLd,
   softwareApplicationJsonLd,
+  webPageJsonLd,
 } from "@/lib/schema";
 import { siteUrl, WALKTHROUGH_URL } from "@/lib/site";
 
@@ -81,7 +82,22 @@ export default function PricingPage() {
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@graph": [organizationJsonLd(), softwareApplicationJsonLd()],
+          "@graph": [
+            organizationJsonLd(),
+            softwareApplicationJsonLd(),
+            // datePublished: first ship of /pricing in 93847ef0ec151c4251cd928613b8cff19319b106 (2026-10-27).
+            // dateModified: last visible pricing copy in 5dc3b0592f5034f830cb2282b5532464964ba12e
+            // (2026-11-24), "Starter and Pro: 1 connected computer per user." on PricingSection
+            // (rendered on this page). Title/meta in 276bd4884b6a7c9cda086b5c93c09600adb657b5
+            // (author 2026-11-04 IST) is earlier.
+            webPageJsonLd({
+              name: `Pricing for AI change requests: free Starter, Pro $${usd}`,
+              description: `AI change requests for product teams: Starter free for 1 developer + 1 requester; Pro $${usd}/person/month with a one-month trial. AI runs on your own coding agent plan.`,
+              path: "/pricing",
+              datePublished: "2026-10-27",
+              dateModified: "2026-11-24",
+            }),
+          ],
         }}
       />
       <JsonLd
