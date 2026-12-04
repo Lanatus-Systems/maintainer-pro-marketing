@@ -10,7 +10,7 @@ import {
   SAASHUB_URL,
   UNEED_URL,
   X_URL,
-  YOUTUBE_URL, SITE_DESCRIPTION, SITE_URL, SUPPORT_EMAIL } from "@/lib/site";
+  YOUTUBE_URL, SITE_DESCRIPTION, SITE_TITLE, SITE_URL, SUPPORT_EMAIL } from "@/lib/site";
 
 /** The Organization node shared by the home page graph and the product pages. */
 export function organizationJsonLd() {
@@ -96,6 +96,17 @@ export function homeJsonLd() {
         publisher: { "@id": `${SITE_URL}/#organization` },
       },
       softwareApplicationJsonLd(),
+      // datePublished: first ship of / in 1e93245428d0e567600897af922c546c665eba67 (2026-10-27).
+      // dateModified: last page-specific visible change in 39fbcc9fd41be26e07021a7c81a3b8f9a7281ede
+      // (2026-12-01, #demo anchor on the homepage). Shared Organization/SoftwareApplication
+      // alternateName (K-482, 2026-12-02) is not a page content change.
+      webPageJsonLd({
+        name: SITE_TITLE,
+        description: SITE_DESCRIPTION,
+        path: "/",
+        datePublished: "2026-10-27",
+        dateModified: "2026-12-01",
+      }),
       faqPageJsonLd(FAQS, `${SITE_URL}/`),
       {
         "@type": "VideoObject",
@@ -162,7 +173,13 @@ export function postFaqJsonLd(body: string, url: string) {
 }
 
 /** WebPage node for a product page, about the site's SoftwareApplication (#software, defined on the home page). */
-export function webPageJsonLd(opts: { name: string; description: string; path: string }) {
+export function webPageJsonLd(opts: {
+  name: string;
+  description: string;
+  path: string;
+  datePublished?: string;
+  dateModified?: string;
+}) {
   const url = `${SITE_URL}${opts.path}`;
   return {
     "@type": "WebPage",
@@ -174,6 +191,8 @@ export function webPageJsonLd(opts: { name: string; description: string; path: s
     isPartOf: { "@id": `${SITE_URL}/#website` },
     about: { "@id": `${SITE_URL}/#software` },
     publisher: { "@id": `${SITE_URL}/#organization` },
+    ...(opts.datePublished ? { datePublished: opts.datePublished } : {}),
+    ...(opts.dateModified ? { dateModified: opts.dateModified } : {}),
   };
 }
 

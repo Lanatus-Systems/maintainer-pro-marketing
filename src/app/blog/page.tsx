@@ -33,11 +33,16 @@ export default function BlogIndex() {
           "@type": "Blog",
           name: `${brand.name} blog`,
           url: siteUrl("/blog"),
+          // datePublished: first ship of /blog in 3b1ca9a79677a8ab92f1b9430fc8cc6e618d4cb5 (2026-10-27).
+          datePublished: "2026-10-27",
+          // dateModified: newest post.updated ?? post.date in this index (same rule as article pages).
+          dateModified: POSTS.map((p) => p.updated ?? p.date).sort().at(-1),
           blogPost: POSTS.map((p) => ({
             "@type": "BlogPosting",
             headline: p.title,
             url: siteUrl(postPath(p.slug)),
             datePublished: p.date,
+            dateModified: p.updated ?? p.date,
           })),
         }}
       />
