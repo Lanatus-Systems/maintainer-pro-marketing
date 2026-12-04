@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "AI change requests with a live preview before anyone opens a pull request: what the PM checks, who decides, and how it differs from PR previews.",
   date: "2026-10-28",
-  updated: "2026-11-30",
+  updated: "2026-12-04",
   author: "The Butterneck team",
   tags: ["live preview", "preview environment for stakeholders", "PR preview alternative", "stakeholder review", "product teams", "Vercel preview deployments", "stakeholder sign-off", "design QA", "ephemeral preview environments"],
   cover: {
@@ -186,6 +186,10 @@ The exact change on the screen it was asked from, the wording, empty, loading an
 ### Which small UI changes suit a live preview before the PR?
 
 Changes the person who asked can judge by looking at the screen: copy, labels and button text, empty states and error messages, spacing and layout within the existing design system, and small visual fixes such as a wrong color or a broken link. Sign-in, permissions, billing, data models and anything security-related should start with an engineer, because they can look right on a preview and still be wrong. A change to a shared component or style also needs a developer to read the diff, since other screens use it. Our [AI change request policy template](/blog/ai-change-request-policy-template) has the full lists of what to ask for directly and what to keep with an engineer, and [who lets non-engineers ship](/blog/who-lets-non-engineers-ship) covers security and shared components.
+
+### Does the preview work when the change touches the API as well as the page?
+
+Yes, if the API is part of the project on the connected computer. A copy can have more than one project folder attached, for example the web app and the API it calls, and the bridge starts each app in its own folder. The share link opens the app the person who asked sees, and the coding agent can work across all the attached folders in one request. Use seed data and development keys in that environment, not production data. Data models, migrations and anything that deletes data still start with an engineer, as the [AI change request policy template](/blog/ai-change-request-policy-template) sets out. Butterneck does not commit, push or open a pull request, so a developer reviews the change in each repository. The setup is in [Human-in-the-loop architecture for AI product changes](/blog/human-in-the-loop-architecture-for-ai-product-changes).
 
 ### Who decides whether the change ships?
 
