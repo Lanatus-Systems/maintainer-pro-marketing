@@ -3,9 +3,9 @@ import type { BlogPost } from "@/content/blog";
 export const post: BlogPost = {
   slug: "ai-prs-need-an-owner",
   title: "The AI PR review bottleneck: why AI pull requests need an owner (2026 data)",
-  seoTitle: "Why AI pull requests wait longer, and who should own them",
+  seoTitle: "AI PR review bottleneck: AI PRs wait 5.3x longer for review",
   description:
-    "AI pull requests wait longer to be picked up than unassisted ones. 2026 figures from LinearB, CircleCI, DX and CMU/Stanford, and what an owner changes.",
+    "LinearB 2026: AI PRs merge 32.7% of the time vs 84.4% for manual ones, and agentic PRs wait 5.3x longer for pickup. What a named owner changes.",
   date: "2026-10-27",
   updated: "2026-12-04",
   author: "The Butterneck team",
