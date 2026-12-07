@@ -188,7 +188,7 @@ Then that one person's review queue sets the pace for the whole team. Sort chang
 
 ### Who should own an AI-generated pull request?
 
-A named person on your team, not the agent or a bot account. Make it the developer who started the agent's task or the one who will merge the change, and put their name on the PR. LinearB's 2026 report links part of the AI merge gap to AI PRs lacking "a natural human owner", and in a [2026 survey of 239 practitioners](https://arxiv.org/abs/2610.11179), 41.8% said they require evidence that a known human will maintain the code. In Butterneck there is no bot PR: the developer who checked the preview commits the change as their own work and decides whether to open a PR.
+A named person on your team, not the agent or a bot account. Make it the developer who started the agent's task or the one who will merge the change, and put their name on the PR. LinearB's 2026 report links part of the AI merge gap to AI PRs lacking "a natural human owner", and in a [2026 survey of 239 practitioners](https://arxiv.org/abs/2610.11179), 41.8% said they require evidence that a known human will maintain the code. In Butterneck there is no bot PR: the developer who checked the preview commits the change as their own work and decides whether to open a PR. If a product manager or designer asked for the change, see [who should review a pull request that a PM or designer made with AI](/blog/how-non-engineers-can-ship-frontend-changes-as-pull-requests).
 
 ### Should an AI coding agent merge its own pull request?
 
