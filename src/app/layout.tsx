@@ -36,9 +36,6 @@ const butterneckMetadata: Metadata = {
   publisher: "Lanatus Systems LLP",
   category: "technology",
   robots: { index: true, follow: true },
-  alternates: {
-    types: { "application/rss+xml": [{ url: "/blog/rss.xml", title: `${brand.name} blog` }] },
-  },
   openGraph: SITE_OPEN_GRAPH,
   twitter: {
     card: "summary_large_image",
@@ -87,6 +84,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       ) : (
       <body>
         <ButterneckTheme />
+        {/* RSS discovery on every Butterneck page. A layout `alternates.types` entry is dropped on pages
+            that set `alternates: { canonical }`, so the link tag is rendered here instead. */}
+        <link
+          rel="alternate"
+          type="application/rss+xml"
+          title={`${brand.name} blog`}
+          href="/blog/rss.xml"
+        />
         <a className="skip-link" href="#content">
           Skip to content
         </a>
