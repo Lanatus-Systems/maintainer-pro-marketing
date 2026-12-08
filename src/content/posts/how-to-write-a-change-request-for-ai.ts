@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "A five-line AI change request template: how PMs and designers can prompt an AI coding agent to change an existing app, and what to leave to a developer.",
   date: "2026-10-28",
-  updated: "2026-11-26",
+  updated: "2026-12-02",
   author: "The Butterneck team",
   tags: ["AI change request template", "change requests", "AI for product managers", "AI change requests", "product teams"],
   cover: {
@@ -148,9 +148,17 @@ Yes, if you can see it on a screen you can open in the preview: a broken link, a
 
 Say exactly what is wrong in your next message. In Butterneck, a turn can also be stopped, and its file changes are usually rolled back. Nothing goes live until a developer publishes it.
 
+### How do I stop the AI from changing other parts of the app?
+
+Say what must stay the same on the Keep line, and say how far the change goes: "only on the pricing page" or "everywhere this appears". Send one change per message. Then check the whole page on the preview, not just the part you asked about, including mobile width. A developer still checks that the diff touches only what the request needed before anything ships. More in [why the Keep line matters](#why-the-keep-line-matters).
+
 ### Can I use the same template in a Jira ticket?
 
 Yes. With Butterneck's Jira integration, the ticket's title, description, latest comments and attached files become the request, so put the five lines in the description.
+
+### Can I use this template for a UI change request to a developer?
+
+Yes. The five lines are what any reviewer needs, whether a developer or a coding agent reads them: where the change is, what it says or does now, what you want instead, what must stay the same, and how you'll check it. Quoting the exact text helps a developer find it in the code, just as it helps the agent. For changes that should start with a developer, such as sign-in, billing or data, put the same five lines in the ticket. See [What to leave to a developer](#what-to-leave-to-a-developer).
 
 ### How do I ask for a change to translated text?
 

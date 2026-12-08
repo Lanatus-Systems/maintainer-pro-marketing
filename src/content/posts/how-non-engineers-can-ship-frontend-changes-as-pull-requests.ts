@@ -3,10 +3,10 @@ import type { BlogPost } from "@/content/blog";
 export const post: BlogPost = {
   slug: "how-non-engineers-can-ship-frontend-changes-as-pull-requests",
   title: "How can non-engineers ship frontend changes as pull requests?",
-  seoTitle: "How to let non-engineers ship frontend changes as pull requests",
-  description: "Let PMs and designers check a change on a live preview, then a developer opens the PR. Plus the GitHub setup: protected main, CODEOWNERS, required review.",
+  seoTitle: "How non-engineers ship frontend changes as PRs",
+  description: "Letting non-engineers open frontend PRs: protect main, require a review, add CODEOWNERS. Or have them check a live preview first, then a developer opens it.",
   date: "2026-11-03",
-  updated: "2026-11-30",
+  updated: "2026-12-07",
   author: "The Butterneck team",
   tags: ["pull requests", "non-developers", "answer", "designers"],
   cover: {

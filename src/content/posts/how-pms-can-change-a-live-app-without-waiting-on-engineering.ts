@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "AI change requests for product managers: ask for small UI changes on a live preview without waiting for engineers. A developer still decides what ships.",
   date: "2026-10-27",
-  updated: "2026-11-30",
+  updated: "2026-12-04",
   author: "The Butterneck team",
   tags: ["product managers", "let PMs change a live app", "small changes backlog", "AI coding agents", "workflow", "UI papercuts", "no local dev setup"],
   cover: {
@@ -42,6 +42,8 @@ One designer counted it. At Fig, Qinglan Zheng found "more than 10 small improve
 A consultancy saw the same thing on its own website. At Mechanical Rock, a small website change used to start with someone in marketing spotting a wrong label and mentioning it in Slack; it went on a list, and a week later someone remembered. "The fix itself took ten minutes. The waiting took the rest." Their answer was a Slack bot that files a GitHub issue and has a coding agent open a pull request, which an engineer reviews before anything merges. ([From Slack Message to Pull Request: Agentic Delivery Is a Guardrails Problem](https://www.mechanicalrock.io/blog/slack-message-to-pull-request-agentic-delivery-guardrails), Dik Rana, Mechanical Rock, November 2026)
 
 Paper cuts also lose every prioritisation call. Next to a feature or a bug, "rename this button" never looks urgent, so it waits behind work that does. Nobody decided the fix wasn't worth doing. It was just never worth a developer's context switch. That is the gap [AI change requests for product teams](/blog/ai-change-requests-for-product-teams) are meant to close: the person who spotted the problem asks for it directly, and a developer only steps in to decide.
+
+There is a second wait after the ticket is written. We collected the 2026 figures in [The AI PR review bottleneck](/blog/ai-prs-need-an-owner).
 
 ## What "without waiting on engineering" should mean
 

@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "How Atlassian, Nash, Fieldguide and Carcará let non-engineers ship with engineers involved, from their own posts, and how a live preview keeps that split.",
   date: "2026-11-18",
-  updated: "2026-11-27",
+  updated: "2026-12-04",
   author: "The Butterneck team",
   tags: ["product teams", "AI change requests", "live preview", "code review", "human in the loop", "case studies"],
   cover: {
@@ -50,6 +50,8 @@ Nash, a deliveries company, built an in-house agent that support, customer-succe
 Once "anyone can ship", Nash found that "the bottleneck moves to review, particularly plan review". The agent "does its best work when the person asking knows what “done” looks like".
 
 Two things to keep straight. It is Nash's in-house agent that opens those pull requests, not Butterneck. And the review is still a human step: someone signs off before the change is treated as done.
+
+That review bottleneck is the same pattern the 2026 data describes for AI pull requests: the change is written, then it waits. See [The AI PR review bottleneck](/blog/ai-prs-need-an-owner).
 
 ## Fieldguide: designers check a preview, then an engineer reviews
 
