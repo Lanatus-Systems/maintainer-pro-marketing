@@ -30,10 +30,10 @@ export const EXAMPLES = [
 export const STEPS = [
   {
     n: "01",
-    title: "Connect the product",
+    title: "Try a change, then connect your product",
     lines: [
-      "Create a workspace.",
-      "A developer installs a small connector on a computer that already has the project. That computer needs Node.js 22 or newer, and a coding assistant already signed in: Cursor, Claude Code, or Antigravity (team, enterprise or API plans recommended).",
+      "Try an example change on the sample shop. No account is required, and nothing is published.",
+      "When you want this on your own product, create a workspace. A developer installs a small connector on a computer that already has the project. That computer needs Node.js 22 or newer, and a coding assistant already signed in: Cursor, Claude Code, or Antigravity (team, enterprise or API plans recommended).",
       "They point it at the project and start the app. Everyone else then opens a live copy.",
     ],
   },

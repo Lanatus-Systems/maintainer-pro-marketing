@@ -58,16 +58,16 @@ export default function HomePage() {
           </p>
           <p className="landing-quiet landing-definition">{DEFINITION}</p>
           <div className="landing-cta">
-            <a href={appUrl("/signup")} className="landing-btn primary" data-ga-location="home_hero">
-              Create a free workspace
-            </a>
             <a
               href={appUrl("/trial")}
-              className="landing-btn"
+              className="landing-btn primary"
               data-ga-event="trial_click"
               data-ga-location="home_hero"
             >
               Try an example change
+            </a>
+            <a href={appUrl("/signup")} className="landing-btn" data-ga-location="home_hero">
+              Create a free workspace
             </a>
             {WALKTHROUGH_URL && (
               <a
@@ -212,7 +212,7 @@ export default function HomePage() {
           label="Butterneck in four steps: ask for a change in chat on the live preview, the developer's own coding agent builds it, the preview updates, and the developer decides what ships"
         />
         <p className="landing-section-lead">
-          Connect the product, let them ask, and decide what goes live.
+          Try a change on the sample shop, connect your own product, and decide what goes live.
         </p>
         <p className="landing-quiet landing-trial-note">
           To see the flow first,{" "}
