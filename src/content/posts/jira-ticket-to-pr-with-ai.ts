@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "AI change requests from a Jira ticket: a label starts the work, the requester checks a live preview, and a developer decides whether to open the PR.",
   date: "2026-10-27",
-  updated: "2026-11-30",
+  updated: "2026-12-09",
   author: "The Butterneck team",
   tags: ["Jira ticket to pull request", "Jira to PR with AI", "Jira AI automation", "AI coding agents", "code review", "link Jira ticket to PR", "Jira tickets for AI agents"],
   cover: {
@@ -138,6 +138,10 @@ More in [how Butterneck runs an AI coding agent in a sandbox on your machine](/b
 **See it before you set anything up:** [try an example change on a sample shop](https://app.butterneck.com/trial), no account needed, before connecting a computer. On your own project, the edit runs on a developer's connected computer. Your team still decides what goes live.
 
 ## FAQ
+
+### Can AI turn a Jira ticket into code?
+
+Yes. With Butterneck, add the label \`butterneck\` to a ticket and assign it to a teammate whose Jira account is mapped to a computer that has the project. The ticket's title, description, latest comments and attached files become the request, and the coding agent already on that computer (Cursor, Claude Code or Antigravity) changes the code in the connected project. A link to a live preview of the running app goes back on the ticket, so the person who asked can check the change before anyone reviews code. The change stays on that computer until a developer commits it; Butterneck doesn't commit, push, open a pull request, merge or deploy.
 
 ### Can Butterneck turn a Jira ticket into a pull request?
 

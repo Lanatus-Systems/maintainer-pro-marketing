@@ -185,7 +185,7 @@ export const JIRA_PER_TICKET_FAQ = {
 export const JIRA_OTHER_AGENTS_FAQ = {
   q: "Jira can already assign tickets to Grok Build (formerly Cursor) or Claude. How is Butterneck different?",
   lines: [
-    "Grok Build's Jira integration (Cursor's, before the 30 November 2026 rename) runs Cloud Agents when you assign a work item to Grok Build or mention @Build (@Cursor until 7 December 2026), and it can link a pull request on the ticket. It needs a Grok Build Teams or Enterprise plan. Atlassian's Claude Agent for Jira (Beta) runs on Anthropic's Claude Managed Agents and needs a Claude Managed Agents API key. Both are good when you want a pull request back from the cloud.",
+    "Grok Build's Jira integration (Cursor's, before the 30 November 2026 rename) runs Cloud Agents when you assign a work item to Grok Build or mention @Cursor, and it can link a pull request on the ticket. It needs a Grok Build Teams or Enterprise plan. Atlassian's Claude Agent for Jira (Beta) runs on Anthropic's Claude Managed Agents and needs a Claude Managed Agents API key. Both are good when you want a pull request back from the cloud.",
     "Butterneck covers the step before that. The coding agent already signed in on the developer's computer (Cursor, Claude Code or Antigravity) makes the change in its own copy, and the person who wrote the ticket checks it on a live preview of the app running there and keeps refining it in plain words.",
     "Butterneck does not commit, push or open a pull request. A developer reads the diff in their own tools, then commits it and opens a pull request through your usual review, if your team uses one. Butterneck does not merge or deploy.",
   ],
