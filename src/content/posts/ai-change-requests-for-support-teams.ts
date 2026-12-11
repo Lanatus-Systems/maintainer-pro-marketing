@@ -55,6 +55,8 @@ That is the subject of [let the reporter check the fix before it ships](/blog/re
 
 Keep anything that touches billing, refunds, permissions or customer data with a developer. The same is true of sign-in, shared components, tests and translations. The support lead's job is to confirm the wording on the preview is what they meant. The developer's job is to decide whether the change is safe to ship.
 
+Brex describes the same split on its engineering blog. Its agent finds small product frictions in customer feedback, and "it opens a draft pull request with a proposed solution for a human to review." Then "The human reviewer sees the proposed fix and decides: ship it as-is, tweak it and ship it, or close it." ([Brex](https://www.brex.com/journal/agent-that-turns-customer-feedback-into-shipped-fixes), June 2026) In Butterneck the support lead checks the wording on the preview first, and no pull request exists until a developer decides.
+
 For why a developer still owns that last step, see [human-in-the-loop AI coding](/blog/human-in-the-loop-ai-coding) and [why AI pull requests need an owner](/blog/ai-prs-need-an-owner).
 
 ## How to write the request
