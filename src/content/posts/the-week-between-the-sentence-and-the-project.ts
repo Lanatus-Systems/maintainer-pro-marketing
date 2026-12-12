@@ -10,8 +10,8 @@ export const post: BlogPost = {
   author: "The Butterneck team",
   tags: ["Bubo", "stories", "change requests", "live preview", "human in the loop", "product teams"],
   cover: {
-    src: "/blog/cover-bubo-and-the-change-that-wanted-to-fly.png",
-    alt: "Butterneck blog cover: Bubo and the change that wanted to fly. Asking is easy. Going live waits until the person who asked has looked, and a developer decides",
+    src: "/blog/cover-the-week-between-the-sentence-and-the-project.png",
+    alt: "Butterneck blog cover: The week between the sentence and the project, with Bubo the owl above the title beside a card showing where the week goes.",
     width: 1200,
     height: 630,
   },
