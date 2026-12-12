@@ -27,6 +27,7 @@ import { post as clickToComment } from "@/content/posts/click-to-comment-feedbac
 import { post as whoLetsNonEng } from "@/content/posts/who-lets-non-engineers-ship";
 import { post as supportTeams } from "@/content/posts/ai-change-requests-for-support-teams";
 import { post as buboStory } from "@/content/posts/bubo-and-the-change-that-wanted-to-fly";
+import { post as buboWeek } from "@/content/posts/the-week-between-the-sentence-and-the-project";
 
 export type BlogPost = {
   slug: string;
@@ -51,7 +52,7 @@ export type BlogPost = {
   body: string;
 };
 
-export const POSTS: BlogPost[] = [buboStory, supportTeams, clickToComment, whoLetsNonEng, reporterChecks, lovableAlt, aiAppBuilder, agenticCoding, vibeTeams, adaptl, pmNoEng, nonEngPr, toolsLandscape, previewBeforePr, pmPilot, changeRequestTemplate, claudeCodePms, clogless, aiPrsOwner, policyTemplate, pmsShipCode, itera, pms, jira, aicr, sandboxOnYourMachine, hitlArchitecture, humanInTheLoop, shareLocalApp].sort((a, b) =>
+export const POSTS: BlogPost[] = [buboWeek, buboStory, supportTeams, clickToComment, whoLetsNonEng, reporterChecks, lovableAlt, aiAppBuilder, agenticCoding, vibeTeams, adaptl, pmNoEng, nonEngPr, toolsLandscape, previewBeforePr, pmPilot, changeRequestTemplate, claudeCodePms, clogless, aiPrsOwner, policyTemplate, pmsShipCode, itera, pms, jira, aicr, sandboxOnYourMachine, hitlArchitecture, humanInTheLoop, shareLocalApp].sort((a, b) =>
   b.date.localeCompare(a.date)
 );
 
