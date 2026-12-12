@@ -22,6 +22,14 @@ function renderBlock(block: string, key: number): ReactNode {
   const image = block.match(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"(\d+)x(\d+)")?\)$/);
   if (image) {
     const [, alt, src, w, h] = image;
+    if (src.endsWith("/bubo.svg")) {
+      return (
+        <figure key={key} className="bubo-scene">
+          <img src={src} alt="Bubo" width={96} height={96} />
+          <figcaption>{inline(alt)}</figcaption>
+        </figure>
+      );
+    }
     return (
       <figure key={key}>
         <img src={src} alt={alt} width={w ? Number(w) : undefined} height={h ? Number(h) : undefined} loading="lazy" decoding="async" />

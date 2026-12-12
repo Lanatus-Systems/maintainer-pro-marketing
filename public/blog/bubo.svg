@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" overflow="visible" role="img" aria-label="Bubo">
+  <defs>
+    <clipPath id="bubo-eye-l"><ellipse cx="11.35" cy="18.7" rx="4.35" ry="4.65"/></clipPath>
+    <clipPath id="bubo-eye-r"><ellipse cx="20.65" cy="18.7" rx="4.35" ry="4.65"/></clipPath>
+  </defs>
+  <g>
+    <ellipse cx="3.8" cy="24.4" rx="3.6" ry="4.6" fill="#6E3C1E"/>
+    <ellipse cx="28.2" cy="24.4" rx="3.6" ry="4.6" fill="#6E3C1E"/>
+    <path fill="#A86B34" d="M8.4 6.6C7.6 6 6.8 6.2 6.6 7.2C6.3 8.6 6.2 10.2 6.4 12C8.8 12.4 11.2 12.2 12.8 11.4C12.2 10 11 8.6 10 7.6C9.4 7 9 6.6 8.4 6.6Z"/>
+    <path fill="#E2C09A" d="M9.2 7.2C10.2 8 11.4 9.2 11.8 10.8C10.4 10.6 9.4 9.2 8.8 8C8.4 7.4 8.6 7 9.2 7.2Z"/>
+    <path fill="#A86B34" d="M23.6 6.6C24.4 6 25.2 6.2 25.4 7.2C25.7 8.6 25.8 10.2 25.6 12C23.2 12.4 20.8 12.2 19.2 11.4C19.8 10 21 8.6 22 7.6C22.6 7 23 6.6 23.6 6.6Z"/>
+    <path fill="#E2C09A" d="M22.8 7.2C21.8 8 20.6 9.2 20.2 10.8C21.6 10.6 22.6 9.2 23.2 8C23.6 7.4 23.4 7 22.8 7.2Z"/>
+    <ellipse cx="16" cy="19.5" rx="12" ry="10.5" fill="#A86B34"/>
+    <ellipse cx="16" cy="20" rx="9.15" ry="8.15" fill="#FFF1D4"/>
+    <ellipse cx="11.35" cy="18.7" rx="4.15" ry="4.45" fill="#FFFFFF"/>
+    <ellipse cx="20.65" cy="18.7" rx="4.15" ry="4.45" fill="#FFFFFF"/>
+    <circle cx="11.75" cy="19.15" r="2.4" fill="#2A1810"/>
+    <circle cx="21.05" cy="19.15" r="2.4" fill="#2A1810"/>
+    <g clip-path="url(#bubo-eye-l)">
+      <rect x="6.8" y="6.2" width="9.2" height="10.3" fill="#FFF1D4"/>
+      <path d="M8.7 17Q11.35 15.85 14 17" fill="none" stroke="#2A1810" stroke-width="0.8" stroke-linecap="round"/>
+    </g>
+    <g clip-path="url(#bubo-eye-r)">
+      <rect x="16" y="6.2" width="9.2" height="10.3" fill="#FFF1D4"/>
+      <path d="M23.3 17Q20.65 15.85 18 17" fill="none" stroke="#2A1810" stroke-width="0.8" stroke-linecap="round"/>
+    </g>
+    <path fill="#7A4A22" d="M8.6 15.9C9.35 12 13.35 12 14.1 15.9 13.1 15.5 9.6 15.5 8.6 15.9z"/>
+    <path fill="#7A4A22" d="M23.4 15.9C22.65 12 18.65 12 17.9 15.9 18.9 15.5 22.4 15.5 23.4 15.9z"/>
+    <path fill="#F6A31A" d="M16 20.2c1.75 0 2.75 1.5 2.25 3.05-.55 1.8-1.45 2.75-2.25 2.75s-1.7-.95-2.25-2.75c-.5-1.55.5-3.05 2.25-3.05z"/>
+  </g>
+</svg>

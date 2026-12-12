@@ -855,6 +855,13 @@ html[data-app="butterneck"] {
     border-radius: 0 12px 12px 0;
   }
 
+  & .post-body figure.bubo-scene {
+    background: var(--surface);
+    border-color: var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+  }
+
   & .blog-cta {
     padding: 2rem;
     border: 0;

@@ -10,6 +10,7 @@ import { appUrl, SITE_URL, siteUrl, WALKTHROUGH_URL, X_HANDLE } from "@/lib/site
 import { AasaanWebBlogPost, aasaanWebPostMeta } from "@/components/aasaanweb/AasaanWebBlog";
 import { AASAANWEB_BLOG_PREVIEW, AASAANWEB_ROUTABLE_POSTS } from "@/content/aasaanweb-blog";
 import { getAasaanWebPost } from "@/lib/aasaanweb-blog";
+import { WorkshopKicker, WorkshopSeries } from "@/components/WorkshopSeries";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -108,6 +109,7 @@ export default async function BlogPostPage({ params }: Params) {
       </nav>
       <article>
         <header>
+          <WorkshopKicker slug={post.slug} />
           <h1>{post.title}</h1>
           <p className="muted blog-meta">
             <time dateTime={post.date}>{formatDate(post.date)}</time>
@@ -131,6 +133,7 @@ export default async function BlogPostPage({ params }: Params) {
         </header>
         <PostBody body={post.body} />
       </article>
+      <WorkshopSeries slug={post.slug} />
       <aside className="blog-cta">
         <h2>Try {brand.name} on your own project</h2>
         <p className="muted">
