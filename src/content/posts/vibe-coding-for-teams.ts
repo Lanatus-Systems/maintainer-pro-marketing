@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "AI change requests for teams doing vibe coding: PMs and designers ask on a live preview, an AI coding agent edits, and a developer decides what ships.",
   date: "2026-11-05",
-  updated: "2026-11-21",
+  updated: "2026-12-09",
   author: "The Butterneck team",
   tags: ["vibe coding for teams", "vibe coding", "vibe coding tools", "AI change requests", "product teams", "human in the loop"],
   cover: {
@@ -85,9 +85,9 @@ It is vibe coding with roles: anyone on the product team can describe a change i
 
 It can be, if the change is checked by the person who asked and reviewed by a developer before it goes live, and if requests that touch auth, payments or data go to an engineer first. Keep production secrets off the machine the AI works on.
 
-### Which vibe coding tools work for teams?
+### Which vibe coding tools work for teams where non-engineers propose changes and engineers review them?
 
-Look for tools that work on your existing app, let you choose who can send requests, show the change on a running copy, and leave the release decision to a developer. Butterneck is one option: requests are made on a live preview, and the developer's own Claude Code, Cursor or Antigravity makes the edit on a developer's connected computer.
+Look for tools that work on your existing app, let you choose who can send requests, show the change on a running copy, and leave the code review and the release decision to a developer. Butterneck is one option: a teammate asks on a live preview, the developer's own Claude Code, Cursor or Antigravity makes the edit on a developer's connected computer, and Butterneck does not commit, push or open a pull request. A developer reviews the change and ships it the usual way, or discards it. For a side-by-side of tools that change an existing app, see [tools for non-developers to change an existing app](/blog/tools-for-non-developers-to-change-an-existing-app).
 
 ### Does Butterneck open pull requests?
 

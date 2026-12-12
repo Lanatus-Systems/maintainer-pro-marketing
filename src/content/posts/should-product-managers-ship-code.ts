@@ -65,7 +65,7 @@ When a PM asks for a small product change, they rarely care about the code. They
 
 Turning that into a PM-authored pull request adds work in the wrong places:
 
-- The PM needs a dev setup, git, and enough context to not break things they cannot see.
+- The PM needs a dev setup, git, and enough context to not break things they cannot see. Eric Greene of Cloud Contraptions, which recently taught an AI-assisted programming class to engineers and product managers from the same company, lists what a PM in the codebase has to learn: "A product manager working in the codebase needs to create a branch, run the app locally, read a diff, run the tests, and answer review comments." ([Cloud Contraptions, 5 December 2026](https://www.cloudcontraptions.com/blog/product-managers-coding-with-ai/))
 - The engineer still has to review the code, and now also has to check whether it matches what the PM meant.
 - The "is this what you meant?" loop happens inside code review, which is the slowest and most expensive place for it.
 
