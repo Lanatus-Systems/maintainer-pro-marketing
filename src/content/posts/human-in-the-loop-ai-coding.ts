@@ -209,6 +209,10 @@ A merge gate stops an agent's pull request at the end. Anthropic's [Agent Approv
 
 They can confirm it looks right on the preview, but they can't ship it. Only a developer on your team can make the change live.
 
+### Does every AI change need the same human checks?
+
+No. Code review can scale with what the change touches. Copy, labels and button text can get code review as light as your team already allows for copy, once the person who asked has accepted the change on the preview. Sign-in and permissions, billing, data models and migrations should start with an engineer, not with the AI. Our [AI change request policy template](/blog/ai-change-request-policy-template) has a review tier for each kind of change that you can copy and adjust. The first check is the same for every change: the person who asked looks at it on a live preview, and a developer still decides what ships.
+
 ### How should a developer review a change a product manager asked an AI coding agent to make?
 
 Start from the request, not the code. Read what the person asked for and the conversation, and check they have already accepted the result on the live preview. Then read the diff in your own editor: it should touch only what the request needed; check shared components, translations, tests and emails that reuse the same text; run your tests, lint and build; and treat anything near secrets, sign-in, billing or data as a normal engineering change. If it's right, commit it and ship it your usual way. If not, discard it, or ask for another change on the same request. Butterneck doesn't commit, push or open a pull request, so nothing is committed or becomes a pull request until you do it. A fuller checklist is in [AI change requests for product teams](/blog/ai-change-requests-for-product-teams).
