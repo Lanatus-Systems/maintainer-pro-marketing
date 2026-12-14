@@ -35,7 +35,7 @@ The change usually takes a developer a few minutes. The wait comes from everythi
 - A developer asks a clarifying question. You answer a day later.
 - A staging deploy so you can check it. You find one more thing.
 
-None of that is coding. It is relay. We wrote about this in [human-in-the-loop AI coding](/blog/human-in-the-loop-ai-coding): the change is small, the back-and-forth is what takes the week.
+None of that is coding. It is relay. We wrote about this in [human-in-the-loop AI coding](/blog/human-in-the-loop-ai-coding): the change is small, the back-and-forth is what takes the week. For one week of that relay told as a story (three questions, a cropped screenshot, and the real request eleven messages down a thread), read [The week between the sentence and the project](/blog/the-week-between-the-sentence-and-the-project).
 
 One designer counted it. At Fig, Qinglan Zheng found "more than 10 small improvements were sitting blocked, none of them contentious, all of them stuck in the same handoff chain": copy tweaks, spacing fixes, a reordered form field. After a two-week pilot with one engineer, the team reports small UI fixes going from weeks to days, with every change still passing engineering review. Her summary: the pilot "removed the parts of the process that existed only to translate intent from one person to another. Review stayed." ([From weeks to days: building a design-in-code workflow at Fig](https://www.qinglandesign.com/design-in-code.html), Qinglan Zheng, 2026)
 

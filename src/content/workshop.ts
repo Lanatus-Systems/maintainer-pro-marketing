@@ -20,6 +20,7 @@ export const WORKSHOP: WorkshopStory[] = [
   },
   {
     n: 2,
+    slug: "the-week-between-the-sentence-and-the-project",
     title: "The week between the sentence and the project",
     problem: "Which page, which screenshot, and which comment is the real request.",
   },

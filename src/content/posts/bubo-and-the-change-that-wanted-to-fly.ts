@@ -27,7 +27,7 @@ The change was a few words. The week was the carrying: from the person who knows
 
 This is the first story from the workshop. Bubo is Butterneck's owl. Each story is one delay a product team already knows. The owl is there so the order stays the same from story to story: look first, then a person decides.
 
-> **In short:** A small change wants to go live before the person who asked has seen the running screen. Put the sentence on a live copy of the app. The coding assistant already signed in on a developer's computer makes the edit. The person who asked looks, and says what is still wrong, while the change is still a file on that computer. A developer then decides what ships. Butterneck does not commit, push, or open a pull request, and never merges or deploys.
+> **In short:** A small change wants to go live before the person who asked has seen the running screen. Put the sentence on a live copy of the app. The coding assistant already signed in on a connected developer computer makes the edit. The person who asked looks, and says what is still wrong, while the change is still unshipped. A developer then decides what ships. Butterneck does not commit, push, or open a pull request, and never merges or deploys.
 
 ## The sentence
 
@@ -49,9 +49,9 @@ That is the delay this story is about. The change wanted to fly. What it needed 
 
 ## The look
 
-Put the sentence on a running copy of the app, on the page they meant. The coding assistant already signed in on a developer's computer makes the edit there. The person who wrote "Book a call" looks at that copy.
+Put the sentence on a running copy of the app, on the page they meant. The coding assistant already signed in on a connected developer computer makes the edit there. The person who wrote "Book a call" looks at that copy.
 
-If it is the other button, they say so. The loose piece is still a file on that computer. It has not been published, reviewed as a release, or explained to a customer. "Hold it" is cheap on a Tuesday. It is expensive on Friday, after the wrong words have already gone live.
+If it is the other button, they say so. The loose piece is still unshipped. It has not been published, reviewed as a release, or explained to a customer. "Hold it" is cheap on a Tuesday. It is expensive on Friday, after the wrong words have already gone live.
 
 ![They look while the loose piece is still cheap to fix.](/blog/bubo.svg)
 
@@ -68,7 +68,7 @@ Asking was the easy part. Going live is the part that waits for that yes.
 We make Butterneck, and it is built in this order.
 
 - A person describes the change on a live copy of the app. The sentence and the screen are in the same place, so "which page" is the page they have open.
-- The coding assistant already signed in on a developer's computer makes the edit. That computer already has the project. Nothing is deployed to show the preview.
+- The coding assistant already signed in on a connected developer computer makes the edit. That connected computer already has the project. Nothing is deployed to show the preview.
 - The person who asked looks, and says what is still wrong, on that same copy.
 - A developer reads the conversation, reviews the change, and decides whether it ships.
 
@@ -90,7 +90,7 @@ The wait between a small request and the running screen. A sentence like "make t
 
 ### Who should look before it ships?
 
-The person who asked. They already know which button they meant. On a Butterneck preview they look at a running copy of the app while the change is still on a developer's computer. Their look means "this is what I asked for." A developer still decides whether it ships.
+The person who asked. They already know which button they meant. On a Butterneck preview they look at a running copy of the app while the change is still unshipped. Their look means "this is what I asked for." A developer still decides whether it ships.
 
 ### Does the look publish the change?
 
@@ -106,7 +106,7 @@ No. Bubo does not commit, push, open a pull request, merge, or deploy. Neither d
 
 ### Where does the edit happen?
 
-On a developer's connected computer, by the coding assistant already signed in there. The preview is a running copy of the app on that computer. Each connected computer starts with a chosen list of people who can send requests.
+On a developer's connected computer, by the coding assistant already signed in there. The preview is a running copy of the app on that connected computer. Each connected computer starts with a chosen list of people who can send requests.
 
 ## Try it
 
