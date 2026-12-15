@@ -33,6 +33,7 @@ export function GET() {
     `- Home: ${siteUrl("/")}`,
     `- Pricing: ${siteUrl("/pricing")}`,
     `- Jira integration: ${siteUrl("/integrations/jira")}`,
+    `- For product managers: ${siteUrl("/product-managers")}`,
     `- [Security](${siteUrl(SECURITY.path)}): ${SECURITY.description}`,
     `- Blog: ${siteUrl("/blog")}`,
     ...Object.values(legalPages).map((p) => `- ${p.title}: ${siteUrl(p.path)}`),

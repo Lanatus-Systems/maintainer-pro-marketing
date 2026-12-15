@@ -307,6 +307,7 @@ export const FOOTER_NAV = [
   { href: "/#access", label: "Access" },
   { href: "/#safety", label: "Your call" },
   { href: "/pricing", label: "Pricing" },
+  { href: "/product-managers", label: "For product managers" },
   { href: "/#faq", label: "FAQ" },
   { href: "/blog", label: "Blog" },
   { href: "/security", label: "Security" },

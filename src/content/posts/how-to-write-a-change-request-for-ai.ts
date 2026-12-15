@@ -103,7 +103,7 @@ If your team wants this written down, start from our [AI change request policy t
 
 ## What Butterneck adds to your request
 
-In Butterneck you type the request into a chat on a live preview of the running app. We checked the product code for what goes to the coding agent with each message, so you know what you can leave out and what you still have to write:
+In Butterneck you type the request into a chat on a live preview of the running app ([how it works for product managers](/product-managers)). We checked the product code for what goes to the coding agent with each message, so you know what you can leave out and what you still have to write:
 
 - **The page you have open.** Each message carries the preview's page address, the route and the page title. The agent is told to prefer changing that screen unless you clearly mean another. So "on this page" works. You still need to say which element.
 - **Your attachments.** You can attach up to five files per message (images, PDF, Word or Excel, up to 8 MB each), or paste a screenshot straight into the chat box. Images go to the agent as files to inspect; for documents, the extracted text goes along with the file. A screenshot with the problem circled is often the fastest "Where" line.

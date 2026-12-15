@@ -38,7 +38,7 @@ PMs who have done this at work describe the same split. At Remote, a senior prod
 3. The team's own coding agent (Cursor, Claude Code or Antigravity) edits the project on that computer, and the preview updates.
 4. The PM checks it and asks for tweaks. The developer reviews the diff and ships it the usual way.
 
-That is how [Butterneck](/) works. Butterneck does not commit, push, open a pull request or deploy.
+That is how [Butterneck](/) works; the PM side is laid out in [Butterneck for product managers](/product-managers). Butterneck does not commit, push, open a pull request or deploy.
 
 **See it before you set anything up:** [try an example change on a sample shop](https://app.butterneck.com/trial), no account needed, before connecting a computer. On your own project, the edit runs on a developer's connected computer. Your team still decides what goes live.
 
