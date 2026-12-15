@@ -28,7 +28,25 @@ export function SiteFooter() {
         </a>
         <a href={appUrl("/login")}>Log in</a>
       </nav>
-      <span>© {new Date().getFullYear()} {brand.name}. All rights reserved.</span>
+      <div
+        style={{
+          display: "flex",
+          flexWrap: "wrap",
+          justifyContent: "space-between",
+          alignItems: "center",
+          gap: "0.5rem 1.5rem",
+          width: "100%",
+          marginTop: "0.75rem",
+          paddingTop: "1.25rem",
+          borderTop: "1px solid var(--border)",
+          textAlign: "left",
+        }}
+      >
+        <span>
+          Made with <span role="img" aria-label="love">❤️</span> in India
+        </span>
+        <span>© {new Date().getFullYear()} {brand.name}. All rights reserved.</span>
+      </div>
     </footer>
   );
 }
