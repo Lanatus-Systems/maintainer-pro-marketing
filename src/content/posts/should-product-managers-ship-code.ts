@@ -95,7 +95,7 @@ Agree the list with your engineering lead before anyone starts. It is much easie
 
 ## How Butterneck does this
 
-Butterneck is one way to set up the middle ground. A developer connects a project folder on their own computer. The app gets a share link to a private live copy. A PM or other stakeholder opens the link and types the change in a chat beside the app. Or they label a Jira ticket \`butterneck\` and assign it, and a preview link is posted back on the ticket.
+Butterneck is one way to set up the middle ground. A developer connects a project folder on a connected computer. The app gets a share link to a private live copy. A PM or other stakeholder opens the link and types the change in a chat beside the app. Or they label a Jira ticket \`butterneck\` and assign it, and a preview link is posted back on the ticket.
 
 The developer's own coding agent (Cursor, Claude Code or Antigravity) edits the project on a developer's connected computer. The developer reviews and publishes the usual way. Butterneck never merges, never opens a pull request and never deploys. The PM side, step by step: [Butterneck for product managers](/product-managers).
 
@@ -104,7 +104,7 @@ A few honest details. \`.env\` files are on an ignore list the agent is told to 
 ### When it is not a fit
 
 - You want AI to open pull requests or merge on its own. Butterneck deliberately does neither.
-- There is no developer with a local project folder to connect.
+- There is no developer with a project folder on a connected computer to connect.
 - You are looking for a cloud IDE or a replacement for engineers.
 
 For a product manager who wants to try Claude Code without setting up the repo, see [Claude Code for product managers](/blog/claude-code-for-product-managers).
