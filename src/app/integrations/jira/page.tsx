@@ -65,7 +65,7 @@ export default function JiraIntegrationPage() {
           label <code>butterneck</code> to a ticket and assign it to a teammate whose Jira account is
           mapped to a computer that has the project. The ticket becomes the request, and the change is
           built by the AI coding agent the developer already uses (Cursor, Claude Code or Antigravity),
-          on their computer. A live preview link comes back on the ticket, and the requester can keep
+          on the connected developer computer. A live preview link comes back on the ticket, and the requester can keep
           refining it in plain words. Butterneck does not commit, push or open a pull request; a developer decides first what ships,
           and Butterneck never merges or deploys. Each labeled ticket opens its own private copy:
           Starter has one, Pro (USD 19 per person per month) has 50. A workspace owner on Starter can try Pro free for one month.
@@ -164,7 +164,7 @@ export default function JiraIntegrationPage() {
             repository you pick (a setting), for your team to review and merge.
           </li>
           <li>
-            Butterneck&apos;s preview is the app already running on the developer&apos;s computer, shared
+            Butterneck&apos;s preview is the app already running on the connected developer computer, shared
             by a link that goes back on the ticket, and the person who asked can keep refining it in plain
             words.
           </li>
@@ -194,7 +194,7 @@ export default function JiraIntegrationPage() {
       <section className="landing-section" aria-labelledby="jira-computer-heading">
         <h2 id="jira-computer-heading">Why a connected computer, not a cloud sandbox?</h2>
         <p className="landing-section-lead">
-          The AI runs on the assignee&apos;s computer, where the project already runs. Both approaches
+          The AI runs on the assignee&apos;s connected computer, where the project already runs. Both approaches
           are reasonable. Here is the trade-off.
         </p>
         <ul className="landing-points">
@@ -247,7 +247,7 @@ export default function JiraIntegrationPage() {
         <ul className="landing-points">
           <li>It does not merge, open pull requests, or deploy. Your team publishes the usual way.</li>
           <li>
-            The AI runs through the coding assistant on the assignee’s computer (Cursor, Claude
+            The AI runs through the coding assistant on the assignee’s connected computer (Cursor, Claude
             Code, or Antigravity), under that assistant’s own data terms.
           </li>
           <li>Updating the same ticket later does not open a second copy.</li>
