@@ -14,7 +14,7 @@ import { siteUrl } from "@/lib/site";
  * Bump PRODUCT_PAGES_UPDATED when home, /pricing or /integrations/jira copy changes.
  * Bump SECURITY_UPDATED in src/content/security.ts when /security copy changes.
  */
-const PRODUCT_PAGES_UPDATED = "2026-11-12";
+const PRODUCT_PAGES_UPDATED = "2026-12-08";
 const LEGAL_LAST_MODIFIED = new Date(`${LEGAL_UPDATED} 00:00:00 UTC`);
 
 function latestPostDate(): string {
