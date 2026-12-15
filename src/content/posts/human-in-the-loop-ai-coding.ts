@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "AI change requests with human-in-the-loop AI coding: the person who asked checks a live preview, Butterneck never merges, and a developer decides what ships.",
   date: "2026-10-27",
-  updated: "2026-12-14",
+  updated: "2026-12-15",
   author: "The Butterneck team",
   tags: ["human in the loop", "AI coding agents", "code review", "AI safety", "developer workflow"],
   cover: {
@@ -71,6 +71,8 @@ Or a Jira ticket with a description, twelve comments, a spreadsheet, and three s
 Butterneck goes after that part. The request is made on the live app, next to the thing it is about, or it comes straight from the ticket, files included. The AI does the reading and the edit. That is the time saved.
 
 The last step, deciding whether the change ships, takes a minute. Automating it saves very little and removes the one check that matters.
+
+The same order runs through our workshop stories, where the owl is Bubo, Butterneck's bot: the person who asked looks first, then a developer decides. The first story is [Bubo and the change that wanted to fly](/blog/bubo-and-the-change-that-wanted-to-fly).
 
 ## Why we don't merge
 

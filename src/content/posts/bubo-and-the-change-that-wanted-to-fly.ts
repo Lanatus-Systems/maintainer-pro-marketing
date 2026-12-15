@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "A small change wants to go live before anyone has looked. Bubo keeps the window shut until the person who asked has seen it on a live preview, and a developer decides what ships.",
   date: "2026-12-11",
-  updated: "2026-12-12",
+  updated: "2026-12-15",
   author: "The Butterneck team",
   tags: ["Bubo", "stories", "change requests", "live preview", "human in the loop", "product teams"],
   cover: {
@@ -99,6 +99,10 @@ No. The preview is the check. A developer reviews the change and publishes it th
 ### What if the first try is the wrong button?
 
 Say so on the same preview. You keep writing until the screen is the one you meant. A turn can be stopped, and that turn's file changes are usually rolled back. If the rollback can't be completed, the chat says so. Nothing goes live until a developer publishes it.
+
+### What is Bubo?
+
+Bubo is Butterneck's bot, the owl in our workshop stories. In the app, you can ask Bubo about any project or message you can already open. Each story is one delay a product team already knows, and Bubo keeps the same order in every one: the person who asked looks, then a developer decides.
 
 ### Can Bubo ship the change?
 

@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "AI change requests with a live preview before anyone opens a pull request: what the PM checks, who decides, and how it differs from PR previews.",
   date: "2026-10-28",
-  updated: "2026-12-04",
+  updated: "2026-12-15",
   author: "The Butterneck team",
   tags: ["live preview", "preview environment for stakeholders", "PR preview alternative", "stakeholder review", "product teams", "Vercel preview deployments", "stakeholder sign-off", "design QA", "ephemeral preview environments"],
   cover: {
@@ -118,6 +118,8 @@ A preview before the PR works only if everyone knows which decision is theirs.
 | Should this kind of change go through this flow at all? | The engineering lead, in your team's policy |
 
 The requester's sign-off is necessary, not sufficient. A developer still checks what the requester can't see: shared components, translations, tests, anything near sign-in, billing or data. And the developer decides whether the change ships at all. If your team wants this written down, our [AI change request policy template](/blog/ai-change-request-policy-template) has sections on who reviews and decides what ships, and on how previews are checked. For the wider process, from the request-to-preview handoff to guardrails and a rollout plan, see our guide to [AI change requests for product teams](/blog/ai-change-requests-for-product-teams).
+
+Our workshop stories tell this split with Bubo, Butterneck's bot: the person who asked looks, then a developer decides. Start with [Bubo and the change that wanted to fly](/blog/bubo-and-the-change-that-wanted-to-fly).
 
 ## How Butterneck lets you preview AI code changes before a pull request
 

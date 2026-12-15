@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "AI change requests for product managers: ask for small UI changes on a live preview without waiting for engineers. A developer still decides what ships.",
   date: "2026-10-27",
-  updated: "2026-12-04",
+  updated: "2026-12-15",
   author: "The Butterneck team",
   tags: ["product managers", "let PMs change a live app", "small changes backlog", "AI coding agents", "workflow", "UI papercuts", "no local dev setup"],
   cover: {
@@ -36,6 +36,8 @@ The change usually takes a developer a few minutes. The wait comes from everythi
 - A staging deploy so you can check it. You find one more thing.
 
 None of that is coding. It is relay. We wrote about this in [human-in-the-loop AI coding](/blog/human-in-the-loop-ai-coding): the change is small, the back-and-forth is what takes the week. For one week of that relay told as a story (three questions, a cropped screenshot, and the real request eleven messages down a thread), read [The week between the sentence and the project](/blog/the-week-between-the-sentence-and-the-project).
+
+That story is part of our workshop series, told with Bubo, Butterneck's bot. The series starts with [Bubo and the change that wanted to fly](/blog/bubo-and-the-change-that-wanted-to-fly).
 
 One designer counted it. At Fig, Qinglan Zheng found "more than 10 small improvements were sitting blocked, none of them contentious, all of them stuck in the same handoff chain": copy tweaks, spacing fixes, a reordered form field. After a two-week pilot with one engineer, the team reports small UI fixes going from weeks to days, with every change still passing engineering review. Her summary: the pilot "removed the parts of the process that existed only to translate intent from one person to another. Review stayed." ([From weeks to days: building a design-in-code workflow at Fig](https://www.qinglandesign.com/design-in-code.html), Qinglan Zheng, 2026)
 

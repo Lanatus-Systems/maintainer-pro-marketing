@@ -7,6 +7,7 @@ export const post: BlogPost = {
   description:
     "What click-to-comment and visual feedback for AI coding agents fixes, what it leaves open, and who should check the result on a live preview.",
   date: "2026-11-18",
+  updated: "2026-12-15",
   author: "The Butterneck team",
   tags: ["click-to-comment", "visual feedback", "live preview", "AI coding agents", "product teams", "human in the loop"],
   cover: {
@@ -48,6 +49,8 @@ So a useful flow still has three roles, even when the request starts as a pinned
 ## Who checks the result
 
 The person who asked checks the preview. They already know what "done" looks like. A developer then decides what ships.
+
+That is the order Bubo, Butterneck's bot, keeps in our workshop stories. Read the first one, [Bubo and the change that wanted to fly](/blog/bubo-and-the-change-that-wanted-to-fly).
 
 That is the same check we described for a bug in [let the person who reported a bug check the fix](/blog/reporter-checks-the-fix): the reporter is the acceptance test for "is this actually fixed?", and a developer is still the one who answers "is this safe to ship?" A click-to-comment request is just a more precise way to start the first question. It does not replace the second.
 

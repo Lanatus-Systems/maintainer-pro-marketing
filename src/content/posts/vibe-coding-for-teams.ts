@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "AI change requests for teams doing vibe coding: PMs and designers ask on a live preview, an AI coding agent edits, and a developer decides what ships.",
   date: "2026-11-05",
-  updated: "2026-12-09",
+  updated: "2026-12-15",
   author: "The Butterneck team",
   tags: ["vibe coding for teams", "vibe coding", "vibe coding tools", "AI change requests", "product teams", "human in the loop"],
   cover: {
@@ -65,6 +65,8 @@ Butterneck calls these requests AI change requests. A developer connects a compu
 5. A developer reviews the change and the conversation and ships it the usual way, or discards it.
 
 Butterneck does not commit, push or open a pull request, and it never merges or deploys. A developer decides what ships.
+
+Our workshop stories tell this order with Bubo, Butterneck's bot. The first story is [Bubo and the change that wanted to fly](/blog/bubo-and-the-change-that-wanted-to-fly).
 
 **See it before you set anything up:** [try an example change on a sample shop](https://app.butterneck.com/trial) before connecting a computer. No account is needed. On your own project, the edit runs on a developer's connected computer, and a developer still decides what ships.
 

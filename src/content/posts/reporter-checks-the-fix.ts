@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "The person who reported a bug should check the fix on a live preview before it ships: which bugs fit, what a developer still decides, and a public example.",
   date: "2026-11-18",
-  updated: "2026-11-21",
+  updated: "2026-12-15",
   author: "The Butterneck team",
   tags: ["bug reports", "live preview", "product teams", "QA", "change requests", "human in the loop"],
   cover: {
@@ -30,6 +30,8 @@ This post is about moving that check earlier. The reporter looks at the fix on a
 A pull request is good at asking "is this safe to ship?" It is a poor way to ask "is this actually fixed?", because the person who can answer that question is usually not reading the diff. The first time they see the running screen is often after the change has already gone through review, or after it has already shipped. By then, "not quite" costs another full loop. Julia Pottinger, who writes about QA release work, puts the same point plainly: "Do not accept a fix because the code changed and a unit test went green. A passing unit test tells you the unit behaves as the developer expected. It does not tell you the user-visible bug is gone." ([From bug report to beta build](https://juliapottinger.com/from-bug-report-to-beta-build-practical-qa-release-workflow/), October 2026)
 
 The cheaper order is the other way around. The reporter checks the fix on a running copy of the app. If it's wrong, they say so while the change is still cheap. A developer then reviews the code and decides whether it ships. The reporter's sign-off means "this is the fix I was asking for", not "ship it".
+
+Bubo, Butterneck's bot, keeps that same order in our workshop stories: the person who asked looks, then a developer decides. The first story is [Bubo and the change that wanted to fly](/blog/bubo-and-the-change-that-wanted-to-fly).
 
 That split is the same one we described for product changes in [live preview before the PR](/blog/live-preview-before-pull-request). A bug report just makes the first question more obvious: the person who saw the problem is the acceptance test.
 

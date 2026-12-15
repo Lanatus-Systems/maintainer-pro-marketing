@@ -7,6 +7,7 @@ export const post: BlogPost = {
   description:
     "A one-line change request turns into a thread: three questions, one screenshot, and a comment that was the real request. Put the sentence on a live preview, let the person who asked look, and a developer decides what ships.",
   date: "2026-12-13",
+  updated: "2026-12-15",
   author: "The Butterneck team",
   tags: ["Bubo", "stories", "change requests", "live preview", "human in the loop", "product teams"],
   cover: {
@@ -22,7 +23,7 @@ The sentence is the first message. It will not be the one that matters. The edit
 
 ![The sentence is only the first message. The real request is further down the thread.](/blog/bubo.svg)
 
-This is the second story from the workshop. The [first one](/blog/bubo-and-the-change-that-wanted-to-fly) was about a change that wanted to go live before anyone had looked. This one starts earlier, in the thread, before anyone has opened the project.
+This is the second story from the workshop. Like the first, it is told with Bubo, Butterneck's bot. The [first one](/blog/bubo-and-the-change-that-wanted-to-fly) was about a change that wanted to go live before anyone had looked. This one starts earlier, in the thread, before anyone has opened the project.
 
 > **In short:** Before a small change can be made, someone has to work out which page, which screenshot, and which comment is the real request. That sorting happens in a thread, and it takes days. Put the sentence on a live copy of the app, on the page the person has open. The coding assistant already signed in on a connected developer computer makes the edit. The person who asked looks while it is still unshipped, and a developer decides what ships. Butterneck does not commit, push, or open a pull request, and never merges or deploys.
 
