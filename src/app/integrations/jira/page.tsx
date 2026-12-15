@@ -169,7 +169,7 @@ export default function JiraIntegrationPage() {
             words.
           </li>
           <li>
-            The change is built by the developer&apos;s own local AI agent on their computer, and the
+            The change is built by the developer&apos;s own AI agent on the connected developer computer, and the
             developer publishes it through their own process. Your release process stays yours.
           </li>
           <li>Butterneck never opens pull requests, merges, or deploys.</li>
@@ -203,7 +203,7 @@ export default function JiraIntegrationPage() {
             configure. The project already runs on that computer.
           </li>
           <li>
-            The AI works in the real dev setup, with the same dependencies, local data, and dev
+            The AI works in the real dev setup, with the same dependencies, data, and dev
             server the developer uses, and the preview is that running app.
           </li>
           <li>
