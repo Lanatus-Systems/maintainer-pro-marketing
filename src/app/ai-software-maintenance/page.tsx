@@ -15,7 +15,7 @@ import { appUrl, siteUrl, WALKTHROUGH_URL } from "@/lib/site";
 const PAGE_PATH = "/ai-software-maintenance";
 const PAGE_TITLE = "AI software maintenance: small changes to a live app";
 const PAGE_DESCRIPTION =
-  "For the small changes a live app keeps needing: teammates ask in plain words and check a live preview, and a developer decides what ships. Not a monitoring tool.";
+  "For the small changes a live app keeps needing: teammates ask in plain words, check a live preview, and a developer decides what ships. Not a monitoring tool.";
 
 export const metadata = pageMeta({
   title: PAGE_TITLE,
