@@ -8,7 +8,7 @@ export const post: BlogPost = {
   date: "2026-11-03",
   updated: "2026-11-29",
   author: "The Butterneck team",
-  tags: ["product managers", "AI change requests", "answer", "AI app builder", "AI prototyping for product managers"],
+  tags: ["product managers", "AI change requests", "answer", "AI prototyping for product managers"],
   cover: {
     src: "/blog/cover-let-product-managers-change-the-app-without-engineering.png",
     alt: "Butterneck blog cover: Can product managers change the app without engineering? — A developer still decides what ships.",
@@ -16,7 +16,7 @@ export const post: BlogPost = {
     height: 630,
   },
   body: `
-**Short answer:** for a new app, often yes: an AI app builder can get a PM a working prototype. For small changes to the app your team already runs, yes, mostly. A product manager can describe a change in plain words, have an AI coding agent make it on a live copy of the app, and check the result, without waiting in the engineering queue. What a PM should not do alone is decide what ships. Keep a developer on the last step.
+**Short answer:** for a new app, often yes: an AI tool that builds a new app from a description can get a PM a working prototype. For small changes to the app your team already runs, yes, mostly. A product manager can describe a change in plain words, have an AI coding agent make it on a live copy of the app, and check the result, without waiting in the engineering queue. What a PM should not do alone is decide what ships. Keep a developer on the last step.
 
 ## What "without engineering" can mean
 
