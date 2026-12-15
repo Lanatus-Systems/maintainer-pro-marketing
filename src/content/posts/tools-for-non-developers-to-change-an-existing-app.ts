@@ -3,9 +3,9 @@ import type { BlogPost } from "@/content/blog";
 export const post: BlogPost = {
   slug: "tools-for-non-developers-to-change-an-existing-app",
   title: "AI tools that let non-developers change an existing web app (2026)",
-  seoTitle: "40 AI tools for non-developers to change existing apps",
+  seoTitle: "Change an existing app with AI: 40 tools compared",
   description:
-    "Compare 40 AI tools that let PMs and designers change an existing web app, side by side: where the agent runs, live preview or pull request, and who ships.",
+    "40 AI tools that let PMs, designers and other non-developers change an existing web app, compared: where the agent runs, preview or pull request, who ships.",
   date: "2026-10-28",
   updated: "2026-12-02",
   author: "The Butterneck team",

@@ -3,9 +3,9 @@ import type { BlogPost } from "@/content/blog";
 export const post: BlogPost = {
   slug: "human-in-the-loop-ai-coding",
   title: "Human-in-the-loop AI coding: a developer decides what ships",
-  seoTitle: "Human-in-the-loop AI coding: a developer decides what ships",
+  seoTitle: "Human-in-the-loop AI coding: who decides what ships",
   description:
-    "AI change requests with human-in-the-loop AI coding: the person who asked checks a live preview, Butterneck never merges, and a developer decides what ships.",
+    "What human-in-the-loop AI coding means in practice: the person who asked checks the change on a live preview, and a developer decides what ships.",
   date: "2026-10-27",
   updated: "2026-12-15",
   author: "The Butterneck team",

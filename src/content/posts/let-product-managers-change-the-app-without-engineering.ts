@@ -3,8 +3,8 @@ import type { BlogPost } from "@/content/blog";
 export const post: BlogPost = {
   slug: "let-product-managers-change-the-app-without-engineering",
   title: "Can product managers change the app without engineering?",
-  seoTitle: "Can product managers build apps without engineering?",
-  description: "Yes, for small changes: a PM asks an AI coding agent on a live copy of the app and checks the result, and a developer decides what ships. Setup and cost.",
+  seoTitle: "Can PMs make UI changes without waiting on engineers?",
+  description: "Yes, for small UI and copy changes: a PM asks an AI coding agent on a live copy of the app, checks the preview, and a developer decides what ships.",
   date: "2026-11-03",
   updated: "2026-11-29",
   author: "The Butterneck team",
