@@ -117,7 +117,7 @@ const MAINTENANCE_FAQS = [
     q: "Does Butterneck update dependencies or patch our app on its own?",
     lines: [
       "No. Nothing starts until a person asks, in the chat on the live preview or by labeling a Jira ticket.",
-      "The AI coding agent makes the change that was asked for, on the connected developer computer, and the change waits there as file changes until a developer reviews it.",
+      "The AI coding agent makes the change that was asked for, on the connected developer computer. Nothing ships until a developer reviews it.",
     ],
   },
   {
