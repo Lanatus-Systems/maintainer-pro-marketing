@@ -6,7 +6,7 @@ export const post: BlogPost = {
   seoTitle: "Can PMs make UI changes without waiting on engineers?",
   description: "Yes, for small UI and copy changes: a PM asks an AI coding agent on a live copy of the app, checks the preview, and a developer decides what ships.",
   date: "2026-11-03",
-  updated: "2026-11-29",
+  updated: "2026-12-15",
   author: "The Butterneck team",
   tags: ["product managers", "AI change requests", "answer", "AI prototyping for product managers"],
   cover: {
