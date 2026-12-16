@@ -3,9 +3,9 @@ import type { BlogPost } from "@/content/blog";
 export const post: BlogPost = {
   slug: "vibe-coding-for-teams",
   title: "Vibe coding for teams: how to let the whole product team ask for changes, safely",
-  seoTitle: "AI change requests: vibe coding for teams with a review step",
+  seoTitle: "Vibe coding for teams, with a developer review step",
   description:
-    "AI change requests for teams doing vibe coding: PMs and designers ask on a live preview, an AI coding agent edits, and a developer decides what ships.",
+    "Vibe coding for teams: PMs and designers ask for changes on a live preview, an AI coding agent edits, and a developer decides what ships.",
   date: "2026-11-05",
   updated: "2026-12-15",
   author: "The Butterneck team",
