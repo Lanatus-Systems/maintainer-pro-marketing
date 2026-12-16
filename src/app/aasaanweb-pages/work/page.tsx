@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
-import { AasaanWebShell } from "@/components/aasaanweb/AasaanWebShell";
+import { AasaanWebShell, START_URL } from "@/components/aasaanweb/AasaanWebShell";
 import { Reveal } from "@/components/aasaanweb/Reveal";
 import { WorkFrame } from "@/components/aasaanweb/WorkFrame";
 import { WORK } from "@/components/aasaanweb/work";
@@ -20,7 +20,6 @@ export const metadata: Metadata = isAasaanWeb
     })
   : {};
 
-const SIGNUP_URL = "/signup";
 
 /** CollectionPage of the example pages shown below (names and links as on the page), plus breadcrumbs. */
 function workJsonLd() {
@@ -115,10 +114,10 @@ export default function WorkPage() {
           <h2 id="work-close-heading">A page like this, for your business.</h2>
           <p>Tell us what you do. Look at the page. Change a photo, a price, or a Saturday hour yourself.</p>
           <div className="studio-close-actions">
-            <a href={SIGNUP_URL} className="studio-btn">
+            <a href={START_URL} className="studio-btn">
               Create your site
             </a>
-            <a href={SIGNUP_URL} className="studio-btn studio-btn-ghost">
+            <a href={START_URL} className="studio-btn studio-btn-ghost">
               Update your existing site
             </a>
           </div>

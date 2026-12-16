@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { JsonLd } from "@/components/JsonLd";
-import { AasaanWebShell } from "@/components/aasaanweb/AasaanWebShell";
+import { AasaanWebShell, START_URL } from "@/components/aasaanweb/AasaanWebShell";
 import { Reveal } from "@/components/aasaanweb/Reveal";
 import { WORK } from "@/components/aasaanweb/work";
 import { AASAANWEB_WHATSAPP_LABEL, AASAANWEB_WHATSAPP_URL } from "@/components/aasaanweb/whatsapp";
@@ -20,7 +20,6 @@ import "./aasaanweb.css";
  */
 export const metadata: Metadata = aasaanWebPageMeta();
 
-const SIGNUP_URL = "/signup";
 const WORK_URL = "/work";
 
 function unsplash(photo: string, width: number) {
@@ -344,10 +343,10 @@ export default function AasaanWebHome() {
                 it yourself — while you are looking at it.
               </p>
               <div className="studio-hero-actions studio-hero-in">
-                <a href={SIGNUP_URL} className="studio-btn">
+                <a href={START_URL} className="studio-btn">
                   Create your site
                 </a>
-                <a href={SIGNUP_URL} className="studio-btn studio-btn-ghost">
+                <a href={START_URL} className="studio-btn studio-btn-ghost">
                   Update your existing site
                 </a>
               </div>
@@ -550,7 +549,7 @@ export default function AasaanWebHome() {
                   </li>
                 ))}
               </ol>
-              <a href={SIGNUP_URL} className="studio-btn">
+              <a href={START_URL} className="studio-btn">
                 Create your site
               </a>
             </div>
@@ -593,7 +592,7 @@ export default function AasaanWebHome() {
                   </li>
                 ))}
               </ol>
-              <a href={SIGNUP_URL} className="studio-btn studio-btn-teal">
+              <a href={START_URL} className="studio-btn studio-btn-teal">
                 Update your site
               </a>
             </div>
@@ -769,10 +768,10 @@ export default function AasaanWebHome() {
             spot.
           </p>
           <div className="studio-close-actions">
-            <a href={SIGNUP_URL} className="studio-btn">
+            <a href={START_URL} className="studio-btn">
               Create your site
             </a>
-            <a href={SIGNUP_URL} className="studio-btn studio-btn-ghost">
+            <a href={START_URL} className="studio-btn studio-btn-ghost">
               Update your existing site
             </a>
           </div>
