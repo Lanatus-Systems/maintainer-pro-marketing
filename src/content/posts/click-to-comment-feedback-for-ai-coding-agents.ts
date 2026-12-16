@@ -92,6 +92,10 @@ No. A pin is a precise request. A live preview is how the person who asked sees 
 
 No. The reviewer types the request in the chat on the live preview. The message already carries the page address, route and page title they have open, and they can attach a screenshot. The [visual feedback FAQ on the live-preview post](/blog/live-preview-before-pull-request#is-butterneck-a-visual-feedback-tool-for-an-ai-coding-agent) covers this.
 
+### How do I let Cursor or Claude Code read customer feedback?
+
+Give the agent the feedback together with the request. In Butterneck the feedback travels with the change request. The person asking types it in the chat on the live preview and can paste a screenshot or attach up to five files (images, PDF, Word or Excel, up to 8 MB each). Or they label a Jira ticket \`butterneck\` and assign it to a teammate whose Jira account is mapped to a computer that has the project, and the ticket's title, description, latest comments and attached files become the request. The developer's own coding agent (Cursor, Claude Code or Antigravity) reads that alongside the code, and a developer still decides what ships.
+
 ### Does Butterneck open a pull request after the comment?
 
 No. Butterneck never commits, pushes or opens a pull request, and never merges or deploys. The person who asked checks the preview. A developer publishes the change the usual way, or discards it.
