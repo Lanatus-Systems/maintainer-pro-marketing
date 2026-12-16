@@ -19,6 +19,8 @@ const PRODUCT_PAGES_UPDATED = "2026-12-08";
 const PM_PAGE_UPDATED = "2026-12-15";
 /** /ai-software-maintenance: bump when that page's copy changes. */
 const MAINTENANCE_PAGE_UPDATED = "2026-12-15";
+/** /maintain-internal-tools: bump when that page's copy changes. */
+const INTERNAL_TOOLS_PAGE_UPDATED = "2026-12-16";
 const LEGAL_LAST_MODIFIED = new Date(`${LEGAL_UPDATED} 00:00:00 UTC`);
 
 function latestPostDate(): string {
@@ -83,6 +85,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: siteUrl("/integrations/jira"), lastModified: new Date(PRODUCT_PAGES_UPDATED), changeFrequency: "monthly", priority: 0.8 },
     { url: siteUrl("/product-managers"), lastModified: new Date(PM_PAGE_UPDATED), changeFrequency: "monthly", priority: 0.8 },
     { url: siteUrl("/ai-software-maintenance"), lastModified: new Date(MAINTENANCE_PAGE_UPDATED), changeFrequency: "monthly", priority: 0.7 },
+    { url: siteUrl("/maintain-internal-tools"), lastModified: new Date(INTERNAL_TOOLS_PAGE_UPDATED), changeFrequency: "monthly", priority: 0.7 },
     { url: siteUrl(SECURITY.path), lastModified: new Date(SECURITY_UPDATED), changeFrequency: "yearly", priority: 0.4 },
     ...legal,
   ];

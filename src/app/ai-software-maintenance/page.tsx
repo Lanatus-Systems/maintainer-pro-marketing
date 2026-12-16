@@ -297,7 +297,8 @@ export default function AiSoftwareMaintenancePage() {
           · <Link href="/blog/live-preview-before-pull-request">Live preview before the PR</Link>{" "}
           · <Link href="/blog/ai-change-request-policy-template">AI change request policy template</Link>{" "}
           · <Link href="/blog/human-in-the-loop-ai-coding">Human-in-the-loop AI coding</Link>{" "}
-          · <Link href="/integrations/jira">Jira integration</Link> · <Link href="/pricing">Pricing</Link>
+          · <Link href="/integrations/jira">Jira integration</Link> · <Link href="/pricing">Pricing</Link>{" "}
+          · <Link href="/maintain-internal-tools">Maintain the internal tools your team built</Link>
         </p>
       </section>
     </main>
