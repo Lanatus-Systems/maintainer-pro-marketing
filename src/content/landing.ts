@@ -309,6 +309,7 @@ export const FOOTER_NAV = [
   { href: "/pricing", label: "Pricing" },
   { href: "/product-managers", label: "For product managers" },
   { href: "/ai-software-maintenance", label: "AI software maintenance" },
+  { href: "/maintain-internal-tools", label: "Internal tools" },
   { href: "/#faq", label: "FAQ" },
   { href: "/blog", label: "Blog" },
   { href: "/security", label: "Security" },

@@ -35,6 +35,7 @@ export function GET() {
     `- Jira integration: ${siteUrl("/integrations/jira")}`,
     `- For product managers: ${siteUrl("/product-managers")}`,
     `- AI software maintenance (small changes to a live app): ${siteUrl("/ai-software-maintenance")}`,
+    `- Maintaining internal tools your team built (people ask for small changes; a developer decides what ships): ${siteUrl("/maintain-internal-tools")}`,
     `- [Security](${siteUrl(SECURITY.path)}): ${SECURITY.description}`,
     `- Blog: ${siteUrl("/blog")}`,
     ...Object.values(legalPages).map((p) => `- ${p.title}: ${siteUrl(p.path)}`),
