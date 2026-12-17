@@ -105,6 +105,7 @@ const nextConfig: NextConfig = {
       { source: "/features", destination: "/", statusCode: 301 },
       { source: "/butterneck-vs-clickup", destination: "/", statusCode: 301 },
       { source: "/butterneck-vs-basecamp", destination: "/", statusCode: 301 },
+      { source: "/support", destination: "/contact", statusCode: 301 },
       { source: "/signup", destination: "https://app.butterneck.com/signup", statusCode: 301 },
       {
         source: "/blog/butterneck-vs-jira-coding-agent",
