@@ -153,7 +153,7 @@ Yes. With Butterneck, a PM, designer or support lead asks for a change in a chat
 
 ### What should a product manager look for in an AI change request tool?
 
-Four things. You ask on the real screen, not from memory. The AI edits the project's own code, not a mockup. You see the result on a running copy right away. And a developer decides what ships. Then ask the questions in the guardrails list above: where the agent writes, what it can read, what leaves the machine, and whether it can ship by itself. In Butterneck, the developer's own Cursor, Claude Code or Antigravity CLI makes the change on a computer that has the project, and Butterneck never opens a pull request, merges or deploys. For a side-by-side of tools that change an existing app, see [AI tools that let non-developers change an existing app](/blog/tools-for-non-developers-to-change-an-existing-app).
+Four things. You ask on the real screen, not from memory. The AI edits the project's own code, not a mockup. You see the result on a running copy right away. And a developer decides what ships. Then ask the questions in the guardrails list above: where the agent writes, what it can read, what leaves the machine, and whether it can ship by itself. In Butterneck, the developer's own Cursor, Claude Code or Antigravity CLI makes the change on a computer that has the project, and Butterneck never opens a pull request, merges or deploys. For a side-by-side of tools that change an existing app, see [AI tools that let non-developers change an existing app](/blog/tools-for-non-developers-to-change-an-existing-app). For the product manager's side of the flow, see [Butterneck for product managers](/product-managers).
 
 ### What are AI change requests?
 
@@ -209,6 +209,6 @@ Yes. Butterneck doesn't need its own access to your Git host, so there is no Git
 
 ## Try it
 
-[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring a change request from your backlog. Or start on the free plan from [pricing](/pricing). Learn more at [butterneck.com](/).
+[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring a change request from your backlog. Or start on the free plan from [pricing](/pricing), or try an example change on the [sample shop](https://app.butterneck.com/trial), no account needed. Learn more at [butterneck.com](/).
 `,
 };
