@@ -181,7 +181,7 @@ Yes, if the site is code your developers run, for example a Next.js app in your 
 
 ### Can operations teams request changes to an internal admin tool?
 
-Yes, if the admin tool is a web app your developers already run from code. An internal admin screen works the same way as the product: an operations or support lead opens the share link, asks for a clearer column name, filter label or help text in the chat beside the live preview, and checks the result on screen. Use seed data and development keys in the preview, not production data. Keep anything that touches billing, refunds, permissions or customer data with a developer, and a developer still reviews every change and decides whether it ships; Butterneck doesn't commit, push, open a pull request, merge or deploy.
+Yes, if the admin tool is a web app your developers already run from code. An internal admin screen works the same way as the product: an operations or support lead opens the share link, asks for a clearer column name, filter label or help text in the chat beside the live preview, and checks the result on screen. Use seed data and development keys in the preview, not production data. Keep anything that touches billing, refunds, permissions or customer data with a developer, and a developer still reviews every change and decides whether it ships; Butterneck doesn't commit, push, open a pull request, merge or deploy. For keeping internal tools built as code in a repo up to date, see [maintain the internal tools your team built](/maintain-internal-tools).
 
 ### Is the AI allowed to deploy?
 
