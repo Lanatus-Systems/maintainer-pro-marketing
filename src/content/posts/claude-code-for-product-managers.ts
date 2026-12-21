@@ -145,6 +145,6 @@ Not today. The connector runs Claude Code (\`claude\`), Cursor's CLI (\`agent\`)
 
 ## Try it
 
-If your PMs keep asking for small changes that sit in the backlog, [book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and we will run a real request on a live copy. Or see [pricing](/pricing) and start on the free plan.
+If your PMs keep asking for small changes that sit in the backlog, [book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and we will run a real request on a live copy. Or see [pricing](/pricing) and start on the free plan. Or try an example change on the [sample shop](https://app.butterneck.com/trial), no account needed.
 `,
 };

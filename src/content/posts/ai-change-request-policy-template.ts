@@ -280,6 +280,6 @@ No. Butterneck never opens a pull request, never merges and never deploys. A dev
 
 ## Try it
 
-[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring your draft policy. Or check [pricing](/pricing): Starter is free for one developer and one requester, and Pro is $19 per person per month; a workspace owner on Starter can try Pro free for one month. For the wider debate, read [should product managers ship code?](/blog/should-product-managers-ship-code)
+[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring your draft policy. Or check [pricing](/pricing): Starter is free for one developer and one requester, and Pro is $19 per person per month; a workspace owner on Starter can try Pro free for one month. For the wider debate, read [should product managers ship code?](/blog/should-product-managers-ship-code) For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
 `,
 };
