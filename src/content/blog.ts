@@ -28,6 +28,8 @@ import { post as whoLetsNonEng } from "@/content/posts/who-lets-non-engineers-sh
 import { post as supportTeams } from "@/content/posts/ai-change-requests-for-support-teams";
 import { post as buboStory } from "@/content/posts/bubo-and-the-change-that-wanted-to-fly";
 import { post as buboWeek } from "@/content/posts/the-week-between-the-sentence-and-the-project";
+import { post as holidayFreeze } from "@/content/posts/holiday-code-freeze-last-minute-copy-changes";
+import { post as newYearTweaks } from "@/content/posts/new-year-2027-stop-losing-sprints-to-quick-tweaks";
 import { post as saaspocalypseInternalTools } from "@/content/posts/saaspocalypse-internal-tools-maintenance";
 
 export type BlogPost = {
@@ -53,7 +55,7 @@ export type BlogPost = {
   body: string;
 };
 
-export const POSTS: BlogPost[] = [saaspocalypseInternalTools, buboWeek, buboStory, supportTeams, clickToComment, whoLetsNonEng, reporterChecks, lovableAlt, aiAppBuilder, agenticCoding, vibeTeams, adaptl, pmNoEng, nonEngPr, toolsLandscape, previewBeforePr, pmPilot, changeRequestTemplate, claudeCodePms, clogless, aiPrsOwner, policyTemplate, pmsShipCode, itera, pms, jira, aicr, sandboxOnYourMachine, hitlArchitecture, humanInTheLoop, shareLocalApp].sort((a, b) =>
+export const POSTS: BlogPost[] = [newYearTweaks, holidayFreeze, saaspocalypseInternalTools, buboWeek, buboStory, supportTeams, clickToComment, whoLetsNonEng, reporterChecks, lovableAlt, aiAppBuilder, agenticCoding, vibeTeams, adaptl, pmNoEng, nonEngPr, toolsLandscape, previewBeforePr, pmPilot, changeRequestTemplate, claudeCodePms, clogless, aiPrsOwner, policyTemplate, pmsShipCode, itera, pms, jira, aicr, sandboxOnYourMachine, hitlArchitecture, humanInTheLoop, shareLocalApp].sort((a, b) =>
   b.date.localeCompare(a.date)
 );
 
