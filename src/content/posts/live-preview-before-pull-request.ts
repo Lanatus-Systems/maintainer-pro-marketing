@@ -227,6 +227,6 @@ No. Butterneck never opens a pull request, merges or deploys. A developer publis
 
 ## Try it
 
-Starter is free for one developer and one person who requests changes. Pro is USD 19 per person per month, and a workspace owner on Starter can try Pro free for one month. See [pricing](/pricing), or [book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring one small change from your backlog; we'll run it on a live preview.
+Starter is free for one developer and one person who requests changes. Pro is USD 19 per person per month, and a workspace owner on Starter can try Pro free for one month. See [pricing](/pricing), or [book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring one small change from your backlog; we'll run it on a live preview. For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
 `,
 };
