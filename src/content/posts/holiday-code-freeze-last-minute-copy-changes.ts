@@ -90,7 +90,7 @@ Their check means "this is what I asked for". It does not mean "ship it".
 
 ### 5. Leave the diff for a developer to decide
 
-When the requester is happy, the change is waiting as a real code diff on the connected developer computer. A developer reads it, checks it against the freeze policy, and decides: release it before the freeze, ask for an exception, schedule it for the day the freeze ends, or discard it. Butterneck never commits, pushes, opens a pull request, merges, or deploys, so the release decision stays with the developer and the team's usual process.
+When the requester is happy, the change is ready as a real code diff on the connected developer computer. A developer reads it, checks it against the freeze policy, and decides: release it before the freeze, ask for an exception, schedule it for the day the freeze ends, or discard it. Butterneck never commits, pushes, opens a pull request, merges, or deploys, so the release decision stays with the developer and the team's usual process.
 
 ## Handling requests that arrive during the freeze
 
