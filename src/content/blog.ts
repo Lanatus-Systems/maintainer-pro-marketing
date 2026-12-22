@@ -29,6 +29,8 @@ import { post as supportTeams } from "@/content/posts/ai-change-requests-for-sup
 import { post as buboStory } from "@/content/posts/bubo-and-the-change-that-wanted-to-fly";
 import { post as buboWeek } from "@/content/posts/the-week-between-the-sentence-and-the-project";
 import { post as saaspocalypseInternalTools } from "@/content/posts/saaspocalypse-internal-tools-maintenance";
+import { post as buboChristmas } from "@/content/posts/bubo-and-the-christmas-eve-banner";
+import { post as buboNewYear } from "@/content/posts/bubo-and-the-new-year-resolution";
 
 export type BlogPost = {
   slug: string;
@@ -53,7 +55,7 @@ export type BlogPost = {
   body: string;
 };
 
-export const POSTS: BlogPost[] = [saaspocalypseInternalTools, buboWeek, buboStory, supportTeams, clickToComment, whoLetsNonEng, reporterChecks, lovableAlt, aiAppBuilder, agenticCoding, vibeTeams, adaptl, pmNoEng, nonEngPr, toolsLandscape, previewBeforePr, pmPilot, changeRequestTemplate, claudeCodePms, clogless, aiPrsOwner, policyTemplate, pmsShipCode, itera, pms, jira, aicr, sandboxOnYourMachine, hitlArchitecture, humanInTheLoop, shareLocalApp].sort((a, b) =>
+export const POSTS: BlogPost[] = [buboNewYear, buboChristmas, saaspocalypseInternalTools, buboWeek, buboStory, supportTeams, clickToComment, whoLetsNonEng, reporterChecks, lovableAlt, aiAppBuilder, agenticCoding, vibeTeams, adaptl, pmNoEng, nonEngPr, toolsLandscape, previewBeforePr, pmPilot, changeRequestTemplate, claudeCodePms, clogless, aiPrsOwner, policyTemplate, pmsShipCode, itera, pms, jira, aicr, sandboxOnYourMachine, hitlArchitecture, humanInTheLoop, shareLocalApp].sort((a, b) =>
   b.date.localeCompare(a.date)
 );
 
