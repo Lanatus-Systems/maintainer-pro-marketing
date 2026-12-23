@@ -41,7 +41,7 @@ export function organizationJsonLd() {
   };
 }
 
-/** The SoftwareApplication node (Starter free, Pro USD 19 per person a month). No ratings or reviews. unitText lives on UnitPriceSpecification, not Offer. */
+/** The SoftwareApplication node (Starter free, Pro USD 9 a month, then USD 2 per GB). No ratings or reviews. unitText lives on UnitPriceSpecification, not Offer. */
 export function softwareApplicationJsonLd() {
   return {
     "@type": "SoftwareApplication",
@@ -65,15 +65,15 @@ export function softwareApplicationJsonLd() {
       {
         "@type": "Offer",
         name: "Pro",
-        price: "19",
+        price: "9",
         priceCurrency: "USD",
         priceSpecification: {
           "@type": "UnitPriceSpecification",
-          price: "19",
+          price: "9",
           priceCurrency: "USD",
-          unitText: "person / month",
+          unitText: "month",
         },
-        description: "Per person, billed monthly. Annual billing saves 20%.",
+        description: "Workspace price, billed monthly. Includes 5 GB of preview traffic, then $2 per GB. Annual billing saves 20%.",
       },
     ],
     publisher: { "@id": `${SITE_URL}/#organization` },

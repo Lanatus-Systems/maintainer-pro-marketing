@@ -10,6 +10,7 @@ import {
   checkoutPath,
   countryFromTimeZone,
   formatMoney,
+  proTrafficFeature,
   quotePro,
   STARTER_PRO_CONNECTED_COMPUTER_LINE,
 } from "@/lib/pricing";
@@ -38,8 +39,8 @@ export function PricingSection({
           <p className="landing-kicker">Pricing</p>
           <Heading id="pricing-heading">{standalone ? "Pricing" : "Start with your product team"}</Heading>
           <p className="landing-section-lead">
-            Starter is free for one developer and one person who requests changes. Pro is priced
-            per person each month. A larger team is a conversation with us.
+            Starter is free for one developer and one person who requests changes. Pro is a
+            workspace price each month, then preview traffic after the included GB.
           </p>
           {intro}
         </div>
@@ -81,15 +82,23 @@ export function PricingSection({
           const amount = plan.contact
             ? "Custom"
             : plan.priced
-              ? formatMoney(quote.perUserMonthlyMinor, quote.currency)
+              ? formatMoney(quote.monthlyMinor, quote.currency)
               : "Free";
           const note = plan.contact
             ? "We set the limits with you"
             : plan.priced
               ? interval === "year"
                 ? `${formatMoney(quote.totalMinor, quote.currency)} billed annually`
-                : "per person, billed monthly"
+                : "billed monthly"
               : "Starter is free.";
+          const features =
+            plan.id === "pro"
+              ? plan.features.map((feature) =>
+                  feature.includes("preview traffic")
+                    ? proTrafficFeature(quote.currency)
+                    : feature
+                )
+              : plan.features;
           return (
             <article
               key={plan.id}
@@ -103,11 +112,11 @@ export function PricingSection({
                   <s>{formatMoney(quote.unitMinor, quote.currency)}</s>
                 ) : null}
                 <strong>{amount}</strong>
-                {plan.priced ? <span> / person / month</span> : null}
+                {plan.priced ? <span> / month</span> : null}
               </p>
               <p className="landing-price-note">{note}</p>
               <ul>
-                {plan.features.map((feature) => (
+                {features.map((feature) => (
                   <li key={feature}>{feature}</li>
                 ))}
               </ul>

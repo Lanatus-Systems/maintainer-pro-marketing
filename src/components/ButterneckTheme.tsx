@@ -103,7 +103,7 @@ export function ButterneckTheme() {
       });
     }
 
-    // Count up the prices already shown on the page ($0 → $19), then restore the exact text.
+    // Count up the prices already shown on the page ($0 → $9), then restore the exact text.
     const prices = document.querySelectorAll<HTMLElement>(".landing-price-amount strong");
     const countIo = new IntersectionObserver((entries) => {
       for (const entry of entries) {

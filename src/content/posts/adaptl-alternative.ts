@@ -58,7 +58,7 @@ Butterneck does not commit, push, open a pull request, merge or deploy. To be ex
 | Where it runs | Online (EU-hosted) or on your own computer | The connector runs on the developer's connected computer; share link relayed by Butterneck |
 | Jira | Not mentioned on its home page | Label a ticket \`butterneck\`; the preview link is posted back to the ticket |
 | Try before setup | Playground still advertised; URL 404 on 4–5 Nov 2026 re-check | Sample shop (app.butterneck.com/trial), before connecting a computer |
-| Price | "Signing up is free"; no public pricing page found | Starter free; Pro USD 19 per person per month |
+| Price | "Signing up is free"; no public pricing page found | Starter free; Pro USD 9 a month plus $2/GB after 5 GB |
 
 ### The pull request
 
@@ -100,7 +100,7 @@ The files are edited on the developer's connected computer, but not everything s
 
 ### What does each cost?
 
-Adaptl says signing up is free and you pay your AI provider directly; we found no public pricing page. Butterneck Starter is free for one developer and one requester, and Pro is USD 19 per person per month. With both, you pay for your own AI agent. See [pricing](/pricing).
+Adaptl says signing up is free and you pay your AI provider directly; we found no public pricing page. Butterneck Starter is free for one developer and one requester, and Pro is USD 9 a month, then USD 2 per GB after 5 GB. With both, you pay for your own AI agent. See [pricing](/pricing).
 
 ## Try it
 

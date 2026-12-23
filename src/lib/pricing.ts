@@ -10,14 +10,28 @@ export type BillingInterval = "month" | "year";
 export type PlanId = "starter" | "pro" | "custom";
 
 export const PRO_MONTHLY_PRICE = {
-  USD: 19,
-  INR: 1499,
-  AUD: 29,
-  EUR: 18,
-  GBP: 15,
-  CAD: 25,
-  SGD: 25,
-  AED: 70,
+  USD: 9,
+  INR: 710,
+  AUD: 14,
+  EUR: 9,
+  GBP: 7,
+  CAD: 12,
+  SGD: 12,
+  AED: 33,
+} as const;
+
+/** Included preview traffic on Pro, then PRO_GB_PRICE per extra GB. */
+export const PRO_INCLUDED_GB = 5;
+
+export const PRO_GB_PRICE = {
+  USD: 2,
+  INR: 158,
+  AUD: 3,
+  EUR: 2,
+  GBP: 2,
+  CAD: 3,
+  SGD: 3,
+  AED: 7,
 } as const;
 
 export type BillingCurrency = keyof typeof PRO_MONTHLY_PRICE;
@@ -70,9 +84,9 @@ export const BILLING_PLANS: BillingPlan[] = [
     badge: "Most teams",
     highlighted: true,
     features: [
-      "Priced per person. Developers and people who request changes both count.",
+      "One workspace price. Developers and people who request changes are included.",
       "50 private copies of the product",
-      "50 GB of preview traffic a month",
+      "5 GB of preview traffic a month, then $2 per GB",
       "Everything in Starter",
     ],
   },
@@ -85,7 +99,7 @@ export const BILLING_PLANS: BillingPlan[] = [
     badge: "Enterprise",
     highlighted: false,
     features: [
-      "People, copies, and traffic limits agreed with you",
+      "Copies and traffic limits agreed with you",
       "As many connected computers as you need",
       "Everything in Pro",
       "A conversation about how your team will use it",
@@ -184,15 +198,21 @@ export function quotePro(country: string, interval: BillingInterval) {
       ? unitMajor
       : Math.round((unitMajor * (100 - ANNUAL_DISCOUNT_PERCENT)) / 100);
   const unitMinor = unitMajor * 100;
-  const perUserMonthlyMinor = monthlyMajor * 100;
+  const monthlyMinor = monthlyMajor * 100;
   const months = interval === "year" ? 12 : 1;
   return {
     country: market.country,
     currency,
     unitMinor,
-    perUserMonthlyMinor,
-    totalMinor: perUserMonthlyMinor * months,
+    monthlyMinor,
+    perUserMonthlyMinor: monthlyMinor,
+    gbMinor: PRO_GB_PRICE[currency] * 100,
+    totalMinor: monthlyMinor * months,
   };
+}
+
+export function proTrafficFeature(currency: BillingCurrency): string {
+  return `${PRO_INCLUDED_GB} GB of preview traffic a month, then ${formatMoney(PRO_GB_PRICE[currency] * 100, currency)} per GB`;
 }
 
 export function checkoutPath(

@@ -209,6 +209,6 @@ The Cursor, Claude Code, or Antigravity CLI already installed and signed in on t
 
 ## Try it
 
-[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and we will label a real ticket together. Or see [pricing](/pricing): the Starter plan is free and allows one private copy at a time (so one ticket or one chat copy). Each labeled ticket opens its own copy, so regular Jira use needs Pro. Pro is USD 19 per person per month, and a workspace owner on Starter can try Pro free for one month. More at [butterneck.com](/). For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
+[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and we will label a real ticket together. Or see [pricing](/pricing): the Starter plan is free and allows one private copy at a time (so one ticket or one chat copy). Each labeled ticket opens its own copy, so regular Jira use needs Pro. Pro is USD 9 a month, then USD 2 per GB after 5 GB, and a workspace owner on Starter can try Pro free for one month. More at [butterneck.com](/). For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
 `,
 };

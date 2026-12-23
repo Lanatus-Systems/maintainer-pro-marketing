@@ -3,7 +3,12 @@ import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { PricingSection } from "@/components/PricingSection";
 import { pageMeta } from "@/lib/meta";
-import { ANNUAL_DISCOUNT_PERCENT, PRO_MONTHLY_PRICE } from "@/lib/pricing";
+import {
+  ANNUAL_DISCOUNT_PERCENT,
+  PRO_GB_PRICE,
+  PRO_INCLUDED_GB,
+  PRO_MONTHLY_PRICE,
+} from "@/lib/pricing";
 import {
   breadcrumbJsonLd,
   faqPageJsonLd,
@@ -13,9 +18,10 @@ import {
 import { siteUrl, WALKTHROUGH_URL } from "@/lib/site";
 
 const usd = PRO_MONTHLY_PRICE.USD;
+const gbUsd = PRO_GB_PRICE.USD;
 
 /** One quotable sentence for AI assistants and search snippets, built from the plan facts below. */
-const PRICING_DEFINITION = `Butterneck pricing, in short: Starter is free for one developer and one person who requests changes, with one private copy of the product. Pro is $${usd} per person a month (${ANNUAL_DISCOUNT_PERCENT}% off with annual billing), developers and people who request changes both count, and a workspace owner on Starter can try Pro for one month. AI usage isn't included: Butterneck runs on the developer's computer with the coding agent they already use (Claude Code, Cursor or Antigravity), on your team's own plan.`;
+const PRICING_DEFINITION = `Butterneck pricing, in short: Starter is free for one developer and one person who requests changes, with one private copy of the product. Pro is $${usd} a month for the workspace (${ANNUAL_DISCOUNT_PERCENT}% off with annual billing), includes ${PRO_INCLUDED_GB} GB of preview traffic, then $${gbUsd} per GB, and a workspace owner on Starter can try Pro for one month. AI usage isn't included: Butterneck runs on the developer's computer with the coding agent they already use (Claude Code, Cursor or Antigravity), on your team's own plan.`;
 
 /** Visible FAQ on this page; the FAQPage JSON-LD is built from the same items. */
 const PRICING_FAQS = [
@@ -29,17 +35,17 @@ const PRICING_FAQS = [
   {
     q: "How much does Butterneck Pro cost?",
     lines: [
-      `$${usd} per person a month, billed monthly. Annual billing saves ${ANNUAL_DISCOUNT_PERCENT}%.`,
-      "Pro includes 50 private copies of the product and 50 GB of preview traffic a month.",
+      `$${usd} a month for the workspace, billed monthly. Annual billing saves ${ANNUAL_DISCOUNT_PERCENT}%.`,
+      `Pro includes 50 private copies of the product and ${PRO_INCLUDED_GB} GB of preview traffic a month, then $${gbUsd} per GB.`,
       "Prices are set per currency, not converted from US dollars.",
     ],
   },
   {
-    q: "Who counts as a person on Pro?",
+    q: "How does preview traffic pricing work?",
     lines: [
-      "Developers and people who request changes both count.",
-      "People who only open a share link to look at the preview don’t need an account, so they don’t take a seat.",
-      `Example: 2 developers and 3 product managers is 5 people, so $${usd * 5} a month billed monthly.`,
+      `Pro includes ${PRO_INCLUDED_GB} GB of preview traffic a month.`,
+      `After that, extra preview traffic is $${gbUsd} per GB.`,
+      "Starter includes 1 GB of preview traffic a month.",
     ],
   },
   {
@@ -60,7 +66,7 @@ const PRICING_FAQS = [
   {
     q: "Can I try Pro before paying?",
     lines: [
-      "Yes. A workspace owner on Starter can start a one-month Pro trial from the Billing page, once per workspace. The trial covers up to 20 people.",
+      "Yes. A workspace owner on Starter can start a one-month Pro trial from the Billing page, once per workspace.",
       "When the month ends, the workspace goes back to Starter limits unless you subscribe to Pro.",
     ],
   },
@@ -68,7 +74,7 @@ const PRICING_FAQS = [
 
 export const metadata = pageMeta({
   title: `Pricing for AI change requests: free Starter, Pro $${usd}`,
-  description: `AI change requests for product teams: Starter free for 1 developer + 1 requester; Pro $${usd}/person/month with a one-month trial. AI runs on your own coding agent plan.`,
+  description: `AI change requests for product teams: Starter free for 1 developer + 1 requester; Pro $${usd}/month plus $${gbUsd}/GB after ${PRO_INCLUDED_GB} GB, with a one-month trial. AI runs on your own coding agent plan.`,
   path: "/pricing",
 });
 
@@ -101,7 +107,7 @@ export default function PricingPage() {
           <li>
             A workspace owner on Starter can start a one-month Pro trial from the Billing page, once
             per workspace. When the month ends, the workspace goes back to Starter limits unless you
-            subscribe to Pro. The trial includes Pro’s limits for up to 20 people.
+            subscribe to Pro. The trial includes Pro’s limits.
           </li>
           <li>
             Each labeled Jira ticket opens its own private copy, and Starter has one, so regular{" "}
@@ -112,23 +118,21 @@ export default function PricingPage() {
         </ul>
       </section>
 
-      <section className="landing-section" aria-labelledby="seats-heading">
-        <h2 id="seats-heading">Who counts as a person</h2>
+      <section className="landing-section" aria-labelledby="traffic-heading">
+        <h2 id="traffic-heading">Preview traffic</h2>
         <ul className="landing-points">
-          <li>On Pro, developers and people who request changes both count as a person.</li>
           <li>
-            People who only open a share link to look at the preview don’t need an account, so they
-            don’t take a seat.
+            Pro includes {PRO_INCLUDED_GB} GB of preview traffic a month, then ${gbUsd} per GB.
           </li>
+          <li>Starter includes 1 GB of preview traffic a month.</li>
           <li>
-            Example: 2 developers and 3 product managers on Pro is 5 people, so ${usd * 5} a month
-            billed monthly.
+            People who only open a share link to look at the preview don’t need an account.
           </li>
           <li>Prices are set per currency, not converted from US dollars.</li>
         </ul>
         <h2 id="ai-usage-heading">What about AI usage?</h2>
         <ul className="landing-points">
-          <li>AI usage isn’t included in the seat price.</li>
+          <li>AI usage isn’t included in the Pro price.</li>
           <li>
             Butterneck runs on your team’s Claude Code, Cursor or Antigravity plan. Team, enterprise
             or API plans are recommended.

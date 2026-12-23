@@ -154,7 +154,7 @@ No. Butterneck never commits, pushes, opens a pull request, merges, or deploys. 
 
 ### What does it cost to try?
 
-Starter is free for one developer and one requester. Pro is USD 19 per person per month. See [pricing](/pricing) for details.
+Starter is free for one developer and one requester. Pro is USD 9 a month, then USD 2 per GB after 5 GB. See [pricing](/pricing) for details.
 
 ## Try it
 
