@@ -125,6 +125,6 @@ No. This is a reading of four companies' own posts about how they let non-engine
 
 ## Try it
 
-[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring one small change from your backlog. We will run it on a live preview. Or see [pricing](/pricing) and try an example change on the [sample shop](https://app.butterneck.com/trial) before connecting a computer.
+[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring one small change from your backlog. We will run it on a live preview. Or see [pricing](/pricing) and try an example change on the [sample shop](https://app.butterneck.com/trial) before connecting a computer. For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
 `,
 };
