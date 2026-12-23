@@ -74,7 +74,7 @@ export const JIRA = [
       "Assign it to a teammate whose Jira account is mapped to a computer that has the project.",
       "If the assignee isn’t mapped, nothing starts. The Jira page in Butterneck shows why.",
       "Butterneck opens its own copy of the project, named after the ticket.",
-      "Each ticket’s copy counts toward your plan’s private copies: 1 on Starter (one ticket or one chat copy at a time), 50 on Pro.",
+      "Preview traffic from each ticket’s copy counts toward your plan.",
       "The title, description, latest comments, and attached files become the request.",
     ],
   },
@@ -177,7 +177,7 @@ export const JIRA_PER_TICKET_FAQ = {
   lines: [
     "Yes. Each ticket labeled butterneck opens its own copy of the project, named after the ticket, and that copy's live preview link is posted back on the ticket. Two tickets in progress don't share one staging site.",
     "Unlike a pull request preview environment, nothing has to be pushed first and no CI pipeline or deploy runs. The copy is on the assignee's connected computer, where the app already runs, and the coding agent signed in there (Cursor, Claude Code or Antigravity) makes the change in it.",
-    "Private copies count toward your plan: 1 on Starter, 50 on Pro, so regular Jira use needs Pro. Butterneck does not commit, push, open a pull request, merge or deploy; a developer decides what ships.",
+    "Preview traffic from those copies counts toward your plan. Butterneck does not commit, push, open a pull request, merge or deploy; a developer decides what ships.",
   ],
 } as const;
 

@@ -89,7 +89,7 @@ If your team needs written rules for who can ask the AI for what, start from our
 
 ## What it costs
 
-Starter is free for one developer and one person who asks for changes. Pro is USD 9 a month, then USD 2 per GB after 5 GB, billed monthly, with 20% off annual billing. People who only open a share link to look do not need an account. You keep paying for your own coding assistant subscription, on a plan that allows use on your team's behalf (see the note on plans and terms below). A workspace owner on Starter can also start a one-month Pro trial from the Billing page, once per workspace. Details on [pricing](/pricing).
+Starter is free, with 100 MB of preview traffic a month. Pro is USD 9 a month, then USD 2 per GB after 5 GB, billed monthly, with 20% off annual billing. People who only open a share link to look do not need an account. You keep paying for your own coding assistant subscription, on a plan that allows use on your team's behalf (see the note on plans and terms below). A workspace owner on Starter can also start a one-month Pro trial from the Billing page, once per workspace. Details on [pricing](/pricing).
 
 ## FAQ
 
@@ -111,7 +111,7 @@ They can, and for pairing with another developer that often works well. A shared
 
 ### Does each PM need their own Claude Code or Cursor subscription?
 
-They don't run or sign in to a coding tool themselves. Requests from the live preview run on the coding CLI already signed in on the developer's connected computer (Claude Code, Cursor's agent CLI, or Antigravity), so check that its plan allows use on your team's behalf; whether that means extra seats with your AI vendor depends on its terms (see the note below). On Pro, people who send requests are included in the workspace price; Starter includes one developer and one requester for free.
+They don't run or sign in to a coding tool themselves. Requests from the live preview run on the coding CLI already signed in on the developer's connected computer (Claude Code, Cursor's agent CLI, or Antigravity), so check that its plan allows use on your team's behalf; whether that means extra seats with your AI vendor depends on its terms (see the note below). On Pro, people who send requests are included in the workspace price; Starter is free, with 100 MB of preview traffic a month.
 
 **A note on plans and terms.** Butterneck runs requests through the AI coding tool your developer is already signed into, so that tool's terms apply. The signed-in plan must allow use on your team's behalf. Personal and consumer plans (Claude Pro or Max, Cursor's individual plans, personal Google AI plans) may not. Anthropic's consumer terms, for example, say you "may not make your Account available to anyone else," and Claude Code's docs say Pro and Max limits "assume ordinary, individual usage." Team, Business or Enterprise plans, where each person has a seat, or an organization API key (Anthropic Console, Gemini API / Vertex AI) are the safer fit. Check your plan's terms or ask your vendor. This is not legal advice.
 
@@ -133,7 +133,7 @@ The files are edited on the connected computer. But the coding CLI sends code co
 
 ### Is there a free plan?
 
-Yes. Starter is free for one developer and one person who asks for changes.
+Yes. Starter is free, with 100 MB of preview traffic a month.
 
 ### Can designers use Claude Code this way too?
 

@@ -60,7 +60,7 @@ export function softwareApplicationJsonLd() {
         name: "Starter",
         price: "0",
         priceCurrency: "USD",
-        description: "Free for one developer and one person who requests changes.",
+        description: "Free, with 100 MB of preview traffic a month.",
       },
       {
         "@type": "Offer",

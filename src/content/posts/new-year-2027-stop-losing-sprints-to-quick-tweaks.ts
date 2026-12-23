@@ -132,7 +132,7 @@ On a connected developer computer that already has the project and the developer
 
 ### What does it cost?
 
-Starter is free for one developer and one requester. Pro is USD 9 a month, then USD 2 per GB after 5 GB. See [pricing](/pricing) for details.
+Starter is free, with 100 MB of preview traffic a month. Pro is USD 9 a month, then USD 2 per GB after 5 GB. See [pricing](/pricing) for details.
 
 ## Try it
 

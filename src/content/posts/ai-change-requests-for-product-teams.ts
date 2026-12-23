@@ -193,7 +193,7 @@ Whichever model the developer's Cursor, Claude Code, or Antigravity CLI is set t
 
 ### How much does it cost?
 
-Starter is free for one developer and one requester. Pro is USD 9 a month, then USD 2 per GB after 5 GB, with 20% off annual billing and local-currency pricing, and a workspace owner on Starter can try Pro for one month. See [pricing](/pricing).
+Starter is free, with 100 MB of preview traffic a month. Pro is USD 9 a month, then USD 2 per GB after 5 GB, with 20% off annual billing and local-currency pricing, and a workspace owner on Starter can try Pro for one month. See [pricing](/pricing).
 
 ### Can AI automate small change requests from the product backlog?
 

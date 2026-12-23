@@ -20,6 +20,9 @@ export const PRO_MONTHLY_PRICE = {
   AED: 33,
 } as const;
 
+/** Included preview traffic on Starter, sized for a trial. */
+export const STARTER_INCLUDED_MB = 100;
+
 /** Included preview traffic on Pro, then PRO_GB_PRICE per extra GB. */
 export const PRO_INCLUDED_GB = 5;
 
@@ -62,15 +65,13 @@ export const BILLING_PLANS: BillingPlan[] = [
   {
     id: "starter",
     name: "Starter",
-    blurb: "One product, and the person who requests the changes.",
+    blurb: "Try Butterneck with a small monthly traffic allowance.",
     priced: false,
     contact: false,
     badge: "",
     highlighted: false,
     features: [
-      "1 developer and 1 person who requests changes",
-      "1 private copy of the product",
-      "1 GB of preview traffic a month",
+      "100 MB of preview traffic a month",
       "A live preview and chat on that copy",
       "The AI only edits the project you connect",
     ],
@@ -78,14 +79,13 @@ export const BILLING_PLANS: BillingPlan[] = [
   {
     id: "pro",
     name: "Pro",
-    blurb: "For a company that reviews changes with more than a couple of people.",
+    blurb: "For a team that uses Butterneck through the month.",
     priced: true,
     contact: false,
     badge: "Most teams",
     highlighted: true,
     features: [
       "One workspace price. Developers and people who request changes are included.",
-      "50 private copies of the product",
       "5 GB of preview traffic a month, then $2 per GB",
       "Everything in Starter",
     ],
@@ -93,23 +93,18 @@ export const BILLING_PLANS: BillingPlan[] = [
   {
     id: "custom",
     name: "Custom",
-    blurb: "More than Pro. We agree the limits with you.",
+    blurb: "More than Pro. We agree the traffic with you.",
     priced: false,
     contact: true,
     badge: "Enterprise",
     highlighted: false,
     features: [
-      "Copies and traffic limits agreed with you",
-      "As many connected computers as you need",
+      "Traffic limits agreed with you",
       "Everything in Pro",
       "A conversation about how your team will use it",
     ],
   },
 ];
-
-/** Shown once under the Starter and Pro cards, not on Custom. */
-export const STARTER_PRO_CONNECTED_COMPUTER_LINE =
-  "Starter and Pro: 1 connected computer per user.";
 
 const MONEY_PREFIX: Record<string, string> = {
   USD: "$",

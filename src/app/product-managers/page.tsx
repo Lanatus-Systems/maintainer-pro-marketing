@@ -111,7 +111,7 @@ const PM_FAQS = [
     q: "Can a Jira ticket start the request?",
     lines: [
       "Yes. Connect Jira Cloud once, add the label butterneck to the ticket, and assign it to a teammate whose Jira account is mapped to a computer that has the project.",
-      "A short note and a live preview link go back on the ticket, and you can keep refining the change in plain words. Each labeled ticket counts toward your plan's private copies; see Pricing.",
+      "A short note and a live preview link go back on the ticket, and you can keep refining the change in plain words. Preview traffic from those copies counts toward your plan; see Pricing.",
     ],
   },
   {

@@ -167,7 +167,7 @@ Before you send it, write the first requests with [the change request template f
 ### Week 3: normal volume
 
 - Requesters ask for changes as they come up, not saved for the pilot.
-- If you use Jira, try a few requests that start from a labeled ticket instead of the chat. Each ticket opens its own copy, so this step needs Pro.
+- If you use Jira, try a few requests that start from a labeled ticket instead of the chat. Each ticket opens its own copy, and that preview traffic counts toward the plan.
 - Weekly review: look at the dropped requests. Were they out of scope, unclear, or did the agent get them wrong? Each has a different fix.
 
 ### Week 4: decide
@@ -220,7 +220,7 @@ The guardrails in the proposal map to the product:
 
 For writing the requests themselves, give your requesters [how to write a change request for an AI coding agent](/blog/how-to-write-a-change-request-for-ai). Its five-line template (where, now, want, keep, check) makes requests easier to review, and the **Check** line doubles as the requester's sign-off on the preview. For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
 
-On cost: the Starter plan is free for one developer and one requester, with one private copy, which is enough to try the chat flow with one PM. Each Jira ticket opens its own copy, so a pilot that uses Jira or more than one PM needs Pro ($9 a month, then $2 per GB after 5 GB). A one-month Pro trial fits the 4-week pilot: a workspace owner on Starter can start it from the Billing page, once per workspace, and when it ends the workspace goes back to Starter unless you subscribe. AI usage runs on your team's own coding assistant plan, not on Butterneck. See [pricing](/pricing).
+On cost: the Starter plan is free, with 100 MB of preview traffic a month, which is enough to try the chat flow. A longer pilot, or heavier preview use, fits Pro ($9 a month, then $2 per GB after 5 GB). A one-month Pro trial fits the 4-week pilot: a workspace owner on Starter can start it from the Billing page, once per workspace, and when it ends the workspace goes back to Starter unless you subscribe. AI usage runs on your team's own coding assistant plan, not on Butterneck. See [pricing](/pricing).
 
 **See it before you set anything up:** [try an example change on a sample shop](https://app.butterneck.com/trial), no account needed, before connecting a computer. On your own project, the edit runs on a developer's connected computer. Your team still decides what goes live.
 
@@ -260,6 +260,6 @@ No. The requester describes the change and checks it on a live preview. The deve
 
 ## Try it
 
-[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring the in-scope list from your backlog; we'll run one of the changes on a live copy. Or see [pricing](/pricing): the free plan is enough to try the chat flow with one PM, and a pilot with Jira or more PMs needs Pro.
+[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring the in-scope list from your backlog; we'll run one of the changes on a live copy. Or see [pricing](/pricing): the free plan is enough to try the chat flow, and a longer pilot fits Pro.
 `,
 };

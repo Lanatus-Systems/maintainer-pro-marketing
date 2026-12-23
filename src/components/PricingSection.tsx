@@ -12,7 +12,6 @@ import {
   formatMoney,
   proTrafficFeature,
   quotePro,
-  STARTER_PRO_CONNECTED_COMPUTER_LINE,
 } from "@/lib/pricing";
 import { appUrl } from "@/lib/site";
 
@@ -39,7 +38,7 @@ export function PricingSection({
           <p className="landing-kicker">Pricing</p>
           <Heading id="pricing-heading">{standalone ? "Pricing" : "Start with your product team"}</Heading>
           <p className="landing-section-lead">
-            Starter is free for one developer and one person who requests changes. Pro is a
+            Starter is free, with 100 MB of preview traffic a month. Pro is a
             workspace price each month, then preview traffic after the included GB.
           </p>
           {intro}
@@ -85,7 +84,7 @@ export function PricingSection({
               ? formatMoney(quote.monthlyMinor, quote.currency)
               : "Free";
           const note = plan.contact
-            ? "We set the limits with you"
+            ? "We set the traffic with you"
             : plan.priced
               ? interval === "year"
                 ? `${formatMoney(quote.totalMinor, quote.currency)} billed annually`
@@ -144,9 +143,6 @@ export function PricingSection({
           );
         })}
       </div>
-      <p className="landing-quiet landing-price-shared-note">
-        {STARTER_PRO_CONNECTED_COMPUTER_LINE}
-      </p>
     </section>
   );
 }

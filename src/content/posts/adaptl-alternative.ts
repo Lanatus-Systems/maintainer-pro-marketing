@@ -100,7 +100,7 @@ The files are edited on the developer's connected computer, but not everything s
 
 ### What does each cost?
 
-Adaptl says signing up is free and you pay your AI provider directly; we found no public pricing page. Butterneck Starter is free for one developer and one requester, and Pro is USD 9 a month, then USD 2 per GB after 5 GB. With both, you pay for your own AI agent. See [pricing](/pricing).
+Adaptl says signing up is free and you pay your AI provider directly; we found no public pricing page. Butterneck Starter is free, with 100 MB of preview traffic a month, and Pro is USD 9 a month, then USD 2 per GB after 5 GB. With both, you pay for your own AI agent. See [pricing](/pricing).
 
 ## Try it
 

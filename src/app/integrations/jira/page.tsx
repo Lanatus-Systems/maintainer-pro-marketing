@@ -67,8 +67,8 @@ export default function JiraIntegrationPage() {
           built by the AI coding agent the developer already uses (Cursor, Claude Code or Antigravity),
           on the connected developer computer. A live preview link comes back on the ticket, and the requester can keep
           refining it in plain words. Butterneck does not commit, push or open a pull request; a developer decides first what ships,
-          and Butterneck never merges or deploys. Each labeled ticket opens its own private copy:
-          Starter has one, Pro (USD 9 a month, then USD 2 per GB after 5 GB) has 50. A workspace owner on Starter can try Pro free for one month.
+          and Butterneck never merges or deploys. Each labeled ticket opens its own private copy.
+          Starter is free with 100 MB of preview traffic a month. Pro is USD 9 a month, then USD 2 per GB after 5 GB. A workspace owner on Starter can try Pro free for one month.
         </p>
         <div className="landing-cta">
           <a href={appUrl("/signup")} className="landing-btn primary" data-ga-location="jira_page">

@@ -221,7 +221,7 @@ Start from the request, not the code. Read what the person asked for and the con
 
 ## Try it
 
-Starter is free for one developer and one person who asks for changes. Pro is USD 9 a month, then USD 2 per GB after 5 GB, with 20% off annual billing. See [pricing](/pricing), or [the FAQ](/#faq) for who publishes and where file changes happen. A workspace owner on Starter can also try Pro free for one month. For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
+Starter is free, with 100 MB of preview traffic a month. Pro is USD 9 a month, then USD 2 per GB after 5 GB, with 20% off annual billing. See [pricing](/pricing), or [the FAQ](/#faq) for who publishes and where file changes happen. A workspace owner on Starter can also try Pro free for one month. For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
 
 Let them ask. You decide what goes live.
 `,

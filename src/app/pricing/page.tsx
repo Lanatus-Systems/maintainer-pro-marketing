@@ -8,6 +8,7 @@ import {
   PRO_GB_PRICE,
   PRO_INCLUDED_GB,
   PRO_MONTHLY_PRICE,
+  STARTER_INCLUDED_MB,
 } from "@/lib/pricing";
 import {
   breadcrumbJsonLd,
@@ -21,22 +22,22 @@ const usd = PRO_MONTHLY_PRICE.USD;
 const gbUsd = PRO_GB_PRICE.USD;
 
 /** One quotable sentence for AI assistants and search snippets, built from the plan facts below. */
-const PRICING_DEFINITION = `Butterneck pricing, in short: Starter is free for one developer and one person who requests changes, with one private copy of the product. Pro is $${usd} a month for the workspace (${ANNUAL_DISCOUNT_PERCENT}% off with annual billing), includes ${PRO_INCLUDED_GB} GB of preview traffic, then $${gbUsd} per GB, and a workspace owner on Starter can try Pro for one month. AI usage isn't included: Butterneck runs on the developer's computer with the coding agent they already use (Claude Code, Cursor or Antigravity), on your team's own plan.`;
+const PRICING_DEFINITION = `Butterneck pricing, in short: Starter is free, with ${STARTER_INCLUDED_MB} MB of preview traffic a month. Pro is $${usd} a month for the workspace (${ANNUAL_DISCOUNT_PERCENT}% off with annual billing), includes ${PRO_INCLUDED_GB} GB of preview traffic, then $${gbUsd} per GB, and a workspace owner on Starter can try Pro for one month. AI usage isn't included: Butterneck runs on the developer's computer with the coding agent they already use (Claude Code, Cursor or Antigravity), on your team's own plan.`;
 
 /** Visible FAQ on this page; the FAQPage JSON-LD is built from the same items. */
 const PRICING_FAQS = [
   {
     q: "Is Butterneck free?",
     lines: [
-      "Yes, on Starter. It is free for one developer and one person who requests changes, with one private copy of the product and 1 GB of preview traffic a month.",
-      "The Elm & Fern sample shop that a new workspace opens with doesn't count toward that copy.",
+      `Yes, on Starter. It is free, with ${STARTER_INCLUDED_MB} MB of preview traffic a month.`,
+      "The Elm & Fern sample shop that a new workspace opens with doesn't count toward that traffic.",
     ],
   },
   {
     q: "How much does Butterneck Pro cost?",
     lines: [
       `$${usd} a month for the workspace, billed monthly. Annual billing saves ${ANNUAL_DISCOUNT_PERCENT}%.`,
-      `Pro includes 50 private copies of the product and ${PRO_INCLUDED_GB} GB of preview traffic a month, then $${gbUsd} per GB.`,
+      `Pro includes ${PRO_INCLUDED_GB} GB of preview traffic a month, then $${gbUsd} per GB.`,
       "Prices are set per currency, not converted from US dollars.",
     ],
   },
@@ -45,15 +46,15 @@ const PRICING_FAQS = [
     lines: [
       `Pro includes ${PRO_INCLUDED_GB} GB of preview traffic a month.`,
       `After that, extra preview traffic is $${gbUsd} per GB.`,
-      "Starter includes 1 GB of preview traffic a month.",
+      `Starter includes ${STARTER_INCLUDED_MB} MB of preview traffic a month.`,
     ],
   },
   {
     q: "Is the Jira integration included?",
     lines: [
       "Yes, on every plan, including Starter.",
-      "Each labeled ticket opens its own private copy, and private copies count toward your plan: 1 on Starter, 50 on Pro. So Starter fits one ticket or one chat copy at a time, and regular Jira use needs Pro.",
-      "You can try it on Pro for a month first.",
+      "Each labeled ticket opens its own private copy. Preview traffic from those copies counts toward your plan.",
+      "You can try Pro for a month first.",
     ],
   },
   {
@@ -74,7 +75,7 @@ const PRICING_FAQS = [
 
 export const metadata = pageMeta({
   title: `Pricing for AI change requests: free Starter, Pro $${usd}`,
-  description: `AI change requests for product teams: Starter free for 1 developer + 1 requester; Pro $${usd}/month plus $${gbUsd}/GB after ${PRO_INCLUDED_GB} GB, with a one-month trial. AI runs on your own coding agent plan.`,
+  description: `AI change requests for product teams: Starter free with ${STARTER_INCLUDED_MB} MB of preview traffic; Pro $${usd}/month plus $${gbUsd}/GB after ${PRO_INCLUDED_GB} GB, with a one-month trial. AI runs on your own coding agent plan.`,
   path: "/pricing",
 });
 
@@ -110,9 +111,9 @@ export default function PricingPage() {
             subscribe to Pro. The trial includes Pro’s limits.
           </li>
           <li>
-            Each labeled Jira ticket opens its own private copy, and Starter has one, so regular{" "}
-            <a href="/integrations/jira">Jira use</a> needs Pro. A trial month is enough to try it
-            for real, or to run a{" "}
+            Each labeled Jira ticket opens its own private copy. Regular{" "}
+            <a href="/integrations/jira">Jira use</a> is included, and preview traffic counts toward
+            the plan. A trial month is enough to try it for real, or to run a{" "}
             <a href="/blog/pm-change-request-pilot-proposal">4-week PM change request pilot</a>.
           </li>
         </ul>
@@ -124,7 +125,7 @@ export default function PricingPage() {
           <li>
             Pro includes {PRO_INCLUDED_GB} GB of preview traffic a month, then ${gbUsd} per GB.
           </li>
-          <li>Starter includes 1 GB of preview traffic a month.</li>
+          <li>Starter includes {STARTER_INCLUDED_MB} MB of preview traffic a month.</li>
           <li>
             People who only open a share link to look at the preview don’t need an account.
           </li>
