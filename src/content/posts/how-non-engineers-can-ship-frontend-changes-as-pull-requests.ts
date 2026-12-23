@@ -107,6 +107,6 @@ No. Butterneck works on a project folder that runs on the developer's computer. 
 
 ### Is there a free plan?
 
-Yes. Starter is free for one developer and one requester. Pro is USD 9 a month, then USD 2 per GB after 5 GB. See [pricing](/pricing). For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
+Yes. Starter is free for one developer and one person who requests changes. Pro is USD 9 a month, then USD 2 per GB after 5 GB. See [pricing](/pricing). For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
 `,
 };

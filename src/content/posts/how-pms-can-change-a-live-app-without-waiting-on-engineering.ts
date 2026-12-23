@@ -177,6 +177,6 @@ Butterneck runs on a developer's computer, where the project already runs, so th
 
 ## Try it
 
-[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring a real change your team has been waiting on. Or check [pricing](/pricing): Starter is free for one developer and one requester, and a workspace owner on Starter can try Pro free for one month. Learn more at [butterneck.com](/).
+[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring a real change your team has been waiting on. Or check [pricing](/pricing): Starter is free for one developer and one person who requests changes, and a workspace owner on Starter can try Pro free for one month. Learn more at [butterneck.com](/).
 `,
 };

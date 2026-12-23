@@ -193,7 +193,7 @@ Whichever model the developer's Cursor, Claude Code, or Antigravity CLI is set t
 
 ### How much does it cost?
 
-Starter is free for one developer and one requester. Pro is USD 9 a month, then USD 2 per GB after 5 GB, with 20% off annual billing and local-currency pricing, and a workspace owner on Starter can try Pro for one month. See [pricing](/pricing).
+Starter is free for one developer and one person who requests changes. Pro is USD 9 a month, then USD 2 per GB after 5 GB, with 20% off annual billing and local-currency pricing, and a workspace owner on Starter can try Pro for one month. See [pricing](/pricing).
 
 ### Can AI automate small change requests from the product backlog?
 
@@ -209,6 +209,6 @@ Yes. Butterneck doesn't need its own access to your Git host, so there is no Git
 
 ## Try it
 
-[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring a change request from your backlog. Or start on the free plan from [pricing](/pricing), or try an example change on the [sample shop](https://app.butterneck.com/trial), no account needed. Learn more at [butterneck.com](/).
+[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring a change request from your backlog. Or start on the free Starter plan from [pricing](/pricing), or try an example change on the [sample shop](https://app.butterneck.com/trial), no account needed. Learn more at [butterneck.com](/).
 `,
 };

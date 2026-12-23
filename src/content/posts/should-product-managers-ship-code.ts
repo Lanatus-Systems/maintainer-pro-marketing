@@ -141,7 +141,7 @@ No. Butterneck never opens a pull request, never merges and never deploys. The d
 
 ## Try it
 
-[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring a small change your PMs have been waiting on. Or check [pricing](/pricing): Starter is free for one developer and one requester, and Pro is $9 a month, then $2 per GB after 5 GB. A workspace owner on Starter can also try Pro free for one month. Learn more at [butterneck.com](/). Or try an example change on the [sample shop](https://app.butterneck.com/trial), no account needed.
+[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring a small change your PMs have been waiting on. Or check [pricing](/pricing): Starter is free for one developer and one person who requests changes, and Pro is $9 a month, then $2 per GB after 5 GB. A workspace owner on Starter can also try Pro free for one month. Learn more at [butterneck.com](/). Or try an example change on the [sample shop](https://app.butterneck.com/trial), no account needed.
 
 Correction (27 Oct 2026): an earlier version misstated two figures from the study (Jira issues resolved and comments per PR); they now match the [paper](https://fion.ac/jellyfish.pdf).
 

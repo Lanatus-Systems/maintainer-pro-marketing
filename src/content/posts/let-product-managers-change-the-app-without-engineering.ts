@@ -88,6 +88,6 @@ Ask again on the same preview until it's right, or stop the turn. Each turn reco
 
 ### What does it cost?
 
-Butterneck Starter is free for one developer and one person requesting changes. Pro is USD 9 a month, then USD 2 per GB after 5 GB. You also pay for your own coding agent. See [pricing](/pricing).
+Butterneck Starter is free for one developer and one person who requests changes. Pro is USD 9 a month, then USD 2 per GB after 5 GB. You also pay for your own coding agent. See [pricing](/pricing).
 `,
 };

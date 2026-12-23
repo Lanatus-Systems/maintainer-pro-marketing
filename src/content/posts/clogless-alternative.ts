@@ -79,7 +79,7 @@ Clogless covers more ground: six ticketing tools (Butterneck supports only Jira 
 
 Clogless lists Starter at $99 per month and Team at $489 per month, billed monthly on an annual commitment (as of Oct 30, 2026, per [Clogless's pricing page](https://clogless.ai/pricing)), plus Enterprise through sales. Starter includes 1 project or repo and 2 environments; Team includes 4 and 8. AI usage is listed as "Credit / BYOK". We did not see a per-seat price on the page.
 
-Butterneck has a free Starter plan for one developer and one person who asks for changes. Pro is USD 9 a month, then USD 2 per GB after 5 GB, billed monthly, with 20% off annual billing. You also pay for your own coding assistant subscription. Details on [pricing](/pricing). A workspace owner on Starter can also start a one-month Pro trial from the Billing page, once per workspace.
+Butterneck has a free Starter plan for one developer and one person who requests changes. Pro is USD 9 a month, then USD 2 per GB after 5 GB, billed monthly, with 20% off annual billing. You also pay for your own coding assistant subscription. Details on [pricing](/pricing). A workspace owner on Starter can also start a one-month Pro trial from the Billing page, once per workspace.
 
 ## Side by side
 
@@ -149,10 +149,10 @@ The files are edited on the connected computer, and Butterneck does not run its 
 
 ### Can I try Butterneck for free?
 
-Yes. Starter is free for one developer and one person asking for changes, and a workspace owner can start a one-month Pro trial from the Billing page.
+Yes. Starter is free for one developer and one person who requests changes, and a workspace owner can start a one-month Pro trial from the Billing page.
 
 ## Try it
 
-If your team's small changes stall in the backlog, [book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and we will run a real request on a live copy. Or see [pricing](/pricing) and start on the free plan. If you are comparing other tools too, we also wrote an [Itera alternative](/blog/itera-alternative) comparison. For a wider comparison, see [AI tools that let non-developers change an existing web app](/blog/tools-for-non-developers-to-change-an-existing-app).
+If your team's small changes stall in the backlog, [book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and we will run a real request on a live copy. Or see [pricing](/pricing) and start on the free Starter plan. If you are comparing other tools too, we also wrote an [Itera alternative](/blog/itera-alternative) comparison. For a wider comparison, see [AI tools that let non-developers change an existing web app](/blog/tools-for-non-developers-to-change-an-existing-app).
 `,
 };

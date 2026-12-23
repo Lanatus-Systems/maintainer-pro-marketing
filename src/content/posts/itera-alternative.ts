@@ -85,7 +85,7 @@ Butterneck has a Jira Cloud integration. Add the label \`butterneck\` to a ticke
 
 Itera lists two plans: Builder at €30 per seat per month with 5 iterations per month, and Unlimited at €100 per seat per month with unlimited iterations. Its site says "One seat per builder. Collaborators are always free." and that it is "Currently free for early partners".
 
-Butterneck has a free Starter plan for one developer and one requester with one private copy. Pro is USD 9 a month (also priced in INR, EUR, GBP, AUD, CAD, SGD, and AED), with 20% off annual billing, 50 private copies, 5 GB of preview traffic per month, then USD 2 per GB. You also pay for your own coding agent subscription. Details on [pricing](/pricing). A workspace owner on Starter can also start a one-month Pro trial from the Billing page, once per workspace.
+Butterneck has a free Starter plan for one developer and one person who requests changes, with one private copy. Pro is USD 9 a month (also priced in INR, EUR, GBP, AUD, CAD, SGD, and AED), with 20% off annual billing, 50 private copies, 5 GB of preview traffic per month, then USD 2 per GB. You also pay for your own coding agent subscription. Details on [pricing](/pricing). A workspace owner on Starter can also start a one-month Pro trial from the Billing page, once per workspace.
 
 ## When Itera is likely the better fit
 
@@ -139,10 +139,10 @@ Itera's site lists Claude Code, Codex, Cursor, and Copilot. Butterneck supports 
 
 ### Can I try Butterneck for free?
 
-Yes. Starter is free for one developer and one person asking for changes, and a workspace owner can start a one-month Pro trial from the Billing page.
+Yes. Starter is free for one developer and one person who requests changes, and a workspace owner can start a one-month Pro trial from the Billing page.
 
 ## Try it
 
-If your team's small changes stall in handoffs, [book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and we will run a real request on a live copy. Or see [pricing](/pricing) and start on the free plan. More on the product at [butterneck.com](/). Comparing a cloud-sandbox tool too? Read our [Clogless alternative](/blog/clogless-alternative) comparison. For a wider comparison, see [AI tools that let non-developers change an existing web app](/blog/tools-for-non-developers-to-change-an-existing-app).
+If your team's small changes stall in handoffs, [book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and we will run a real request on a live copy. Or see [pricing](/pricing) and start on the free Starter plan. More on the product at [butterneck.com](/). Comparing a cloud-sandbox tool too? Read our [Clogless alternative](/blog/clogless-alternative) comparison. For a wider comparison, see [AI tools that let non-developers change an existing web app](/blog/tools-for-non-developers-to-change-an-existing-app).
 `,
 };

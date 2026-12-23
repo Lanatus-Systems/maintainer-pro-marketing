@@ -137,7 +137,7 @@ export default async function BlogPostPage({ params }: Params) {
       <aside className="blog-cta">
         <h2>Try {brand.name} on your own project</h2>
         <p className="muted">
-          Starter is free for one developer and one person who asks for changes.{" "}
+          Starter is free for one developer and one person who requests changes.{" "}
           {!isAasaanWeb && <>A workspace owner can also try Pro for one month.{" "}</>}
           <Link href="/pricing">See pricing</Link>.
         </p>

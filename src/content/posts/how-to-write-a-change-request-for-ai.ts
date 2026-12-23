@@ -176,6 +176,6 @@ Then check the preview in every language you changed. If the wording has legal w
 
 ## Try it
 
-[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring a real request your team has been waiting on. We will run it on a live copy. Or see [pricing](/pricing) and start on the free plan; a workspace owner on Starter can also try Pro free for one month. Or try an example change on the [sample shop](https://app.butterneck.com/trial), no account needed.
+[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring a real request your team has been waiting on. We will run it on a live copy. Or see [pricing](/pricing) and start on the free Starter plan; a workspace owner on Starter can also try Pro free for one month. Or try an example change on the [sample shop](https://app.butterneck.com/trial), no account needed.
 `,
 };

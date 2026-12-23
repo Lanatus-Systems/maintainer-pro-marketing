@@ -182,7 +182,7 @@ Yes. Some open-source review tools proxy your dev server and add a comment layer
 
 ## Try it
 
-Starter is free for one developer and one person who asks for changes, with one private copy and 1 GB of preview traffic a month. Pro is USD 9 a month, includes 5 GB of preview traffic then USD 2 per GB, and adds more copies, and a workspace owner on Starter can try Pro for one month from the Billing page. See [pricing](/pricing) for the details, or read [how it works](/#how-it-works) on the home page. Or try an example change on the [sample shop](https://app.butterneck.com/trial), no account needed. For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
+Starter is free for one developer and one person who requests changes, with one private copy and 1 GB of preview traffic a month. Pro is USD 9 a month, includes 5 GB of preview traffic then USD 2 per GB, and adds more copies, and a workspace owner on Starter can try Pro for one month from the Billing page. See [pricing](/pricing) for the details, or read [how it works](/#how-it-works) on the home page. Or try an example change on the [sample shop](https://app.butterneck.com/trial), no account needed. For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
 
 The change is usually small. Getting the request to the project is what takes the week. A link to the app that's already running on your computer removes most of that.
 `,

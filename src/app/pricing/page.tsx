@@ -74,7 +74,7 @@ const PRICING_FAQS = [
 
 export const metadata = pageMeta({
   title: `Pricing for AI change requests: free Starter, Pro $${usd}`,
-  description: `AI change requests for product teams: Starter free for 1 developer + 1 requester; Pro $${usd}/month plus $${gbUsd}/GB after ${PRO_INCLUDED_GB} GB, with a one-month trial. AI runs on your own coding agent plan.`,
+  description: `AI change requests for product teams: Starter free for 1 developer + 1 person who requests changes; Pro $${usd}/month plus $${gbUsd}/GB after ${PRO_INCLUDED_GB} GB, with a one-month trial. AI runs on your own coding agent plan.`,
   path: "/pricing",
 });
 
