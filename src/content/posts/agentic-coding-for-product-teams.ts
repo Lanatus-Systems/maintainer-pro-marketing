@@ -95,6 +95,6 @@ Claude Code, Cursor's agent CLI and Antigravity, signed in on the developer's co
 
 ## Try it
 
-[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9), or see [pricing](/pricing) and start on the free Starter plan.
+[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9), or see [pricing](/pricing) and start on the free Starter plan. For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
 `,
 };
