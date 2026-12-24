@@ -127,6 +127,6 @@ In most cases, yes. Before each turn the folder's baseline is captured, with git
 
 ## Try it
 
-Butterneck has a free Starter plan with 100 MB of preview traffic a month, and a one-month Pro trial a workspace owner can start from the Billing page. If your team spends more time relaying small requests than making them, see [pricing](/pricing).
+Butterneck has a free Starter plan with 100 MB of preview traffic a month, and a one-month Pro trial a workspace owner can start from the Billing page. If your team spends more time relaying small requests than making them, see [pricing](/pricing). For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
 `,
 };

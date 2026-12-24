@@ -142,6 +142,6 @@ Yes. Code context goes to whichever AI provider your coding CLI uses, and previe
 
 Human-in-the-loop is often treated as a temporary crutch until the models get better. I think for product changes it's a permanent design choice: ask freely, preview instantly, ship deliberately.
 
-If that's how you want your team to work with coding agents, Butterneck has a free Starter plan, and a workspace owner on Starter can try Pro free for one month; see [pricing](/pricing).
+If that's how you want your team to work with coding agents, Butterneck has a free Starter plan, and a workspace owner on Starter can try Pro free for one month; see [pricing](/pricing). For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
 `,
 };
