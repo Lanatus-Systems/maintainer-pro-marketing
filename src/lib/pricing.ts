@@ -11,13 +11,13 @@ export type PlanId = "starter" | "pro" | "custom";
 
 export const PRO_MONTHLY_PRICE = {
   USD: 9,
-  INR: 710,
+  INR: 599,
   AUD: 14,
   EUR: 9,
   GBP: 7,
   CAD: 12,
   SGD: 12,
-  AED: 33,
+  AED: 35,
 } as const;
 
 /** Included preview traffic on Starter, sized for a trial. */
@@ -28,7 +28,7 @@ export const PRO_INCLUDED_GB = 5;
 
 export const PRO_GB_PRICE = {
   USD: 2,
-  INR: 158,
+  INR: 149,
   AUD: 3,
   EUR: 2,
   GBP: 2,
