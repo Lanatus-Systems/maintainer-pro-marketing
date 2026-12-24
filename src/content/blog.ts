@@ -34,6 +34,10 @@ import { post as saaspocalypseInternalTools } from "@/content/posts/saaspocalyps
 import { post as buboChristmas } from "@/content/posts/bubo-and-the-christmas-eve-banner";
 import { post as buboNewYear } from "@/content/posts/bubo-and-the-new-year-resolution";
 
+import { post as gptDotAlt } from "@/content/posts/gpt-dot-alternative";
+import { post as claudeDuetAlt } from "@/content/posts/claude-duet-alternative";
+import { post as grokBotAlt } from "@/content/posts/grok-bot-alternative";
+
 export type BlogPost = {
   slug: string;
   title: string;
@@ -57,7 +61,7 @@ export type BlogPost = {
   body: string;
 };
 
-export const POSTS: BlogPost[] = [buboNewYear, buboChristmas, newYearTweaks, holidayFreeze, saaspocalypseInternalTools, buboWeek, buboStory, supportTeams, clickToComment, whoLetsNonEng, reporterChecks, lovableAlt, aiAppBuilder, agenticCoding, vibeTeams, adaptl, pmNoEng, nonEngPr, toolsLandscape, previewBeforePr, pmPilot, changeRequestTemplate, claudeCodePms, clogless, aiPrsOwner, policyTemplate, pmsShipCode, itera, pms, jira, aicr, sandboxOnYourMachine, hitlArchitecture, humanInTheLoop, shareLocalApp].sort((a, b) =>
+export const POSTS: BlogPost[] = [grokBotAlt, claudeDuetAlt, gptDotAlt, buboNewYear, buboChristmas, newYearTweaks, holidayFreeze, saaspocalypseInternalTools, buboWeek, buboStory, supportTeams, clickToComment, whoLetsNonEng, reporterChecks, lovableAlt, aiAppBuilder, agenticCoding, vibeTeams, adaptl, pmNoEng, nonEngPr, toolsLandscape, previewBeforePr, pmPilot, changeRequestTemplate, claudeCodePms, clogless, aiPrsOwner, policyTemplate, pmsShipCode, itera, pms, jira, aicr, sandboxOnYourMachine, hitlArchitecture, humanInTheLoop, shareLocalApp].sort((a, b) =>
   b.date.localeCompare(a.date)
 );
 
