@@ -104,6 +104,6 @@ Adaptl says signing up is free and you pay your AI provider directly; we found n
 
 ## Try it
 
-See a request run on the [sample shop](https://app.butterneck.com/trial), or see [pricing](/pricing) and start on the free Starter plan. For a wider view, read [AI tools that let non-developers change an existing web app](/blog/tools-for-non-developers-to-change-an-existing-app) and our [Itera comparison](/blog/itera-alternative).
+See a request run on the [sample shop](https://app.butterneck.com/trial), or see [pricing](/pricing) and start on the free Starter plan. For a wider view, read [AI tools that let non-developers change an existing web app](/blog/tools-for-non-developers-to-change-an-existing-app) and our [Itera comparison](/blog/itera-alternative). For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
 `,
 };

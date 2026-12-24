@@ -99,6 +99,6 @@ No. It edits files in the connected project and stops. A developer decides wheth
 
 ## Try it
 
-[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9), or see [pricing](/pricing) and start on the free Starter plan. For our other comparisons, see the [Clogless alternative](/blog/clogless-alternative) post.
+[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9), or see [pricing](/pricing) and start on the free Starter plan. For our other comparisons, see the [Clogless alternative](/blog/clogless-alternative) post. For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
 `,
 };
