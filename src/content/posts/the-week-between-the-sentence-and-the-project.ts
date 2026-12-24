@@ -118,6 +118,6 @@ No. Butterneck does not commit, push, open a pull request, merge, or deploy. A d
 
 ## Try it
 
-[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring one sentence your team has been carrying around. We will put it on a live copy. Or see [pricing](/pricing) and try an example change on the [sample shop](https://app.butterneck.com/trial) before connecting a computer.
+[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring one sentence your team has been carrying around. We will put it on a live copy. Or see [pricing](/pricing) and try an example change on the [sample shop](https://app.butterneck.com/trial) before connecting a computer. For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
 `,
 };
