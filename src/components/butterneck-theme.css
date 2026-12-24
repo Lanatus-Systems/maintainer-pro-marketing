@@ -828,6 +828,12 @@ html[data-app="butterneck"] {
     color: #26324a;
   }
 
+  /* Long bare URLs in post text and lists can break instead of overflowing narrow phones. */
+  & .post-body a,
+  & .post-body li {
+    overflow-wrap: anywhere;
+  }
+
   & .post-body h2 {
     margin-top: 2.5rem;
     font-size: 1.6rem;
@@ -1343,6 +1349,16 @@ html[data-app="butterneck"] {
 
     & .bn-marquee-row li {
       font-size: 1rem;
+    }
+
+    /* Let comparison-table row labels wrap so tables fit phone widths. */
+    & .post-table tbody th {
+      white-space: normal;
+    }
+
+    & .post-table th,
+    & .post-table td {
+      overflow-wrap: anywhere;
     }
   }
 }
