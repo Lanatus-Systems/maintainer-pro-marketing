@@ -3,6 +3,10 @@
    html[data-app="butterneck"], and AasaanWeb builds never load this file. */
 
 html[data-app="butterneck"] {
+  /* The hero glow and aurora decorations animate past the viewport edge on narrow
+     and mid-size screens. body already clips them visually, but they still widened
+     the root scroll area; clipping the root keeps scrollWidth within the viewport. */
+  overflow-x: clip;
   --ink: #0a1324;
   --ink-2: #1c2840;
   --text: #0a1324;

@@ -4,13 +4,26 @@
 // to this file (next.config.ts); SiteHeader.tsx stays as-is so the AasaanWeb bundle is unchanged.
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { NAV } from "@/content/landing";
 import { brand } from "@/lib/brand";
 import { appUrl } from "@/lib/site";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const toggleRef = useRef<HTMLButtonElement>(null);
+
+  // Close the mobile menu on Escape and return focus to the menu button.
+  useEffect(() => {
+    if (!open) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== "Escape") return;
+      setOpen(false);
+      toggleRef.current?.focus();
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [open]);
 
   return (
     <header className="public-header">
@@ -37,6 +50,7 @@ export function SiteHeader() {
           Create workspace
         </a>
         <button
+          ref={toggleRef}
           type="button"
           className="nav-toggle"
           aria-expanded={open}
