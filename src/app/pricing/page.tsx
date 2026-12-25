@@ -1,14 +1,20 @@
 import { isAasaanWeb } from "@/lib/brand";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
+import { PricingCountryProvider } from "@/components/PricingCountryContext";
+import {
+  PreviewTrafficBullet,
+  PricingDefinition,
+  PricingFaqList,
+} from "@/components/PricingDetails";
 import { PricingSection } from "@/components/PricingSection";
 import { pageMeta } from "@/lib/meta";
 import {
-  ANNUAL_DISCOUNT_PERCENT,
   PRO_GB_PRICE,
   PRO_INCLUDED_GB,
   PRO_MONTHLY_PRICE,
   STARTER_INCLUDED_MB,
+  pricingFaqs,
 } from "@/lib/pricing";
 import {
   breadcrumbJsonLd,
@@ -21,57 +27,8 @@ import { siteUrl, WALKTHROUGH_URL } from "@/lib/site";
 const usd = PRO_MONTHLY_PRICE.USD;
 const gbUsd = PRO_GB_PRICE.USD;
 
-/** One quotable sentence for AI assistants and search snippets, built from the plan facts below. */
-const PRICING_DEFINITION = `Butterneck pricing, in short: Starter is free, with ${STARTER_INCLUDED_MB} MB of preview traffic a month. Pro is $${usd} a month for the workspace (${ANNUAL_DISCOUNT_PERCENT}% off with annual billing), includes ${PRO_INCLUDED_GB} GB of preview traffic, then $${gbUsd} per GB, and a workspace owner on Starter can try Pro for one month. AI usage isn't included: Butterneck runs on the developer's computer with the coding agent they already use (Claude Code, Cursor or Antigravity), on your team's own plan.`;
-
-/** Visible FAQ on this page; the FAQPage JSON-LD is built from the same items. */
-const PRICING_FAQS = [
-  {
-    q: "Is Butterneck free?",
-    lines: [
-      `Yes, on Starter. It is free, with ${STARTER_INCLUDED_MB} MB of preview traffic a month.`,
-      "The Elm & Fern sample shop that a new workspace opens with doesn't count toward that traffic.",
-    ],
-  },
-  {
-    q: "How much does Butterneck Pro cost?",
-    lines: [
-      `$${usd} a month for the workspace, billed monthly. Annual billing saves ${ANNUAL_DISCOUNT_PERCENT}%.`,
-      `Pro includes ${PRO_INCLUDED_GB} GB of preview traffic a month, then $${gbUsd} per GB.`,
-      "Prices are set per currency, not converted from US dollars.",
-    ],
-  },
-  {
-    q: "How does preview traffic pricing work?",
-    lines: [
-      `Pro includes ${PRO_INCLUDED_GB} GB of preview traffic a month.`,
-      `After that, extra preview traffic is $${gbUsd} per GB.`,
-      `Starter includes ${STARTER_INCLUDED_MB} MB of preview traffic a month.`,
-    ],
-  },
-  {
-    q: "Is the Jira integration included?",
-    lines: [
-      "Yes, on every plan, including Starter.",
-      "Each labeled ticket opens its own private copy. Preview traffic from those copies counts toward your plan.",
-      "You can try Pro for a month first.",
-    ],
-  },
-  {
-    q: "Is AI usage included in the price?",
-    lines: [
-      "No. Butterneck runs on your team’s Claude Code, Cursor or Antigravity plan, on the developer’s computer. Team, enterprise or API plans are recommended.",
-      "Butterneck doesn’t run its own model or resell AI usage, so there’s no markup on your AI plan.",
-    ],
-  },
-  {
-    q: "Can I try Pro before paying?",
-    lines: [
-      "Yes. A workspace owner on Starter can start a one-month Pro trial from the Billing page, once per workspace.",
-      "When the month ends, the workspace goes back to Starter limits unless you subscribe to Pro.",
-    ],
-  },
-] as const;
+/** Visible FAQ on this page in the default currency (USD); the FAQPage JSON-LD is built from these items. */
+const PRICING_FAQS = pricingFaqs("USD");
 
 export const metadata = pageMeta({
   title: `Pricing for AI change requests: free Starter, Pro $${usd}`,
@@ -83,6 +40,7 @@ export default function PricingPage() {
   // Butterneck-only page: 404 on the AasaanWeb site.
   if (isAasaanWeb) notFound();
   return (
+    <PricingCountryProvider>
     <main id="content" className="landing">
       <JsonLd data={breadcrumbJsonLd("Pricing", "/pricing")} />
       <JsonLd
@@ -99,7 +57,7 @@ export default function PricingPage() {
       />
       <PricingSection
         standalone
-        intro={<p className="landing-quiet landing-definition">{PRICING_DEFINITION}</p>}
+        intro={<PricingDefinition />}
       />
 
       <section className="landing-section" aria-labelledby="trial-heading">
@@ -122,9 +80,7 @@ export default function PricingPage() {
       <section className="landing-section" aria-labelledby="traffic-heading">
         <h2 id="traffic-heading">Preview traffic</h2>
         <ul className="landing-points">
-          <li>
-            Pro includes {PRO_INCLUDED_GB} GB of preview traffic a month, then ${gbUsd} per GB.
-          </li>
+          <PreviewTrafficBullet />
           <li>Starter includes {STARTER_INCLUDED_MB} MB of preview traffic a month.</li>
           <li>
             People who only open a share link to look at the preview don’t need an account.
@@ -149,18 +105,7 @@ export default function PricingPage() {
 
       <section className="landing-section" aria-labelledby="pricing-faq-heading">
         <h2 id="pricing-faq-heading">Pricing questions</h2>
-        <div className="landing-faq">
-          {PRICING_FAQS.map((item) => (
-            <details key={item.q} className="card landing-card">
-              <summary>{item.q}</summary>
-              <ul className="landing-points">
-                {item.lines.map((line) => (
-                  <li key={line}>{line}</li>
-                ))}
-              </ul>
-            </details>
-          ))}
-        </div>
+        <PricingFaqList />
         <div className="landing-cta">
           {WALKTHROUGH_URL && (
             <a
@@ -177,5 +122,6 @@ export default function PricingPage() {
         </div>
       </section>
     </main>
+    </PricingCountryProvider>
   );
 }

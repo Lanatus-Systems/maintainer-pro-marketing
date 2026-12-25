@@ -210,6 +210,66 @@ export function proTrafficFeature(currency: BillingCurrency): string {
   return `${PRO_INCLUDED_GB} GB of preview traffic a month, then ${formatMoney(PRO_GB_PRICE[currency] * 100, currency)} per GB`;
 }
 
+/** "Butterneck pricing, in short" summary on /pricing, in the given currency. */
+export function pricingDefinition(currency: BillingCurrency): string {
+  const monthly = formatMoney(PRO_MONTHLY_PRICE[currency] * 100, currency);
+  const gb = formatMoney(PRO_GB_PRICE[currency] * 100, currency);
+  return `Butterneck pricing, in short: Starter is free, with ${STARTER_INCLUDED_MB} MB of preview traffic a month. Pro is ${monthly} a month for the workspace (${ANNUAL_DISCOUNT_PERCENT}% off with annual billing), includes ${PRO_INCLUDED_GB} GB of preview traffic, then ${gb} per GB, and a workspace owner on Starter can try Pro for one month. AI usage isn't included: Butterneck runs on the developer's computer with the coding agent they already use (Claude Code, Cursor or Antigravity), on your team's own plan.`;
+}
+
+/** Visible /pricing FAQ in the given currency. With USD this is also the FAQPage JSON-LD source. */
+export function pricingFaqs(currency: BillingCurrency) {
+  const monthly = formatMoney(PRO_MONTHLY_PRICE[currency] * 100, currency);
+  const gb = formatMoney(PRO_GB_PRICE[currency] * 100, currency);
+  return [
+    {
+      q: "Is Butterneck free?",
+      lines: [
+        `Yes, on Starter. It is free, with ${STARTER_INCLUDED_MB} MB of preview traffic a month.`,
+        "The Elm & Fern sample shop that a new workspace opens with doesn't count toward that traffic.",
+      ],
+    },
+    {
+      q: "How much does Butterneck Pro cost?",
+      lines: [
+        `${monthly} a month for the workspace, billed monthly. Annual billing saves ${ANNUAL_DISCOUNT_PERCENT}%.`,
+        `Pro includes ${PRO_INCLUDED_GB} GB of preview traffic a month, then ${gb} per GB.`,
+        "Prices are set per currency, not converted from US dollars.",
+      ],
+    },
+    {
+      q: "How does preview traffic pricing work?",
+      lines: [
+        `Pro includes ${PRO_INCLUDED_GB} GB of preview traffic a month.`,
+        `After that, extra preview traffic is ${gb} per GB.`,
+        `Starter includes ${STARTER_INCLUDED_MB} MB of preview traffic a month.`,
+      ],
+    },
+    {
+      q: "Is the Jira integration included?",
+      lines: [
+        "Yes, on every plan, including Starter.",
+        "Each labeled ticket opens its own private copy. Preview traffic from those copies counts toward your plan.",
+        "You can try Pro for a month first.",
+      ],
+    },
+    {
+      q: "Is AI usage included in the price?",
+      lines: [
+        "No. Butterneck runs on your team’s Claude Code, Cursor or Antigravity plan, on the developer’s computer. Team, enterprise or API plans are recommended.",
+        "Butterneck doesn’t run its own model or resell AI usage, so there’s no markup on your AI plan.",
+      ],
+    },
+    {
+      q: "Can I try Pro before paying?",
+      lines: [
+        "Yes. A workspace owner on Starter can start a one-month Pro trial from the Billing page, once per workspace.",
+        "When the month ends, the workspace goes back to Starter limits unless you subscribe to Pro.",
+      ],
+    },
+  ];
+}
+
 export function checkoutPath(
   planId: PlanId,
   interval: BillingInterval,

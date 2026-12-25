@@ -1,6 +1,7 @@
 "use client";
 
 import { type ReactNode, useEffect, useState } from "react";
+import { usePricingCountry } from "@/components/PricingCountryContext";
 import Link from "next/link";
 import {
   ANNUAL_DISCOUNT_PERCENT,
@@ -21,14 +22,22 @@ export function PricingSection({
 }: { standalone?: boolean; intro?: ReactNode } = {}) {
   const Heading = standalone ? "h1" : "h2";
   const [interval, setInterval] = useState<BillingInterval>("month");
-  const [country, setCountry] = useState("US");
+  // Inside a PricingCountryProvider (/pricing) the country is shared with the
+  // summary, Preview traffic bullet and FAQ; otherwise keep local state.
+  const shared = usePricingCountry();
+  const [localCountry, setLocalCountry] = useState("US");
+  const country = shared ? shared.country : localCountry;
+  const setCountry = shared ? shared.setCountry : setLocalCountry;
   const quote = quotePro(country, interval);
 
   useEffect(() => {
+    if (shared) return;
     const detected = countryFromTimeZone(
       Intl.DateTimeFormat().resolvedOptions().timeZone
     );
-    setCountry(detected);
+    setLocalCountry(detected);
+    // Detect once on mount, as before.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   return (
