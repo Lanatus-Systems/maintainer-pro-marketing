@@ -93,7 +93,7 @@ We make Butterneck, and it is built around this order.
 
 Butterneck never commits, pushes, opens a pull request, merges, or deploys. Developers keep full control over commits, pull requests, and deploys.
 
-For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers). For why a developer should stay at the last step, see [human-in-the-loop AI coding](/blog/human-in-the-loop-ai-coding).
+For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers). For why a developer should stay at the last step, see [human-in-the-loop AI coding](/blog/human-in-the-loop-ai-coding). For the small changes a live app keeps needing, see [AI software maintenance](/ai-software-maintenance).
 
 **See it before you set anything up:** [try an example change on a sample shop](https://app.butterneck.com/trial). No account is needed.
 
