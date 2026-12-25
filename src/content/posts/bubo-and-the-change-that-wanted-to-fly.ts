@@ -23,7 +23,7 @@ The sentence is finished. The work is not. Someone asks which page. A screenshot
 
 The change was a few words. The week was the carrying: from the person who knows the screen, into a thread, over to the person who can open the project, and back again. The AI can already make an edit like that. What takes the time is getting the sentence onto the running app, where the person who asked can look, before anyone treats it as ready to ship.
 
-![Bubo keeps that order. The window stays shut until the person who wrote the sentence has looked.](/blog/bubo.svg)
+![Bubo keeps that order. The window stays shut until the person who wrote the sentence has looked.](/blog/bubo-3d.png)
 
 This is the first story from the workshop. Bubo is Butterneck's owl. Each story is one delay a product team already knows. The owl is there so the order stays the same from story to story: look first, then a person decides.
 
@@ -35,7 +35,7 @@ It arrives sure of itself. It names a button and a few new words, and it has no 
 
 The person who wrote the sentence is the one who can tell them apart. They can do it after three questions in a thread. They can also do it while the page is open.
 
-![The sentence wanted to go live before anyone had opened the page.](/blog/bubo.svg)
+![The sentence wanted to go live before anyone had opened the page.](/blog/bubo-3d.png)
 
 ## The carrying
 
@@ -45,7 +45,7 @@ A developer spends the week as the person who ferries a sentence into a project 
 
 That is the delay this story is about. The change wanted to fly. What it needed was a place to land where the person who asked could see it.
 
-![The week is the carrying. The edit is the short part.](/blog/bubo.svg)
+![The week is the carrying. The edit is the short part.](/blog/bubo-3d.png)
 
 ## The look
 
@@ -53,7 +53,7 @@ Put the sentence on a running copy of the app, on the page they meant. The codin
 
 If it is the other button, they say so. The loose piece is still unshipped. It has not been published, reviewed as a release, or explained to a customer. "Hold it" is cheap on a Tuesday. It is expensive on Friday, after the wrong words have already gone live.
 
-![They look while the loose piece is still cheap to fix.](/blog/bubo.svg)
+![They look while the loose piece is still cheap to fix.](/blog/bubo-3d.png)
 
 ## The window
 
@@ -61,7 +61,7 @@ Bubo does not open it. A look is the check. It is the person who asked saying, t
 
 Asking was the easy part. Going live is the part that waits for that yes.
 
-![The window opens when a developer decides. Until then, the change waits.](/blog/bubo.svg)
+![The window opens when a developer decides. Until then, the change waits.](/blog/bubo-3d.png)
 
 ## The same order in Butterneck
 

@@ -22,7 +22,7 @@ Most of them were tiny. Change the label on a plan. Move a hint under the email 
 
 Outside, the year is about to turn. Inside, the question is a small one. What should the workshop do differently next year?
 
-![Bubo reads the year's list of small requests, one week at a time.](/blog/bubo.svg)
+![Bubo reads the year's list of small requests, one week at a time.](/blog/bubo-3d.png)
 
 This is a holiday story from the workshop. Bubo is Butterneck's owl. Each story is one delay a product team already knows, and this one is about the habit behind several of them: a tiny change passed from hand to hand, in the dark, before anyone looks at the running screen.
 
@@ -36,7 +36,7 @@ A product manager wrote it in a meeting note. A team lead copied it into a chat 
 
 Five hands, and not one of them could see what the person who asked was picturing. The meeting note had the words but not the page. The thread had the page but not the button. The screenshot had the button but not the screen around it. By the time the link came back, the person who asked had half forgotten what they wanted, and the result was close, but not right.
 
-![Five hands carried one small request, and none of them could see the screen the person meant.](/blog/bubo.svg)
+![Five hands carried one small request, and none of them could see the screen the person meant.](/blog/bubo-3d.png)
 
 ## In the dark
 
@@ -54,7 +54,7 @@ Stop passing tiny changes through five hands in the dark. Look at the running sc
 
 It is not a promise to change faster, or to skip anyone. It is a promise about order. The person who asked sees the running screen while the change is still unshipped. Then a developer decides.
 
-![The resolution: look at the running screen first.](/blog/bubo.svg)
+![The resolution: look at the running screen first.](/blog/bubo-3d.png)
 
 ## The first morning
 

@@ -21,7 +21,7 @@ A product manager types one sentence into a Slack thread. Make the button say Bo
 
 The sentence is the first message. It will not be the one that matters. The edit is a few words, and the AI can already make it. The week that follows is spent somewhere else: in the thread, working out what is being asked.
 
-![The sentence is only the first message. The real request is further down the thread.](/blog/bubo.svg)
+![The sentence is only the first message. The real request is further down the thread.](/blog/bubo-3d.png)
 
 This is the second story from the workshop. Like the first, it is told with Bubo, Butterneck's bot. The [first one](/blog/bubo-and-the-change-that-wanted-to-fly) was about a change that wanted to go live before anyone had looked. This one starts earlier, in the thread, before anyone has opened the project.
 
@@ -37,7 +37,7 @@ A third reply asks whether she means the page people see signed in or signed out
 
 Each question is fair. Each one costs half a day, because each answer waits for a person who is somewhere else.
 
-![Three questions, each one fair, each one a half day.](/blog/bubo.svg)
+![Three questions, each one fair, each one a half day.](/blog/bubo-3d.png)
 
 ## The screenshot
 
@@ -57,7 +57,7 @@ That is the real request. It says where, and it says why. It is also the reply n
 
 The change was still a few words. The delay is that the request was scattered across a thread. The sentence is at the top. The page is in the second reply. The button is in a picture. The real one is a comment near the bottom. Somebody has to read all of it and decide what is being asked, and it is usually the developer, who was not in the meeting.
 
-![The real request was a comment eleven replies down, not the one with the screenshot.](/blog/bubo.svg)
+![The real request was a comment eleven replies down, not the one with the screenshot.](/blog/bubo-3d.png)
 
 ## The look
 
@@ -69,7 +69,7 @@ If it is the wrong one, the change is still unshipped. Nothing has been publishe
 
 A look means "this is what I asked for." It does not mean "ship it." A developer still reads the change and decides what goes live.
 
-![The look settles which button. A developer still decides what goes live.](/blog/bubo.svg)
+![The look settles which button. A developer still decides what goes live.](/blog/bubo-3d.png)
 
 ## The same order in Butterneck
 

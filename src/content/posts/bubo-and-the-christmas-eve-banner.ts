@@ -22,7 +22,7 @@ It is a small ask, and a kind one. It is also the last afternoon anyone on the t
 
 The banner is a few lines. The risk is the timing. A change that goes live on Christmas Eve, and turns out to be wrong, waits for someone who is not coming back until Monday.
 
-![On Christmas Eve, a small festive ask arrives at the workshop window.](/blog/bubo.svg)
+![On Christmas Eve, a small festive ask arrives at the workshop window.](/blog/bubo-3d.png)
 
 This is a holiday story from the workshop. Bubo is Butterneck's owl. Each story is one delay a product team already knows, and this one is about the small change that wants to go live on the busiest day of the year, before the person who asked has seen it on a phone.
 
@@ -36,7 +36,7 @@ That is how small changes talk. They arrive with a smile and a deadline, and the
 
 On a laptop, those questions rarely matter. On a phone, where most holiday shoppers are, they matter a lot.
 
-![Just one banner sounds like the change that cannot hurt anyone.](/blog/bubo.svg)
+![Just one banner sounds like the change that cannot hurt anyone.](/blog/bubo-3d.png)
 
 ## The quiet afternoon
 
@@ -56,7 +56,7 @@ On desktop, it is lovely. A soft row of snowflakes, the campaign colours, the gr
 
 Then she switches the preview to a phone-sized screen. The banner has pushed the mobile header down, and the menu button has slid off the side of the screen. The snowflakes look festive. The navigation is gone.
 
-![On desktop it is lovely. On mobile, the menu button has slid off the screen.](/blog/bubo.svg)
+![On desktop it is lovely. On mobile, the menu button has slid off the screen.](/blog/bubo-3d.png)
 
 ## The window
 
@@ -66,7 +66,7 @@ The fix is small, because it was caught early. The banner sits below the header 
 
 Bubo still does not open the window. A look means "this is what I asked for." It does not mean "ship it." The developer reads the conversation, reviews the change, and decides whether it goes live before the holiday rush or waits. If it looks clean, they publish it the way the team already does. If anything feels off, they leave the window shut, and nobody's holiday is spent on a rollback.
 
-![The person who asked looks first. A developer decides what goes live, even on Christmas Eve.](/blog/bubo.svg)
+![The person who asked looks first. A developer decides what goes live, even on Christmas Eve.](/blog/bubo-3d.png)
 
 ## The same order in Butterneck
 
