@@ -143,6 +143,6 @@ Yes. Starter is free, with 100 MB of preview traffic a month, and a workspace ow
 
 ## Try it
 
-If your team's small changes stall in handoffs, [book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and we will run a real request on a live copy. Or see [pricing](/pricing) and start on the free plan. More on the product at [butterneck.com](/). Comparing a cloud-sandbox tool too? Read our [Clogless alternative](/blog/clogless-alternative) comparison. For a wider comparison, see [AI tools that let non-developers change an existing web app](/blog/tools-for-non-developers-to-change-an-existing-app).
+If your team's small changes stall in handoffs, [book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and we will run a real request on a live copy. Or see [pricing](/pricing) and start on the free plan. More on the product at [butterneck.com](/). Comparing a cloud-sandbox tool too? Read our [Clogless alternative](/blog/clogless-alternative) comparison. For a wider comparison, see [AI tools that let non-developers change an existing web app](/blog/tools-for-non-developers-to-change-an-existing-app). For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers).
 `,
 };
