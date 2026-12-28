@@ -113,6 +113,6 @@ Bubo is Butterneck's owl, from our workshop stories. Each story is one delay a p
 
 ## Try it
 
-[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring one small request your team carried through too many hands last year. We will put it on a live copy. Or see [pricing](/pricing), read how [Butterneck works for product managers](/product-managers), and try an example change on the [sample shop](https://app.butterneck.com/trial) before connecting a computer.
+[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring one small request your team carried through too many hands last year. We will put it on a live copy. Or see [pricing](/pricing), read how [Butterneck works for product managers](/product-managers), and try an example change on the [sample shop](https://app.butterneck.com/trial) before connecting a computer. For the small changes a live app keeps needing, see [AI software maintenance](/ai-software-maintenance).
 `,
 };

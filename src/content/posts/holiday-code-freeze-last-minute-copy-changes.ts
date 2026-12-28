@@ -115,7 +115,7 @@ We make Butterneck, and it follows the prepare, check, decide order above.
 
 Butterneck never commits, pushes, opens a pull request, merges, or deploys. A developer keeps control of every release, which is exactly what a code freeze needs.
 
-For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers). For why the requester should check the change before any pull request, see [live preview before the pull request](/blog/live-preview-before-pull-request).
+For the PM's side of the flow, step by step, see [Butterneck for product managers](/product-managers). For why the requester should check the change before any pull request, see [live preview before the pull request](/blog/live-preview-before-pull-request). For the small changes a live app keeps needing, see [AI software maintenance](/ai-software-maintenance).
 
 **See it before you set anything up:** [try an example change on a sample shop](https://app.butterneck.com/trial). No account is needed.
 
