@@ -54,8 +54,9 @@ const STEPS = [
     n: "01",
     title: "A developer connects the app once",
     lines: [
-      "A developer installs a small connector on a computer that already has the project. That computer needs Node.js 22 or newer, and a coding agent already signed in: Cursor, Claude Code, or Antigravity.",
+      "A developer installs a small connector on a computer that already has the project. That computer needs Node.js 22 or newer, and a coding agent already signed in: Grok Build, Claude Code, or Antigravity.",
       "They start the app and choose who can send requests: a list of people, or anyone with the link.",
+      "Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug.",
     ],
   },
   {

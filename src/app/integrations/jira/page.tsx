@@ -64,7 +64,7 @@ export default function JiraIntegrationPage() {
           Butterneck&apos;s Jira Cloud integration turns a labeled ticket into an AI change request with a live preview. Add the
           label <code>butterneck</code> to a ticket and assign it to a teammate whose Jira account is
           mapped to a computer that has the project. The ticket becomes the request, and the change is
-          built by the AI coding agent the developer already uses (Cursor, Claude Code or Antigravity),
+          built by the AI coding agent the developer already uses (Grok Build, Claude Code or Antigravity),
           on the connected developer computer. A live preview link comes back on the ticket, and the requester can keep
           refining it in plain words. Butterneck does not commit, push or open a pull request; a developer decides first what ships,
           and Butterneck never merges or deploys. Each labeled ticket opens its own private copy.
@@ -207,12 +207,12 @@ export default function JiraIntegrationPage() {
             server the developer uses, and the preview is that running app.
           </li>
           <li>
-            It uses the coding assistant that is already signed in on that computer (Cursor, Claude
+            It uses the coding assistant that is already signed in on that computer (Grok Build, Claude
             Code, or Antigravity; team, enterprise or API plans recommended). Butterneck does not ship its own model.
           </li>
           <li>
             The trade-off: the computer has to be on. If it is off or asleep, the ticket waits and the
-            preview link does not load.
+            preview link does not load. Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug.
           </li>
           <li>
             <code>.env</code> handling is a guardrail, not a hard block. Secret settings files are on
@@ -247,7 +247,7 @@ export default function JiraIntegrationPage() {
         <ul className="landing-points">
           <li>It does not merge, open pull requests, or deploy. Your team publishes the usual way.</li>
           <li>
-            The AI runs through the coding assistant on the assignee’s connected computer (Cursor, Claude
+            The AI runs through the coding assistant on the assignee’s connected computer (Grok Build, Claude
             Code, or Antigravity), under that assistant’s own data terms.
           </li>
           <li>Updating the same ticket later does not open a second copy.</li>

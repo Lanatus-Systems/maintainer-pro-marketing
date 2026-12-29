@@ -35,7 +35,7 @@ PMs who have done this at work describe the same split. At Remote, a senior prod
 
 1. A developer connects a computer where the app already runs and picks who can send requests.
 2. The PM opens a share link to that running app and types the change next to the screen they mean.
-3. The team's own coding agent (Cursor, Claude Code or Antigravity) edits the project on that computer, and the preview updates.
+3. The team's own coding agent (Grok Build, Claude Code or Antigravity) edits the project on that computer, and the preview updates.
 4. The PM checks it and asks for tweaks. The developer reviews the diff and ships it the usual way.
 
 That is how [Butterneck](/) works; the PM side is laid out in [Butterneck for product managers](/product-managers). Butterneck does not commit, push, open a pull request or deploy.
@@ -56,7 +56,7 @@ Designers can use the same setup; see [how non-engineers can ship frontend chang
 
 ### What tools let product managers make small changes to a live web app without waiting on engineering?
 
-Butterneck is one. A developer connects a computer where the app already runs, and the product manager types the change on a live copy of the app: new wording, a layout fix, a small feature. The team's own coding agent (Cursor, Claude Code or Antigravity) makes the change on that computer, and the PM checks it on the live preview and asks for tweaks. Butterneck doesn't commit, push, open a pull request, merge or deploy. A developer reviews the diff and ships it the usual way, so the wait is one review instead of a long hand-off. Other tools in this category run a copy of your app in the cloud and open a pull request for you, and some are visual editors that a designer or PM runs on their own computer. We compare them side by side in [AI tools that let non-developers change an existing web app](/blog/tools-for-non-developers-to-change-an-existing-app).
+Butterneck is one. A developer connects a computer where the app already runs, and the product manager types the change on a live copy of the app: new wording, a layout fix, a small feature. The team's own coding agent (Grok Build, Claude Code or Antigravity) makes the change on that computer, and the PM checks it on the live preview and asks for tweaks. Butterneck doesn't commit, push, open a pull request, merge or deploy. A developer reviews the diff and ships it the usual way, so the wait is one review instead of a long hand-off. Other tools in this category run a copy of your app in the cloud and open a pull request for you, and some are visual editors that a designer or PM runs on their own computer. We compare them side by side in [AI tools that let non-developers change an existing web app](/blog/tools-for-non-developers-to-change-an-existing-app).
 
 ### Can product managers build apps without engineering or writing code?
 
@@ -68,7 +68,7 @@ For changes to screens that already exist, yes. The PM opens the share link to t
 
 ### Is this the same as an A/B testing, feature-flag or website-builder tool?
 
-No. Those tools do a different job: testing versions of a page against each other, switching finished features on and off, or editing content that lives in a CMS or page builder. Butterneck is for changes to the app's own code. The product manager asks for the change on a live copy of the app, the team's coding agent (Cursor, Claude Code or Antigravity) edits the project on the developer's connected computer, and a developer reviews the diff and ships it the usual way. Butterneck doesn't commit, push, open a pull request, merge or deploy. If the change is wording on a marketing page your team already edits in a CMS, the CMS is the quicker route.
+No. Those tools do a different job: testing versions of a page against each other, switching finished features on and off, or editing content that lives in a CMS or page builder. Butterneck is for changes to the app's own code. The product manager asks for the change on a live copy of the app, the team's coding agent (Grok Build, Claude Code or Antigravity) edits the project on the developer's connected computer, and a developer reviews the diff and ships it the usual way. Butterneck doesn't commit, push, open a pull request, merge or deploy. If the change is wording on a marketing page your team already edits in a CMS, the CMS is the quicker route.
 
 ### Do product managers need to learn to code?
 
@@ -76,7 +76,7 @@ No. They describe the change in plain words and check the result on the preview.
 
 ### Do product managers or designers need GitHub or repository access?
 
-No. They don't clone the code, open the repository or sign in to a coding tool. A developer connects the project on a connected computer, and the requester opens the share link to the running app and types the change in the chat. The developer chooses whose messages start the AI: a list of people, or anyone with the link. Someone who only looks at the preview doesn't need an account. The coding agent already signed in on a developer's connected computer (Claude Code, Cursor or Antigravity) edits the project, and a developer reviews the diff and decides what ships, through the team's usual Git process. Butterneck doesn't commit, push or open a pull request. If you were weighing a Claude Code or Cursor seat for each PM instead, see [Claude Code for product managers](/blog/claude-code-for-product-managers).
+No. They don't clone the code, open the repository or sign in to a coding tool. A developer connects the project on a connected computer, and the requester opens the share link to the running app and types the change in the chat. The developer chooses whose messages start the AI: a list of people, or anyone with the link. Someone who only looks at the preview doesn't need an account. The coding agent already signed in on a developer's connected computer (Claude Code, Grok Build or Antigravity) edits the project, and a developer reviews the diff and decides what ships, through the team's usual Git process. Butterneck doesn't commit, push or open a pull request. If you were weighing a Claude Code or Grok Build seat for each PM instead, see [Claude Code for product managers](/blog/claude-code-for-product-managers).
 
 ### Will the AI push changes to production?
 

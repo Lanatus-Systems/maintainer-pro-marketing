@@ -107,7 +107,7 @@ For the PM's side of the flow, step by step, see [Butterneck for product manager
 
 ## What to know before you try this
 
-- **The connected computer has to be on** for the preview to load and for work to start.
+- **The connected computer has to be on** for the preview to load and for work to start. Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug.
 - **Your AI provider's terms apply.** The coding agent on the connected developer computer sends code context to its own provider, under that provider's terms.
 - **Keep production secrets and production data off the connected computer**, and use development keys and seed data. See [how Butterneck handles the connected computer and secret settings](/security).
 - **Not every request is small.** Anything that touches logic, data, or security belongs with a developer from the start.

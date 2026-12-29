@@ -39,7 +39,7 @@ If the cause isn't on the screen — data from another system, payments, permiss
 
 ## How it works in Butterneck
 
-A developer connects a computer that already has the project. The running app gets a share link. The support lead opens that link in a browser and types the change in the chat beside the live preview. A customer's screenshot can be attached. The coding agent the developer already uses (Cursor, Claude Code or Antigravity) edits the real project on a developer's connected computer, and the preview updates on the same link.
+A developer connects a computer that already has the project. The running app gets a share link. The support lead opens that link in a browser and types the change in the chat beside the live preview. A customer's screenshot can be attached. The coding agent the developer already uses (Grok Build, Claude Code or Antigravity) edits the real project on a developer's connected computer, and the preview updates on the same link.
 
 The support lead checks the wording on the running screen: the exact text, the spacing around it, and a phone-sized width, and that nothing else on the page moved. If it's off, they ask again on the same request. When it's right, they say so in writing where they asked. A developer then reads the diff and decides what ships. Butterneck never commits, pushes, opens a pull request, merges or deploys.
 

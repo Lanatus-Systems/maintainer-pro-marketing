@@ -23,7 +23,7 @@ Plenty of tools now promise to turn a Jira ticket into a pull request with AI. T
 
 This post walks through a ticket-to-change workflow for product teams, and how Butterneck handles it. One honest note up front: Butterneck does not open the PR itself. It turns the ticket into a reviewable change on a live preview. Your developer opens the PR. We explain why below.
 
-> **Jira ticket to pull request, in short:** Add the \`butterneck\` label to a Jira ticket assigned to a mapped teammate, and an AI coding agent makes the change on its own copy of your app on that developer's computer, with the coding agent they already use (Cursor, Claude Code or Antigravity). A preview link goes back on the ticket and the person who asked checks it. Butterneck does not commit, push or open a pull request; a developer decides first whether to open one, and Butterneck never merges or deploys.
+> **Jira ticket to pull request, in short:** Add the \`butterneck\` label to a Jira ticket assigned to a mapped teammate, and an AI coding agent makes the change on its own copy of your app on that developer's computer, with the coding agent they already use (Grok Build, Claude Code or Antigravity). A preview link goes back on the ticket and the person who asked checks it. Butterneck does not commit, push or open a pull request; a developer decides first whether to open one, and Butterneck never merges or deploys.
 
 ## Jira ticket to pull request: where Butterneck fits
 
@@ -70,7 +70,7 @@ So a useful ticket-to-change flow should give the ticket author a live preview, 
 
 ### The agent makes the change
 
-The coding agent runs on the assignee's computer, in that copy's folder, using the CLI they are already signed in to: Cursor, Claude Code, or Antigravity (team, enterprise or API plans recommended). The app runs there too, and Butterneck gives it a share link.
+The coding agent runs on the assignee's computer, in that copy's folder, using the CLI they are already signed in to: Grok Build, Claude Code, or Antigravity (team, enterprise or API plans recommended). The app runs there too, and Butterneck gives it a share link.
 
 ### The preview goes back on the ticket
 
@@ -141,7 +141,7 @@ More in [how Butterneck runs an AI coding agent in a sandbox on your machine](/b
 
 ### Can AI turn a Jira ticket into code?
 
-Yes. With Butterneck, add the label \`butterneck\` to a ticket and assign it to a teammate whose Jira account is mapped to a computer that has the project. The ticket's title, description, latest comments and attached files become the request, and the coding agent already on that computer (Cursor, Claude Code or Antigravity) changes the code in the connected project. A link to a live preview of the running app goes back on the ticket, so the person who asked can check the change before anyone reviews code. Butterneck doesn't commit, push, open a pull request, merge or deploy; a developer decides whether to commit it.
+Yes. With Butterneck, add the label \`butterneck\` to a ticket and assign it to a teammate whose Jira account is mapped to a computer that has the project. The ticket's title, description, latest comments and attached files become the request, and the coding agent already on that computer (Grok Build, Claude Code or Antigravity) changes the code in the connected project. A link to a live preview of the running app goes back on the ticket, so the person who asked can check the change before anyone reviews code. Butterneck doesn't commit, push, open a pull request, merge or deploy; a developer decides whether to commit it.
 
 ### Can Butterneck turn a Jira ticket into a pull request?
 
@@ -153,7 +153,7 @@ Connect Jira Cloud to GitHub with the GitHub for Jira app, then put the issue ke
 
 ### Which AI tools turn a Jira ticket into a pull request?
 
-Several do. Atlassian's own Jira Coding Agent can generate code from a work item and open a draft pull request for your team to review and merge. In Jira you can also assign a work item to Cursor, which starts a Cursor Cloud Agent and, if it opens a pull request, links it on the ticket, or to Atlassian's Claude Agent for Jira (Beta), which typically opens a draft GitHub pull request. Devin can join Jira as a Rovo agent through the Devin for Jira app: you assign a work item to Devin or @mention Devin in a comment, and its docs say this lets people "hand Jira work items to Devin and get pull requests back" ([Devin Jira integration](https://docs.devin.ai/integrations/jira)). Clogless opened a pull request with your Git provider when the change was ready, as its site described it until 21 November 2026; its site now describes a different product. Upsun Dispatch starts when an issue in Jira, Linear or GitHub Issues gets the comment \`@upsun-dispatch implement\`. It can be set to pause until a person approves the agent's plan (that setting is off by default), and a separate critic agent reviews the change before the pull request opens ([Upsun Dispatch workflows](https://developer.upsun.com/dispatch/docs/workflows); [Reviewing AI agent pull requests](https://upsun.com/blog/reviewing-ai-agent-prs/)). Butterneck stops one step earlier: a labeled ticket opens its own copy of the app, the developer's own coding agent makes the change, and a preview link goes back on the ticket. A developer then decides whether to commit it and open a PR. Butterneck never opens a pull request, merges or deploys. Our [Jira integration page](/integrations/jira) explains how this differs from assigning the ticket to Cursor or Claude.
+Several do. Atlassian's own Jira Coding Agent can generate code from a work item and open a draft pull request for your team to review and merge. In Jira you can also assign a work item to Grok Build (formerly Cursor), which starts a Grok Build Cloud Agent and, if it opens a pull request, links it on the ticket, or to Atlassian's Claude Agent for Jira (Beta), which typically opens a draft GitHub pull request. Devin can join Jira as a Rovo agent through the Devin for Jira app: you assign a work item to Devin or @mention Devin in a comment, and its docs say this lets people "hand Jira work items to Devin and get pull requests back" ([Devin Jira integration](https://docs.devin.ai/integrations/jira)). Clogless opened a pull request with your Git provider when the change was ready, as its site described it until 21 November 2026; its site now describes a different product. Upsun Dispatch starts when an issue in Jira, Linear or GitHub Issues gets the comment \`@upsun-dispatch implement\`. It can be set to pause until a person approves the agent's plan (that setting is off by default), and a separate critic agent reviews the change before the pull request opens ([Upsun Dispatch workflows](https://developer.upsun.com/dispatch/docs/workflows); [Reviewing AI agent pull requests](https://upsun.com/blog/reviewing-ai-agent-prs/)). Butterneck stops one step earlier: a labeled ticket opens its own copy of the app, the developer's own coding agent makes the change, and a preview link goes back on the ticket. A developer then decides whether to commit it and open a PR. Butterneck never opens a pull request, merges or deploys. Our [Jira integration page](/integrations/jira) explains how this differs from assigning the ticket to Grok Build or Claude.
 
 ### Should approving the preview also merge the pull request?
 
@@ -205,7 +205,7 @@ Yes. Each ticket labelled \`butterneck\` opens its own copy, named after the tic
 
 ### Which AI coding agents does it use?
 
-The Cursor, Claude Code, or Antigravity CLI already installed and signed in on the developer's computer.
+The Grok Build, Claude Code, or Antigravity CLI already installed and signed in on the developer's computer.
 
 ## Try it
 

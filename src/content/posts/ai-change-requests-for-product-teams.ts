@@ -16,7 +16,7 @@ export const post: BlogPost = {
     height: 630,
   },
   body: `
-> **In short:** AI change requests let product managers and designers ask for a change to an existing app in plain words. An AI coding agent edits the real code, the requester checks the result on a live preview, and a developer decides what ships. In Butterneck, the agent is the Claude Code, Cursor or Antigravity CLI a developer already uses, running on the developer's computer. Butterneck does not commit, push or open a pull request; a developer decides first, and Butterneck never merges or deploys.
+> **In short:** AI change requests let product managers and designers ask for a change to an existing app in plain words. An AI coding agent edits the real code, the requester checks the result on a live preview, and a developer decides what ships. In Butterneck, the agent is the Claude Code, Grok Build or Antigravity CLI a developer already uses, running on the developer's computer. Butterneck does not commit, push or open a pull request; a developer decides first, and Butterneck never merges or deploys.
 
 Every product team has a queue of small change requests. Fix this label. Move that field. Update the copy on the pricing card. Each one is minor. Together they eat a surprising amount of a team's week, mostly in handoffs.
 
@@ -82,7 +82,7 @@ Most AI automation for product teams moves information: routing feedback, writin
 
 ### The agent runs on a developer's machine
 
-The coding agent is the CLI the developer already uses: Cursor, Claude Code, or Antigravity. It runs on a developer's connected computer, in a folder they choose for that copy. Butterneck does not run its own model.
+The coding agent is the CLI the developer already uses: Grok Build, Claude Code, or Antigravity. It runs on a developer's connected computer, in a folder they choose for that copy. Butterneck does not run its own model.
 
 ### The preview is the app itself
 
@@ -149,11 +149,11 @@ For a product manager who wants to try Claude Code without setting up the repo, 
 
 ### Is there an AI coding agent for product teams?
 
-Yes. With Butterneck, a PM, designer or support lead asks for a change in a chat beside a live preview of the app, and the developer's own coding agent (Cursor, Claude Code or Antigravity) makes it on a computer that has the project. The person who asked checks the preview. A developer decides whether it ships, and Butterneck never opens a pull request, merges or deploys. For how agentic coding works when the person asking isn't a developer, see [agentic coding for product teams](/blog/agentic-coding-for-product-teams).
+Yes. With Butterneck, a PM, designer or support lead asks for a change in a chat beside a live preview of the app, and the developer's own coding agent (Grok Build, Claude Code or Antigravity) makes it on a computer that has the project. The person who asked checks the preview. A developer decides whether it ships, and Butterneck never opens a pull request, merges or deploys. For how agentic coding works when the person asking isn't a developer, see [agentic coding for product teams](/blog/agentic-coding-for-product-teams).
 
 ### What should a product manager look for in an AI change request tool?
 
-Four things. You ask on the real screen, not from memory. The AI edits the project's own code, not a mockup. You see the result on a running copy right away. And a developer decides what ships. Then ask the questions in the guardrails list above: where the agent writes, what it can read, what leaves the machine, and whether it can ship by itself. In Butterneck, the developer's own Cursor, Claude Code or Antigravity CLI makes the change on a computer that has the project, and Butterneck never opens a pull request, merges or deploys. For a side-by-side of tools that change an existing app, see [AI tools that let non-developers change an existing app](/blog/tools-for-non-developers-to-change-an-existing-app). For the product manager's side of the flow, see [Butterneck for product managers](/product-managers).
+Four things. You ask on the real screen, not from memory. The AI edits the project's own code, not a mockup. You see the result on a running copy right away. And a developer decides what ships. Then ask the questions in the guardrails list above: where the agent writes, what it can read, what leaves the machine, and whether it can ship by itself. In Butterneck, the developer's own Grok Build, Claude Code or Antigravity CLI makes the change on a computer that has the project, and Butterneck never opens a pull request, merges or deploys. For a side-by-side of tools that change an existing app, see [AI tools that let non-developers change an existing app](/blog/tools-for-non-developers-to-change-an-existing-app). For the product manager's side of the flow, see [Butterneck for product managers](/product-managers).
 
 ### What are AI change requests?
 
@@ -189,7 +189,7 @@ Not in Butterneck. It edits files in a folder. A developer publishes.
 
 ### Which AI models are used?
 
-Whichever model the developer's Cursor, Claude Code, or Antigravity CLI is set to use, under your team's plan for that tool (team or API plans recommended).
+Whichever model the developer's Grok Build, Claude Code, or Antigravity CLI is set to use, under your team's plan for that tool (team or API plans recommended).
 
 ### How much does it cost?
 

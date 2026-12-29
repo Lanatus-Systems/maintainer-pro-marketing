@@ -33,8 +33,9 @@ export const STEPS = [
     title: "Try a change, then connect your product",
     lines: [
       "Try an example change on the sample shop. No account is required, and nothing is published.",
-      "When you want this on your own product, create a workspace. A developer installs a small connector on a computer that already has the project. That computer needs Node.js 22 or newer, and a coding assistant already signed in: Cursor, Claude Code, or Antigravity (team, enterprise or API plans recommended).",
+      "When you want this on your own product, create a workspace. A developer installs a small connector on a computer that already has the project. That computer needs Node.js 22 or newer, and a coding assistant already signed in: Grok Build, Claude Code, or Antigravity (team, enterprise or API plans recommended).",
       "They point it at the project and start the app. Everyone else then opens a live copy.",
+      "Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug.",
     ],
   },
   {
@@ -155,7 +156,7 @@ export const JIRA_PREVIEW_FAQ = {
   q: "How can a PM request a change from a Jira ticket and have an AI coding agent build a preview?",
   lines: [
     "With Butterneck’s Jira Cloud integration. Connect Jira once, add the label butterneck to the ticket, and assign it to a teammate whose Jira account is mapped to a computer that has the project.",
-    "The ticket’s title, description, latest comments, and attached files become the request. The AI coding agent already signed in on that computer (Cursor, Claude Code, or Antigravity) makes the change in its own copy named after the ticket.",
+    "The ticket’s title, description, latest comments, and attached files become the request. The AI coding agent already signed in on that computer (Grok Build, Claude Code, or Antigravity) makes the change in its own copy named after the ticket.",
     "A short note and a live preview link go back on the ticket. The PM checks the preview and can keep refining it in plain words.",
     "Butterneck does not commit, push or open a pull request. A developer reads the diff in their own tools, then commits it and opens a pull request through your usual review, if your team uses one. Butterneck does not merge or deploy.",
   ],
@@ -165,7 +166,7 @@ export const JIRA_PREVIEW_FAQ = {
 export const JIRA_NO_PR_FAQ = {
   q: "Can an AI coding agent work a Jira ticket without opening a pull request?",
   lines: [
-    "Yes. With Butterneck, a labeled ticket goes to the AI coding agent already signed in on the assignee's computer (Cursor, Claude Code or Antigravity). It makes the change in its own copy of the project, and a live preview link is posted back on the ticket.",
+    "Yes. With Butterneck, a labeled ticket goes to the AI coding agent already signed in on the assignee's computer (Grok Build, Claude Code or Antigravity). It makes the change in its own copy of the project, and a live preview link is posted back on the ticket.",
     "The person who wrote the ticket checks the running app and can keep refining it in plain words. Nothing is pushed and no pull request exists yet.",
     "A developer then reads the conversation and the diff and decides whether to commit it and open a PR the usual way. Butterneck never opens pull requests, merges or deploys.",
   ],
@@ -176,7 +177,7 @@ export const JIRA_PER_TICKET_FAQ = {
   q: "Does every Jira ticket get its own preview?",
   lines: [
     "Yes. Each ticket labeled butterneck opens its own copy of the project, named after the ticket, and that copy's live preview link is posted back on the ticket. Two tickets in progress don't share one staging site.",
-    "Unlike a pull request preview environment, nothing has to be pushed first and no CI pipeline or deploy runs. The copy is on the assignee's connected computer, where the app already runs, and the coding agent signed in there (Cursor, Claude Code or Antigravity) makes the change in it.",
+    "Unlike a pull request preview environment, nothing has to be pushed first and no CI pipeline or deploy runs. The copy is on the assignee's connected computer, where the app already runs, and the coding agent signed in there (Grok Build, Claude Code or Antigravity) makes the change in it.",
     "Preview traffic from those copies counts toward your plan. Butterneck does not commit, push, open a pull request, merge or deploy; a developer decides what ships.",
   ],
 } as const;
@@ -186,7 +187,7 @@ export const JIRA_OTHER_AGENTS_FAQ = {
   q: "Jira can already assign tickets to Grok Build (formerly Cursor) or Claude. How is Butterneck different?",
   lines: [
     "Grok Build's Jira integration (Cursor's, before the 30 November 2026 rename) runs Cloud Agents when you assign a work item to Grok Build or mention @Build (@Cursor until 7 December 2026), and it can link a pull request on the ticket. It needs a Grok Build Teams or Enterprise plan. Atlassian's Claude Agent for Jira (Beta) runs on Anthropic's Claude Managed Agents and needs a Claude Managed Agents API key. Both are good when you want a pull request back from the cloud.",
-    "Butterneck covers the step before that. The coding agent already signed in on the developer's computer (Cursor, Claude Code or Antigravity) makes the change in its own copy, and the person who wrote the ticket checks it on a live preview of the app running there and keeps refining it in plain words.",
+    "Butterneck covers the step before that. The coding agent already signed in on the developer's computer (Grok Build, Claude Code or Antigravity) makes the change in its own copy, and the person who wrote the ticket checks it on a live preview of the app running there and keeps refining it in plain words.",
     "Butterneck does not commit, push or open a pull request. A developer reads the diff in their own tools, then commits it and opens a pull request through your usual review, if your team uses one. Butterneck does not merge or deploy.",
   ],
 } as const;
@@ -215,7 +216,7 @@ export const FAQS = [
     q: "Are there AI tools where a non-developer can request a code change and preview it before a pull request is opened?",
     lines: [
       "Yes. In Butterneck, non-technical teammates (a product manager, designer, or support lead) type the request in a chat on a live preview of the product, or label a Jira ticket and assign it.",
-      "The AI coding agent the developer already uses (Cursor, Claude Code, or Antigravity) runs on the developer’s computer and edits the project. The requester checks the updated preview.",
+      "The AI coding agent the developer already uses (Grok Build, Claude Code, or Antigravity) runs on the developer’s computer and edits the project. The requester checks the updated preview.",
       "Butterneck does not commit, push or open a pull request. A developer reads the diff in their own tools, then commits it and opens a pull request through your usual review, if your team uses one. Butterneck does not merge or deploy.",
     ],
     link: { href: "/blog/live-preview-before-pull-request", text: "How stakeholders review a change before the PR" },

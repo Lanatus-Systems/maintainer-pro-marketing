@@ -142,7 +142,7 @@ Analysts say the same now that AI review agents can be allowed to approve pull r
 
 Butterneck takes a different route: there is no bot PR to own.
 
-A PM, designer or support lead asks for a change on a live preview of the app, or labels a Jira ticket \`butterneck\` and assigns it to a developer whose Jira account is mapped to a computer that has the project. A coding agent the developer already uses (Cursor, Claude Code or Antigravity) runs on that developer's computer and edits the connected folder. A preview link comes back on the ticket, and the requester can keep refining the change in plain words. See [the Jira integration](/integrations/jira) for the full flow, and [AI change requests for product teams](/blog/ai-change-requests-for-product-teams) for how the requester and the developer split the checks.
+A PM, designer or support lead asks for a change on a live preview of the app, or labels a Jira ticket \`butterneck\` and assigns it to a developer whose Jira account is mapped to a computer that has the project. A coding agent the developer already uses (Grok Build, Claude Code or Antigravity) runs on that developer's computer and edits the connected folder. A preview link comes back on the ticket, and the requester can keep refining the change in plain words. See [the Jira integration](/integrations/jira) for the full flow, and [AI change requests for product teams](/blog/ai-change-requests-for-product-teams) for how the requester and the developer split the checks.
 
 Butterneck never opens a pull request, never merges and never deploys. The developer who checked the preview commits the change as their own work and ships it through the team's normal process. So the change has an owner from the start: a named developer who has already looked at it.
 
@@ -162,11 +162,11 @@ What you get:
 
 - **No environment setup per ticket.** There's no base image, service list or secrets store to configure for each task. The project already runs on that computer.
 - **The real dev setup.** The agent works with the same dependencies, local data and dev server the developer uses every day, and the preview is that running app.
-- **The coding agent that's already signed in.** Butterneck doesn't ship its own model. It uses the Cursor, Claude Code or Antigravity CLI your team already pays for (team or API plans recommended), under that tool's own provider terms.
+- **The coding agent that's already signed in.** Butterneck doesn't ship its own model. It uses the Grok Build, Claude Code or Antigravity CLI your team already pays for (team or API plans recommended), under that tool's own provider terms.
 
 What it costs:
 
-- **The computer has to be on.** If the connected computer is off or asleep, requests wait and the preview link doesn't load. A cloud sandbox doesn't have that problem.
+- **The computer has to be on.** If the connected computer is off or asleep, requests wait and the preview link doesn't load. A cloud sandbox doesn't have that problem. Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug.
 - **.env handling is a guardrail, not a hard block.** \`.env\` files and any paths you add are on an ignore list the agent is told to stay out of. That's an instruction to the agent, not an operating-system lock, so keep production secrets off that computer.
 - **Code still goes to your AI provider.** The coding CLI sends code context to its provider, the same as when the developer uses it directly. Chat messages and preview traffic go through Butterneck's server so the share link works.
 
@@ -220,7 +220,7 @@ No. Butterneck never opens pull requests, never merges and never deploys. The AI
 
 ### Why does Butterneck use a connected computer instead of a cloud sandbox?
 
-So there's no environment to set up per ticket, and the agent uses the developer's real dev setup and already-signed-in coding CLI. The trade-off is that the computer has to be on, and \`.env\` handling is a guardrail, not a hard block.
+So there's no environment to set up per ticket, and the agent uses the developer's real dev setup and already-signed-in coding CLI. The trade-off is that the computer has to be on, and \`.env\` handling is a guardrail, not a hard block. Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug.
 
 ## Try it
 

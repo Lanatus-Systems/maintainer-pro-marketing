@@ -31,7 +31,7 @@ Its site lists this flow:
 - A PM describes a change in plain language, grounded in the live codebase.
 - A designer refines the UX on a live prototype built from the team's real components and design system.
 - An engineer answers high-level questions such as API contracts, service boundaries, and dependencies.
-- Itera turns the conversation, prototype, and decisions into an execution-ready brief. A coding agent (Claude Code, Codex, Cursor, or Copilot) claims the planned PR and implements it.
+- Itera turns the conversation, prototype, and decisions into an execution-ready brief. A coding agent (Claude Code, Codex, Grok Build (formerly Cursor), or Copilot) claims the planned PR and implements it.
 
 Features listed on the site include GitHub, GitLab, and Bitbucket integration, design-system-aware output, branch-based frontend previews, ephemeral environments with mock data for backend-touching changes, test suite integration, a Point & Edit visual mode, AI-generated pull requests, and a view of every change in flight across teams.
 
@@ -44,7 +44,7 @@ That is a full product-development workflow: discovery, design, architecture sco
 Butterneck is narrower. It handles the small change on a product that already runs.
 
 - A PM or stakeholder opens a share link to a live copy of the app and types the change into a chat next to the screen they mean. Or they label a Jira ticket \`butterneck\`.
-- A coding agent CLI the developer already uses (Cursor \`agent\`, Claude Code \`claude\`, or Antigravity \`agy\`) runs on the developer's own computer and edits the connected project folder.
+- A coding agent CLI the developer already uses (Grok Build \`agent\`, Claude Code \`claude\`, or Antigravity \`agy\`) runs on the developer's own computer and edits the connected project folder.
 - The preview updates on the same link. The developer reads the conversation, checks the change, and publishes it the way the team already does.
 
 Butterneck never merges, never opens a pull request, and never deploys. You decide what goes live.
@@ -101,7 +101,7 @@ Be honest with yourself about the kind of change you are shipping.
 - Most requests are small, and the slow part is explaining which page and which button.
 - You want the person asking to see the change on the live app, not a ticket status.
 - You want the AI to edit files and stop there. No PRs, no merges, no deploys.
-- You already pay for Cursor, Claude Code, or Antigravity on a team or API plan and want the product team to use it through a connected developer computer.
+- You already pay for Grok Build, Claude Code, or Antigravity on a team or API plan and want the product team to use it through a connected developer computer.
 - Your requests already live in Jira and you want a label and an assignee to start the work, with the preview link posted back on the ticket.
 
 ## When neither is a fit
@@ -135,7 +135,7 @@ The files are edited on a developer's connected computer and Butterneck does not
 
 ### Which coding agents does each support?
 
-Itera's site lists Claude Code, Codex, Cursor, and Copilot. Butterneck supports the Cursor, Claude Code, and Antigravity CLIs.
+Itera's site lists Claude Code, Codex, Grok Build, and Copilot. Butterneck supports the Grok Build, Claude Code, and Antigravity CLIs.
 
 ### Can I try Butterneck for free?
 

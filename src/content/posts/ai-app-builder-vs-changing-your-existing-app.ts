@@ -41,7 +41,7 @@ Many product teams have a different problem. They already have an app, with cust
 |---|---|---|
 | Starting point | A prompt, usually a new project | The app your team already runs |
 | Where the code lives | Usually in the builder, often with an export or sync option | Your existing project, on the developer's connected computer |
-| Who makes the edit | The builder's own AI | The developer's own Claude Code, Cursor or Antigravity |
+| Who makes the edit | The builder's own AI | The developer's own Claude Code, Grok Build or Antigravity |
 | Where the change is checked | The builder's preview | A live preview of the developer's running dev server |
 | Who decides what ships | Depends on the builder and your setup | A developer, through your normal process |
 | Good for | New apps, prototypes, internal tools | Small changes to a product that already runs |
@@ -65,7 +65,7 @@ Butterneck does not commit, push or open a pull request, and it never merges or 
 - **Your AI provider's terms apply.** The coding CLI on the connected computer sends code context to its own provider, under that provider's terms. The signed-in plan has to allow use on your team's behalf.
 - **Not everything stays on the computer.** Files are edited on the connected computer, but chat messages and preview traffic go through Butterneck.
 - **\`.env\` is a guardrail, not a hard block.** Secret settings files are on an ignore list the AI is told to stay out of. That is an instruction, so keep production secrets off that computer.
-- **The computer has to be on** for the preview to load and for work to start.
+- **The computer has to be on** for the preview to load and for work to start. Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug.
 
 ## FAQ
 
@@ -87,7 +87,7 @@ For the requester, yes. With Butterneck a PM or designer types the change in pla
 
 ### Is there an AI coding assistant for product managers that changes the existing app instead of building a prototype?
 
-Yes. AI app builders usually generate a new app or a prototype, and coding assistants are usually run by someone working in the repository. With Butterneck, a PM opens a share link to the app the team already runs, asks for the change in plain words, and the coding agent a developer already uses (Cursor, Claude Code or Antigravity) edits the existing project on a developer's connected computer. The PM checks the result on the live preview. Butterneck does not commit, push or open a pull request; a developer reviews the change and decides what ships. If you want to run Claude Code yourself, see [Claude Code for product managers](/blog/claude-code-for-product-managers).
+Yes. AI app builders usually generate a new app or a prototype, and coding assistants are usually run by someone working in the repository. With Butterneck, a PM opens a share link to the app the team already runs, asks for the change in plain words, and the coding agent a developer already uses (Grok Build, Claude Code or Antigravity) edits the existing project on a developer's connected computer. The PM checks the result on the live preview. Butterneck does not commit, push or open a pull request; a developer reviews the change and decides what ships. If you want to run Claude Code yourself, see [Claude Code for product managers](/blog/claude-code-for-product-managers).
 
 ### Does Butterneck host or deploy the app?
 
@@ -95,7 +95,7 @@ No. The app runs on a developer's connected computer for the preview, and your t
 
 ### Is there an alternative to Replit or Lovable for changing an existing company codebase, with a developer approving the change?
 
-Yes, if the tool works on the code your team already runs instead of starting a new project. With Butterneck, a PM or designer asks for the change on a live preview of your existing app, the coding agent your developer already uses (Cursor, Claude Code or Antigravity CLI) edits the project on a developer's connected computer, and a developer reviews the change and decides what ships. Butterneck never commits, pushes or opens a pull request, so approval stays with your developer and your usual review. For a comparison with Lovable on an existing app, see [Lovable alternative for teams with an existing app](/blog/lovable-alternative).
+Yes, if the tool works on the code your team already runs instead of starting a new project. With Butterneck, a PM or designer asks for the change on a live preview of your existing app, the coding agent your developer already uses (Grok Build, Claude Code or Antigravity CLI) edits the project on a developer's connected computer, and a developer reviews the change and decides what ships. Butterneck never commits, pushes or opens a pull request, so approval stays with your developer and your usual review. For a comparison with Lovable on an existing app, see [Lovable alternative for teams with an existing app](/blog/lovable-alternative).
 
 ## Try it
 

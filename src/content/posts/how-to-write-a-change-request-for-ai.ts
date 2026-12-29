@@ -17,7 +17,7 @@ export const post: BlogPost = {
     height: 630,
   },
   body: `
-> **In short:** a good change request for an AI coding agent fits in five lines. Where (the page and the element, by its visible text), Now (what it says today, quoted exactly), Want (the exact new text or behavior), Keep (what must not change) and Check (how you'll know it's right). Send one change per message, and leave login, billing, data and secrets to a developer. In Butterneck you type the request in a chat on a live preview, the Claude Code, Cursor or Antigravity CLI already signed in on a developer's computer makes the edit, and you check it on the same preview. Butterneck does not commit, push or open a pull request; a developer decides first what ships, and Butterneck never merges or deploys.
+> **In short:** a good change request for an AI coding agent fits in five lines. Where (the page and the element, by its visible text), Now (what it says today, quoted exactly), Want (the exact new text or behavior), Keep (what must not change) and Check (how you'll know it's right). Send one change per message, and leave login, billing, data and secrets to a developer. In Butterneck you type the request in a chat on a live preview, the Claude Code, Grok Build or Antigravity CLI already signed in on a developer's computer makes the edit, and you check it on the same preview. Butterneck does not commit, push or open a pull request; a developer decides first what ships, and Butterneck never merges or deploys.
 
 Most AI change requests that go wrong were not hard changes. The AI changed the wrong button, rewrote a sentence nobody asked it to touch, or made the page "cleaner" in a way nobody meant. The fix is usually in how the request was written, not in the model.
 
@@ -120,7 +120,7 @@ You check the change on the same preview link, using your **Check** line. Then a
 
 Checking the change yourself first means it reaches a developer with an owner who has already looked at it. Why that matters: the [AI PR review bottleneck](/blog/ai-prs-need-an-owner).
 
-The coding agent runs on a developer's computer, using the Claude Code, Cursor or Antigravity CLI already signed in there (team, enterprise or API plans recommended). It sends code context to its AI provider, as it does in normal use, and chat messages and preview traffic go through Butterneck's server. More on that in [how PMs can change a live app without waiting on engineering](/blog/how-pms-can-change-a-live-app-without-waiting-on-engineering).
+The coding agent runs on a developer's computer, using the Claude Code, Grok Build or Antigravity CLI already signed in there (team, enterprise or API plans recommended). It sends code context to its AI provider, as it does in normal use, and chat messages and preview traffic go through Butterneck's server. More on that in [how PMs can change a live app without waiting on engineering](/blog/how-pms-can-change-a-live-app-without-waiting-on-engineering).
 
 ## FAQ
 

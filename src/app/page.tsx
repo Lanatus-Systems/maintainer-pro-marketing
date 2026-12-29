@@ -24,7 +24,7 @@ const HOME_DESCRIPTION =
   "A PM asks for a change on a live preview. Your coding agent edits it on the connected computer; a developer decides what ships. Butterneck opens no PRs.";
 
 /** Tools the site already names: the developer's own AI coding agent, and Jira Cloud. */
-const TOOLS = ["Cursor", "Claude Code", "Antigravity", "Jira Cloud"] as const;
+const TOOLS = ["Grok Build", "Claude Code", "Antigravity", "Jira Cloud"] as const;
 
 export const metadata: Metadata = {
   title: { absolute: SITE_TITLE },

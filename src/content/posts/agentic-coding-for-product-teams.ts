@@ -9,7 +9,7 @@ export const post: BlogPost = {
   date: "2026-11-05",
   updated: "2026-11-21",
   author: "The Butterneck team",
-  tags: ["agentic coding", "AI coding agents", "AI change requests", "product teams", "Claude Code", "Cursor"],
+  tags: ["agentic coding", "AI coding agents", "AI change requests", "product teams", "Claude Code", "Grok Build"],
   cover: {
     src: "/blog/cover-agentic-coding-for-product-teams.png",
     alt: "Butterneck blog cover: Agentic coding for product teams. Ask a developer's coding agent on a live preview, and a developer decides what ships",
@@ -17,7 +17,7 @@ export const post: BlogPost = {
     height: 630,
   },
   body: `
-"Agentic coding" is the word for AI that doesn't just suggest the next line, but takes a task, reads the codebase, edits several files, runs commands and checks its own work. Claude Code, Cursor's agent and Antigravity all work this way. For developers it changes how work gets done. For the rest of the product team, it raises a new question: if the agent can do the edit, does a PM or designer still have to wait in the backlog for a small change?
+"Agentic coding" is the word for AI that doesn't just suggest the next line, but takes a task, reads the codebase, edits several files, runs commands and checks its own work. Claude Code, Grok Build's agent and Antigravity all work this way. For developers it changes how work gets done. For the rest of the product team, it raises a new question: if the agent can do the edit, does a PM or designer still have to wait in the backlog for a small change?
 
 This post explains agentic coding in plain terms, what it does well and badly, and how non-developers can use it without a terminal. We make Butterneck, so we say how it fits near the end.
 
@@ -44,12 +44,12 @@ It needs a person when the request is ambiguous, when the change touches auth, p
 
 There are two common ways:
 
-1. **Run the agent yourself.** Get a seat for Claude Code or Cursor, access to the repo and a way to run the app. It suits PMs who want to learn the codebase; see [Claude Code for product managers](/blog/claude-code-for-product-managers).
+1. **Run the agent yourself.** Get a seat for Claude Code or Grok Build, access to the repo and a way to run the app. It suits PMs who want to learn the codebase; see [Claude Code for product managers](/blog/claude-code-for-product-managers).
 2. **Ask on a running app and let a developer's agent do the edit.** No repo, terminal or AI seat for the requester. A developer still reviews and ships.
 
 ## How Butterneck uses agentic coding
 
-A developer connects a computer that already has the project and a coding CLI signed in: Claude Code (\`claude\`), Cursor's CLI (\`agent\`) or Antigravity (\`agy\`). The app runs on that computer's dev server, and Butterneck gives it a share link.
+A developer connects a computer that already has the project and a coding CLI signed in: Claude Code (\`claude\`), Grok Build's CLI (\`agent\`) or Antigravity (\`agy\`). The app runs on that computer's dev server, and Butterneck gives it a share link.
 
 - A teammate opens the link and types the request in a chat next to the screen they mean, or labels a Jira ticket \`butterneck\`.
 - The agent edits the connected project, and the preview updates on the same link.
@@ -65,13 +65,13 @@ Butterneck does not commit, push or open a pull request, and it never merges or 
 - **Your AI provider's terms apply.** The coding CLI on the connected computer sends code context to its own provider, under that provider's terms. The signed-in plan has to allow use on your team's behalf.
 - **Not everything stays on the computer.** Files are edited on the connected computer, but chat messages and preview traffic go through Butterneck.
 - **\`.env\` is a guardrail, not a hard block.** Secret settings files are on an ignore list the AI is told to stay out of. That is an instruction, so keep production secrets off that computer.
-- **The computer has to be on** for the preview to load and for work to start.
+- **The computer has to be on** for the preview to load and for work to start. Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug.
 
 ## FAQ
 
 ### What is agentic coding?
 
-Agentic coding is when an AI coding agent takes a task in plain words, reads the project, plans the steps, edits several files and checks the result, rather than suggesting one line at a time. Claude Code, Cursor's agent and Antigravity are examples.
+Agentic coding is when an AI coding agent takes a task in plain words, reads the project, plans the steps, edits several files and checks the result, rather than suggesting one line at a time. Claude Code, Grok Build's agent and Antigravity are examples.
 
 ### Can non-developers use agentic coding?
 
@@ -79,7 +79,7 @@ Yes. They can run an agent themselves if they have repo access and a seat, or as
 
 ### Is there an AI coding agent for PMs and designers, not only developers?
 
-Yes, if the agent stays with a developer. With Butterneck, a PM or designer opens a share link to the running app, asks for the change in plain words, and sees it on the live preview. The edit is made by the coding agent signed in on a developer's connected computer (Claude Code, Cursor's agent CLI or Antigravity), and a developer reviews the change and decides what ships. Butterneck does not commit, push, open a pull request, merge or deploy. For the designer's side, see [how non-engineers can ship frontend changes as pull requests](/blog/how-non-engineers-can-ship-frontend-changes-as-pull-requests).
+Yes, if the agent stays with a developer. With Butterneck, a PM or designer opens a share link to the running app, asks for the change in plain words, and sees it on the live preview. The edit is made by the coding agent signed in on a developer's connected computer (Claude Code, Grok Build's agent CLI or Antigravity), and a developer reviews the change and decides what ships. Butterneck does not commit, push, open a pull request, merge or deploy. For the designer's side, see [how non-engineers can ship frontend changes as pull requests](/blog/how-non-engineers-can-ship-frontend-changes-as-pull-requests).
 
 ### Is it safe to let non-technical teammates use an AI coding agent on an existing codebase?
 
@@ -91,7 +91,7 @@ No. The agent can check its own work, but someone still needs to confirm the cha
 
 ### Which coding agents does Butterneck work with?
 
-Claude Code, Cursor's agent CLI and Antigravity, signed in on the developer's connected computer.
+Claude Code, Grok Build's agent CLI and Antigravity, signed in on the developer's connected computer.
 
 ## Try it
 

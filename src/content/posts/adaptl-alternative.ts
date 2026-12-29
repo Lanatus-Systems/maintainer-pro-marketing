@@ -42,7 +42,7 @@ On price and hosting it says: "Signing up is free. Adaptl runs online at inloop.
 ## What Butterneck does
 
 - A PM, designer or support lead opens a share link to the app running on a developer's connected computer and types the change in a chat next to the screen they mean. Or they label a Jira Cloud ticket \`butterneck\` and assign it.
-- The coding agent CLI the developer already uses (Cursor, Claude Code or Antigravity) edits the connected project folder on that computer.
+- The coding agent CLI the developer already uses (Grok Build, Claude Code or Antigravity) edits the connected project folder on that computer.
 - The requester checks the result on the same preview. The developer reviews the diff in their own tools and ships it through the team's usual process.
 
 Butterneck does not commit, push, open a pull request, merge or deploy. To be exact about data: files are edited on the developer's connected computer, the coding CLI sends prompts and code context to its own AI provider, and preview traffic and chat pass through Butterneck's server. More in [how the agent runs on your machine](/blog/run-ai-coding-agent-sandbox-on-your-machine).
@@ -54,7 +54,7 @@ Butterneck does not commit, push, open a pull request, merge or deploy. To be ex
 | Who opens the pull request | After you confirm the plan, Adaptl opens the issue, branch and draft PR on GitHub | Nobody, automatically. The developer decides whether to commit and open a PR |
 | Code host | GitHub repo, or start a project from scratch | Any project folder that runs on the developer's connected computer |
 | Data in the preview | Made-up customers written through your app's models | The app as it runs on the developer's connected computer, with whatever data it has there |
-| Agents | Claude Code, Codex, Aider, or an agent mentioned on the PR | Cursor, Claude Code or Antigravity CLI |
+| Agents | Claude Code, Codex, Aider, or an agent mentioned on the PR | Grok Build, Claude Code or Antigravity CLI |
 | Where it runs | Online (EU-hosted) or on your own computer | The connector runs on the developer's connected computer; share link relayed by Butterneck |
 | Jira | Not mentioned on its home page | Label a ticket \`butterneck\`; the preview link is posted back to the ticket |
 | Try before setup | Playground still advertised; URL 404 on 4–5 Nov 2026 re-check | Sample shop (app.butterneck.com/trial), before connecting a computer |
@@ -82,7 +82,7 @@ Adaptl's made-up customers let you try a change as an admin, a new user or a loc
 - Most requests are small (copy, layout, a missing field) and the slow part is explaining which screen.
 - You want the AI to edit files and stop there, with a developer deciding what becomes a commit.
 - Requests already live in Jira and you want a label and an assignee to start the work.
-- Your team already pays for Cursor, Claude Code or Antigravity.
+- Your team already pays for Grok Build, Claude Code or Antigravity.
 
 ## FAQ
 

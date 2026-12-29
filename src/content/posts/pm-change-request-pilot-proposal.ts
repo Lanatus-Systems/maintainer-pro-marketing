@@ -206,7 +206,7 @@ The developer reviewer can pause the pilot at any point, for any reason. Say tha
 If you run the pilot with Butterneck, this is what happens. We checked each point against the product code.
 
 - **Requests come from a chat on a live preview, or from Jira.** A requester types the change into a chat next to a live preview of the running app. Or they add the label \`butterneck\` to a Jira ticket and assign it to a teammate whose Jira account is mapped to a computer that has the project; see the [Jira integration](/integrations/jira).
-- **The agent runs on a developer's computer.** It uses the Claude Code, Cursor or Antigravity CLI already signed in there, on your team's existing plan (team, enterprise or API plans recommended). It sends code context to its AI provider, as it does in normal use, and chat messages and preview traffic go through Butterneck's server.
+- **The agent runs on a developer's computer.** It uses the Claude Code, Grok Build or Antigravity CLI already signed in there, on your team's existing plan (team, enterprise or API plans recommended). It sends code context to its AI provider, as it does in normal use, and chat messages and preview traffic go through Butterneck's server.
 - **The requester checks the change on the preview** and refines it in plain words.
 - **A developer decides what ships.** They read the conversation, look at the change, and publish it the way the team already does, or drop it. Butterneck never opens a pull request, never merges and never deploys.
 

@@ -28,7 +28,7 @@ export const SECURITY = {
       title: "Secret settings are on an ignore list",
       paragraphs: [
         "Files named .env are on the ignore list, including .env.local and the same names in subfolders. You can add more paths. The assistant is told to refuse a request that needs one of them.",
-        "That assistant is the coding tool already signed in on the computer. Nobody is at its terminal to click allow, so Butterneck starts it with its own permission prompts turned off: Claude Code and Antigravity with --dangerously-skip-permissions, Cursor with --trust and --force. So the folder limit and the ignore list are instructions to the assistant, not a hard block. Butterneck does not put a separate locked-down operating system around it. Connect a development computer that has no production secrets.",
+        "That assistant is the coding tool already signed in on the computer. Nobody is at its terminal to click allow, so Butterneck starts it with its own permission prompts turned off: Claude Code and Antigravity with --dangerously-skip-permissions, Grok Build with --trust and --force. So the folder limit and the ignore list are instructions to the assistant, not a hard block. Butterneck does not put a separate locked-down operating system around it. Connect a development computer that has no production secrets.",
       ],
     },
     {
@@ -47,7 +47,7 @@ export const SECURITY = {
     {
       title: "The coding assistant sees the project",
       paragraphs: [
-        "The edit is made by Cursor, Claude Code, or Antigravity, whichever is signed in on that computer. That provider receives what the assistant reads in order to make the change.",
+        "The edit is made by Grok Build, Claude Code, or Antigravity, whichever is signed in on that computer. That provider receives what the assistant reads in order to make the change.",
         "Butterneck does not copy the repository to its servers to edit it. The preview is the app running on a developer's connected computer. The share link relays that page so someone else can open it. Chat messages and attachments are stored in the workspace.",
       ],
     },
@@ -56,7 +56,7 @@ export const SECURITY = {
     {
       q: "Does Butterneck upload my code to its servers?",
       lines: [
-        "Butterneck does not copy the repository to its servers to edit it. The edit happens on the connected computer, made by the coding assistant signed in there (Cursor, Claude Code, or Antigravity).",
+        "Butterneck does not copy the repository to its servers to edit it. The edit happens on the connected computer, made by the coding assistant signed in there (Grok Build, Claude Code, or Antigravity).",
         "That provider receives what the assistant reads in order to make the change. The preview is relayed through Butterneck so the share link works, and chat messages and attachments are stored in the workspace.",
       ],
     },

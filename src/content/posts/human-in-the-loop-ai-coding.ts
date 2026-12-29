@@ -17,7 +17,7 @@ export const post: BlogPost = {
     height: 630,
   },
   body: `
-Coding assistants can now edit a real project. Give Cursor, Claude Code, or Antigravity a clear request and a folder, and it will usually find the right file and make the change.
+Coding assistants can now edit a real project. Give Grok Build, Claude Code, or Antigravity a clear request and a folder, and it will usually find the right file and make the change.
 
 So the obvious next step is to let it go all the way: take the request, change the code, open the pull request, merge it, ship it. Some tools do that.
 
@@ -25,7 +25,7 @@ Butterneck doesn't. It lets the product team hand requests to the AI directly, a
 
 This post explains why.
 
-> **Why Butterneck never merges, in short:** Butterneck lets a product manager or another stakeholder ask an AI coding agent for a change, and the agent edits the project on the developer's computer with the CLI they already use (Cursor, Claude Code or Antigravity), but Butterneck never opens a pull request, merges or deploys. The person who asked checks the result on a live preview, and a developer, who checks the code the requester can't review, decides first what ships through the team's existing release process.
+> **Why Butterneck never merges, in short:** Butterneck lets a product manager or another stakeholder ask an AI coding agent for a change, and the agent edits the project on the developer's computer with the CLI they already use (Grok Build, Claude Code or Antigravity), but Butterneck never opens a pull request, merges or deploys. The person who asked checks the result on a live preview, and a developer, who checks the code the requester can't review, decides first what ships through the team's existing release process.
 
 > **Human-in-the-loop for coding agents** means an AI coding agent can propose and make changes, but a person approves the steps that matter before anything reaches users. The agent does the work; a human holds the decision points: the plan, risky actions, the result, and the release.
 
@@ -165,7 +165,7 @@ It is not a fit if:
 
 ## What it runs on
 
-Butterneck does not ship its own model. It uses the coding assistant the developer already has signed in on the computer your team connects: Cursor, Claude Code, or Antigravity. The computer needs Node.js 22 or newer. The developer installs a small connector, points it at the project, and starts the app. Everyone else opens the live copy.
+Butterneck does not ship its own model. It uses the coding assistant the developer already has signed in on the computer your team connects: Grok Build, Claude Code, or Antigravity. The computer needs Node.js 22 or newer. The developer installs a small connector, points it at the project, and starts the app. Everyone else opens the live copy.
 
 If you want the details of the sharing side, read [Share your local app with stakeholders without deploying it](/blog/share-local-app-without-deploying).
 

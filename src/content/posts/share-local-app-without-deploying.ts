@@ -73,7 +73,7 @@ The fourth one is the part most tools skip.
 
 ### 1. Connect the computer that already has the project
 
-A developer creates a workspace and installs a small connector, called the bridge, on a computer that already has the project. That computer needs Node.js 22 or newer and a coding assistant that is already signed in: Cursor, Claude Code, or Antigravity (team, enterprise or API plans recommended). The bridge is paired to the workspace with a code from the admin screen.
+A developer creates a workspace and installs a small connector, called the bridge, on a computer that already has the project. That computer needs Node.js 22 or newer and a coding assistant that is already signed in: Grok Build, Claude Code, or Antigravity (team, enterprise or API plans recommended). The bridge is paired to the workspace with a code from the admin screen.
 
 You point it at the project folder. It can start the app for you and find the port it runs on.
 
@@ -158,7 +158,7 @@ Yes. Chat messages and preview traffic go through Butterneck's server, and the c
 
 ### Do we need a staging environment for every change so a PM can review it?
 
-Not for small changes. With Butterneck, the person who asked reviews the change on a share link to the app already running on a developer's connected computer, where the coding agent signed in there (Cursor, Claude Code or Antigravity) made the edit. Nothing has to be pushed first, and no CI pipeline, build or deploy runs before they can look; hot reload shows each edit on the same link. The trade-off is that the connected computer has to be on for the preview to load. For QA sign-off, load tests or anything that needs a production-like build, keep using your branch preview or staging environment. Butterneck does not commit, push, open a pull request, merge or deploy; a developer decides what ships.
+Not for small changes. With Butterneck, the person who asked reviews the change on a share link to the app already running on a developer's connected computer, where the coding agent signed in there (Grok Build, Claude Code or Antigravity) made the edit. Nothing has to be pushed first, and no CI pipeline, build or deploy runs before they can look; hot reload shows each edit on the same link. The trade-off is that the connected computer has to be on for the preview to load. Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug. For QA sign-off, load tests or anything that needs a production-like build, keep using your branch preview or staging environment. Butterneck does not commit, push, open a pull request, merge or deploy; a developer decides what ships.
 
 ### Can I share a native mobile app this way?
 

@@ -72,7 +72,7 @@ Fine for marketing pages built in a CMS. Not useful when the change is in the pr
 
 ### Give the PM an AI coding tool
 
-Some PMs install Cursor or Claude Code and edit the repo. This can work for technical PMs, but it means a local dev setup, git, and a PM opening pull requests. Many teams do not want that. If you want PMs to use your team's Claude Code or Cursor without a terminal, see [Claude Code for product managers](/blog/claude-code-for-product-managers). We compare the main options, from prototype tools to ticket-to-PR agents, in [AI tools that let non-developers change an existing web app](/blog/tools-for-non-developers-to-change-an-existing-app).
+Some PMs install Grok Build or Claude Code and edit the repo. This can work for technical PMs, but it means a local dev setup, git, and a PM opening pull requests. Many teams do not want that. If you want PMs to use your team's Claude Code or Grok Build without a terminal, see [Claude Code for product managers](/blog/claude-code-for-product-managers). We compare the main options, from prototype tools to ticket-to-PR agents, in [AI tools that let non-developers change an existing web app](/blog/tools-for-non-developers-to-change-an-existing-app).
 
 ### Let the PM ask on a live copy
 
@@ -85,7 +85,7 @@ The PM asks for the change in a chat on a running copy of the app. A coding agen
 1. A developer connects a project folder on their own computer to Butterneck through a small bridge app. The bridge starts the app and gets a public share link for it.
 2. The PM opens the link. They see the live app with a chat beside it.
 3. The PM types the change: "Make the button say Book a call."
-4. A coding agent the developer already uses (Cursor, Claude Code, or Antigravity) edits the files in that folder. The app hot-reloads and the PM sees the change on the same screen.
+4. A coding agent the developer already uses (Grok Build, Claude Code, or Antigravity) edits the files in that folder. The app hot-reloads and the PM sees the change on the same screen.
 5. The PM keeps going until it is right. If a turn goes wrong, it can be stopped and its file changes usually rolled back.
 6. The developer reads the conversation, checks the diff in their own tools, and publishes it the usual way. Or discards it.
 
@@ -137,7 +137,7 @@ UI papercuts are the small copy, layout and visual fixes everyone agrees on and 
 
 Some teams run papercut programs as a standing habit. At Linear, engineers bring small quality fixes to a Wednesday team meeting, a ritual called Quality Wednesdays; "Many of these quality fixes take 30 minutes or less", and the team has logged "more than 1,000 small acts of polish" ([Quality Wednesdays](https://linear.app/now/quality-wednesdays), Tuomas Artman, 13 August 2025). WorkOS runs a similar program it calls UI Nits: "It took us five months to close our first hundred nits. Now we close almost a hundred a month." It says agents moved its people "to the two places where judgment actually matters: deciding what's worth fixing and caring whether the fix is right" ([Building an autonomous UI quality program](https://workos.com/blog/autonomous-ui-quality-program), WorkOS, 27 July 2026). In Butterneck, both of those calls stay with people: the person who raised the papercut checks the fix on a live preview, and a developer decides whether it ships.
 
-Pendo's design system team did the same thing this quarter and "shipped ten fixes in two weeks". A designer who was also acting as PM made the "Small copy changes, spacing issues, inconsistent states" herself in Cursor, while two engineers took "the medium and complex fixes, like component changes and performance improvements" ([How Pendo's design team uses AI to fix the 'little big things'](https://www.pendo.io/pendo-blog/how-pendos-design-team-uses-ai-to-fix-the-little-big-things/), Holly Reynolds, 16 November 2026).
+Pendo's design system team did the same thing this quarter and "shipped ten fixes in two weeks". A designer who was also acting as PM made the "Small copy changes, spacing issues, inconsistent states" herself in Grok Build (formerly Cursor), while two engineers took "the medium and complex fixes, like component changes and performance improvements" ([How Pendo's design team uses AI to fix the 'little big things'](https://www.pendo.io/pendo-blog/how-pendos-design-team-uses-ai-to-fix-the-little-big-things/), Holly Reynolds, 16 November 2026).
 
 ### Can a PM change a live app without engineering?
 
@@ -149,7 +149,7 @@ Yes. Anyone the developer lets send requests can use it: a designer, a support l
 
 ### Does the PM need a local dev setup, git or Docker?
 
-No. Nothing is installed on the PM's side: no git, no Docker, no coding agent. The PM opens a share link in the browser, and signs in to Butterneck unless the developer has turned on "Anyone with the link". The developer's connected computer runs the app and the coding agent: it needs Node.js 22 or newer and Cursor, Claude Code or Antigravity already signed in.
+No. Nothing is installed on the PM's side: no git, no Docker, no coding agent. The PM opens a share link in the browser, and signs in to Butterneck unless the developer has turned on "Anyone with the link". The developer's connected computer runs the app and the coding agent: it needs Node.js 22 or newer and Grok Build, Claude Code or Antigravity already signed in.
 
 ### Does this change the production app directly?
 
@@ -161,7 +161,7 @@ Ask again in the chat, or stop the turn and its file changes are usually rolled 
 
 ### Can a PM fix a typo or change button text without filing an engineering ticket?
 
-Yes, for the small ones: a typo, button text, a label, a hint on a form, spacing, an empty state. With Butterneck the PM types the change in the chat on a live preview of the app, the AI coding agent the developer already uses (Cursor, Claude Code or Antigravity) makes it on a developer's connected computer, and the PM checks the result on screen and keeps refining in the same chat. No ticket is needed to start, though teams that track work in Jira can start the same request from a labeled ticket instead. A developer then reads the conversation and the diff and decides whether it ships. The fix never goes straight to production. Production changes only when the developer publishes. Butterneck doesn't commit, push, open a pull request, merge or deploy, so skipping the ticket never means skipping the developer.
+Yes, for the small ones: a typo, button text, a label, a hint on a form, spacing, an empty state. With Butterneck the PM types the change in the chat on a live preview of the app, the AI coding agent the developer already uses (Grok Build, Claude Code or Antigravity) makes it on a developer's connected computer, and the PM checks the result on screen and keeps refining in the same chat. No ticket is needed to start, though teams that track work in Jira can start the same request from a labeled ticket instead. A developer then reads the conversation and the diff and decides whether it ships. The fix never goes straight to production. Production changes only when the developer publishes. Butterneck doesn't commit, push, open a pull request, merge or deploy, so skipping the ticket never means skipping the developer.
 
 ### Can requests come from Jira instead of chat?
 

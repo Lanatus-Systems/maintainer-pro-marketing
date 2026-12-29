@@ -35,12 +35,12 @@ Grok Bot's launch post calls it "your team of always-on agents. They have their 
 
 The launch post lists jobs Bots do today, such as sales prospecting, inbox management, customer support refunds, and a website builder that "builds the site, purchases the domain, and deploys the final version."
 
-On plans, the Grok pricing page lists Grok Bot on Premium ($30 a month) and the higher Super and Ultra plans, and not on Free or Plus. The launch post also named Cursor Pro, Pro+, Ultra and Cursor Teams Standard and Premium. Grok Bot comes with its own usage, separate from Grok and Cursor plan usage.
+On plans, the Grok pricing page lists Grok Bot on Premium ($30 a month) and the higher Super and Ultra plans, and not on Free or Plus. The launch post also named Grok Build (formerly Cursor) Pro, Pro+, Ultra and Grok Build Teams Standard and Premium. Grok Bot comes with its own usage, separate from Grok and Grok Build plan usage.
 
 ## What Butterneck does
 
 - A PM, designer or support lead opens a share link to the app running on a developer's connected computer and types the change in a chat next to the screen they mean. Or they label a Jira Cloud ticket \`butterneck\` and assign it. If your team tracks requests in Jira, see how to go from a [Jira ticket to a live preview](/blog/jira-ticket-to-pr-with-ai) before anyone opens a pull request.
-- The coding agent CLI the developer already uses (Cursor, Claude Code or Antigravity) edits the connected project folder on that computer.
+- The coding agent CLI the developer already uses (Grok Build, Claude Code or Antigravity) edits the connected project folder on that computer.
 - The requester checks the result on the same preview. The developer reviews the diff in their own tools and ships it through the team's usual process.
 
 Butterneck does not commit, push, open a pull request, merge or deploy. Files are edited on the developer's connected computer, the coding CLI sends prompts and code context to its own AI provider, and preview traffic and chat pass through Butterneck's server. AI usage is not included: it runs on the coding agent plan the team already has.
@@ -57,7 +57,7 @@ Butterneck does not commit, push, open a pull request, merge or deploy. Files ar
 | End result | Finished work in the tool, or a published app at a live URL | Edited files and an updated preview; a developer decides what ships |
 | Publishing | The owner previews and publishes an app | Butterneck never deploys; the team ships its usual way |
 | Jira | Not covered on the pages we read | Label a ticket \`butterneck\`; a note and preview link are posted back |
-| Price | Included on Grok Premium ($30/month) and higher plans, and on paid Cursor plans named at launch | Starter free with 100 MB of preview traffic a month; Pro USD 9 a month per workspace, then USD 2 per GB after 5 GB |
+| Price | Included on Grok Premium ($30/month) and higher plans, and on paid Grok Build plans named at launch | Starter free with 100 MB of preview traffic a month; Pro USD 9 a month per workspace, then USD 2 per GB after 5 GB |
 
 ### General agent or change-request tool
 
@@ -78,7 +78,7 @@ A Grok Bot app goes live when its owner publishes it, after security checks. But
 - You want always-on agents for general work: email, research, operations, support, or browser tasks across many tools.
 - You want to build and host a new dashboard, portal or microsite from a description.
 - You want several agents that coordinate with each other and run scheduled routines.
-- You already pay for a Grok or Cursor plan that includes Grok Bot.
+- You already pay for a Grok or Grok Build plan that includes Grok Bot.
 
 ## When Butterneck is likely the better fit
 
@@ -86,7 +86,7 @@ A Grok Bot app goes live when its owner publishes it, after security checks. But
 - The people asking are PMs, designers or support leads who want to point at the screen they mean and check the result themselves.
 - You want the AI to edit files and stop there, with a developer deciding what becomes a commit.
 - Requests already live in Jira and you want a label and an assignee to start the work.
-- Your team already pays for Cursor, Claude Code or Antigravity.
+- Your team already pays for Grok Build, Claude Code or Antigravity.
 
 ## FAQ
 
@@ -104,7 +104,7 @@ No. Butterneck never commits, pushes, opens a pull request, merges or deploys. T
 
 ### What does each cost?
 
-Grok Bot is included on Grok Premium ($30 a month) and higher plans, according to the Grok pricing page on 24 December 2026, and its launch post also named paid Cursor plans. Butterneck Starter is free, with 100 MB of preview traffic a month. Pro is USD 9 a month per workspace, with 20% off annual billing, 5 GB of preview traffic, then USD 2 per GB. AI usage is not included. See [pricing](/pricing).
+Grok Bot is included on Grok Premium ($30 a month) and higher plans, according to the Grok pricing page on 24 December 2026, and its launch post also named paid Grok Build plans. Butterneck Starter is free, with 100 MB of preview traffic a month. Pro is USD 9 a month per workspace, with 20% off annual billing, 5 GB of preview traffic, then USD 2 per GB. AI usage is not included. See [pricing](/pricing).
 
 ### Can a product manager use Butterneck without touching code?
 

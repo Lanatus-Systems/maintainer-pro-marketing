@@ -214,7 +214,7 @@ export function proTrafficFeature(currency: BillingCurrency): string {
 export function pricingDefinition(currency: BillingCurrency): string {
   const monthly = formatMoney(PRO_MONTHLY_PRICE[currency] * 100, currency);
   const gb = formatMoney(PRO_GB_PRICE[currency] * 100, currency);
-  return `Butterneck pricing, in short: Starter is free, with ${STARTER_INCLUDED_MB} MB of preview traffic a month. Pro is ${monthly} a month for the workspace (${ANNUAL_DISCOUNT_PERCENT}% off with annual billing), includes ${PRO_INCLUDED_GB} GB of preview traffic, then ${gb} per GB, and a workspace owner on Starter can try Pro for one month. AI usage isn't included: Butterneck runs on the developer's computer with the coding agent they already use (Claude Code, Cursor or Antigravity), on your team's own plan.`;
+  return `Butterneck pricing, in short: Starter is free, with ${STARTER_INCLUDED_MB} MB of preview traffic a month. Pro is ${monthly} a month for the workspace (${ANNUAL_DISCOUNT_PERCENT}% off with annual billing), includes ${PRO_INCLUDED_GB} GB of preview traffic, then ${gb} per GB, and a workspace owner on Starter can try Pro for one month. AI usage isn't included: Butterneck runs on the developer's computer with the coding agent they already use (Claude Code, Grok Build or Antigravity), on your team's own plan.`;
 }
 
 /** Visible /pricing FAQ in the given currency. With USD this is also the FAQPage JSON-LD source. */
@@ -256,8 +256,15 @@ export function pricingFaqs(currency: BillingCurrency) {
     {
       q: "Is AI usage included in the price?",
       lines: [
-        "No. Butterneck runs on your team’s Claude Code, Cursor or Antigravity plan, on the developer’s computer. Team, enterprise or API plans are recommended.",
+        "No. Butterneck runs on your team’s Claude Code, Grok Build or Antigravity plan, on the developer’s computer. Team, enterprise or API plans are recommended.",
         "Butterneck doesn’t run its own model or resell AI usage, so there’s no markup on your AI plan.",
+      ],
+    },
+    {
+      q: "Does the connected computer have to stay on?",
+      lines: [
+        "The connected computer has to be on for the preview to load and for work to start.",
+        "Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug.",
       ],
     },
     {

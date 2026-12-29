@@ -44,7 +44,7 @@ Its ticket-to-PR page lists Jira, Linear, Trello, monday.com, Notion, and Asana 
 
 Butterneck handles the small change on a product that already runs, and stops before anything goes live.
 
-- A developer installs a small connector on a computer that already has the project and a coding assistant already signed in: Cursor, Claude Code, or Antigravity (team, enterprise or API plans recommended).
+- A developer installs a small connector on a computer that already has the project and a coding assistant already signed in: Grok Build, Claude Code, or Antigravity (team, enterprise or API plans recommended).
 - A PM or stakeholder opens a share link to a live copy of the app and types the change into a chat next to the screen they mean. Or someone adds the label \`butterneck\` to a Jira ticket and assigns it.
 - The coding assistant on that computer edits the connected project, and the preview updates on the same link.
 - The developer reads the conversation, checks the change, and publishes it the way the team already does.
@@ -57,7 +57,7 @@ Butterneck never opens pull requests, never merges, and never deploys. You decid
 
 Clogless runs each idea, ticket, or PR in its own cloud sandbox, set up once from a base image, services, and secrets you configure.
 
-Butterneck runs on a computer your team connects, in a project that already runs there, with the coding assistant that is already signed in (team, enterprise or API plans recommended). There is no per-ticket environment to configure. The trade-offs are real: that computer has to be on for the preview to load and for work to start, and \`.env\` handling is a guardrail, not a hard block. Secret settings files are on an ignore list the AI is told to stay out of, so keep production secrets off that computer. More on data flow in [how the agent runs on your machine](/blog/run-ai-coding-agent-sandbox-on-your-machine).
+Butterneck runs on a computer your team connects, in a project that already runs there, with the coding assistant that is already signed in (team, enterprise or API plans recommended). There is no per-ticket environment to configure. The trade-offs are real: that computer has to be on for the preview to load and for work to start, and \`.env\` handling is a guardrail, not a hard block. Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug. Secret settings files are on an ignore list the AI is told to stay out of, so keep production secrets off that computer. More on data flow in [how the agent runs on your machine](/blog/run-ai-coding-agent-sandbox-on-your-machine).
 
 ### What you get at the end
 
@@ -86,7 +86,7 @@ Butterneck has a free Starter plan with 100 MB of preview traffic a month. Pro i
 | | Clogless | Butterneck |
 |---|---|---|
 | Where the AI works | A cloud sandbox per idea, ticket, or PR | A connected computer that already runs the project |
-| AI engine | Clogless agents; usage by credit or your own key | Your signed-in Cursor, Claude Code, or Antigravity |
+| AI engine | Clogless agents; usage by credit or your own key | Your signed-in Grok Build, Claude Code, or Antigravity |
 | End result | A pull request with GitHub or Bitbucket | Edited files and a live preview; the developer opens the PR |
 | Who publishes | Engineering reviews and merges the PR | The developer publishes the usual way |
 | Ticketing | Jira, Linear, Trello, monday.com, Notion, Asana | Jira Cloud only |
@@ -111,7 +111,7 @@ Be honest about how your team ships.
 - Your requests already live in Jira and you want a label and an assignee to start the work, with the preview link landing back on the ticket.
 - You want the AI to edit files and stop there. No PRs, no merges, no deploys.
 - You would rather not configure a cloud environment, and the project already runs on a developer's computer.
-- You already pay for Cursor, Claude Code, or Antigravity on a team or API plan and want the product team to use it through a connected developer computer.
+- You already pay for Grok Build, Claude Code, or Antigravity on a team or API plan and want the product team to use it through a connected developer computer.
 - You want to start free and pay a workspace price, then preview traffic, month to month.
 
 ## When neither is a fit

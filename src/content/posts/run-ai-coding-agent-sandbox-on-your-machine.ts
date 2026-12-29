@@ -5,7 +5,7 @@ export const post: BlogPost = {
   title: "How Butterneck runs an AI coding agent in a sandbox on your own machine",
   seoTitle: "AI coding agent sandbox on a connected computer",
   description:
-    "Run Cursor, Claude Code or Antigravity on a developer's computer for AI change requests: folder isolation, .env guardrails, per-turn rollback, preview links.",
+    "Run Grok Build, Claude Code or Antigravity on a developer's computer for AI change requests: folder isolation, .env guardrails, per-turn rollback, preview links.",
   date: "2026-10-27",
   updated: "2026-11-21",
   author: "The Butterneck team",
@@ -17,11 +17,11 @@ export const post: BlogPost = {
     height: 630,
   },
   body: `
-Butterneck lets a product manager ask for a change on a live copy of an app, and a coding agent makes the edit. The agent does not run on our servers. It runs on a developer's own computer, using the coding CLI that developer already has signed in: Cursor (\`agent\`), Claude Code (\`claude\`), or Antigravity (\`agy\`).
+Butterneck lets a product manager ask for a change on a live copy of an app, and a coding agent makes the edit. The agent does not run on our servers. It runs on a developer's own computer, using the coding CLI that developer already has signed in: Grok Build (\`agent\`), Claude Code (\`claude\`), or Antigravity (\`agy\`).
 
 This post walks through how that works and what the guardrails actually are. Where a guardrail is a prompt instruction rather than a hard block, we say so.
 
-> **How Butterneck runs a coding agent on a developer's connected computer, in short:** The agent runs on the developer's own computer with the CLI already signed in there (Cursor, Claude Code or Antigravity), one turn at a time, in a folder the developer chooses, such as a git worktree under \`.worktrees/\`. The folder boundary and the always-on \`.env\` ignore list are guardrails (instructions to the agent plus the CLI's workspace setting), not an OS-level sandbox, so keep production secrets off that machine. Each turn's baseline is captured first so a stopped turn can be undone, and there is no code path that pushes, opens a pull request, merges or deploys: the developer decides what ships.
+> **How Butterneck runs a coding agent on a developer's connected computer, in short:** The agent runs on the developer's own computer with the CLI already signed in there (Grok Build, Claude Code or Antigravity), one turn at a time, in a folder the developer chooses, such as a git worktree under \`.worktrees/\`. The folder boundary and the always-on \`.env\` ignore list are guardrails (instructions to the agent plus the CLI's workspace setting), not an OS-level sandbox, so keep production secrets off that machine. Each turn's baseline is captured first so a stopped turn can be undone, and there is no code path that pushes, opens a pull request, merges or deploys: the developer decides what ships.
 
 ## The pieces
 
@@ -29,7 +29,7 @@ This post walks through how that works and what the guardrails actually are. Whe
 - **The chat server.** Runs in-process with the bridge for each connected folder. When a request arrives, it builds a prompt and starts the coding CLI as a child process.
 - **The chat widget.** A script embedded on the live preview, so the person asking types next to the screen they mean.
 
-The coding CLI is invoked in non-interactive print mode, one turn at a time. For example, Cursor's agent is started with \`--print\`, \`--trust\`, \`--force\` and \`--workspace <folder>\`. Claude Code gets \`--print\`, \`--dangerously-skip-permissions\` and its own \`--system-prompt\`. Antigravity runs with \`--mode accept-edits\`, \`--dangerously-skip-permissions\` and \`--add-dir <folder>\`.
+The coding CLI is invoked in non-interactive print mode, one turn at a time. For example, Grok Build's agent is started with \`--print\`, \`--trust\`, \`--force\` and \`--workspace <folder>\`. Claude Code gets \`--print\`, \`--dangerously-skip-permissions\` and its own \`--system-prompt\`. Antigravity runs with \`--mode accept-edits\`, \`--dangerously-skip-permissions\` and \`--add-dir <folder>\`.
 
 Those flags matter. They skip the CLIs\' own permission prompts, because nobody is at the terminal to click "allow". Anthropic\'s own advice for Claude Code in this mode is to "Always run \`--dangerously-skip-permissions\` sessions inside a container, a VM, or the sandbox runtime" ([Claude Code docs](https://code.claude.com/docs/en/sandbox-environments)). Butterneck doesn\'t add that boundary for you, so the guardrails below keep a turn in its lane, and the computer you connect is the real boundary.
 
@@ -89,7 +89,7 @@ Why the AI stops here, and who holds each decision, is covered in [human-in-the-
 Worth being exact here, because "runs locally" is easy to over-read:
 
 - Source files are edited on a developer's connected computer. Butterneck does not run its own model.
-- The coding CLI sends prompts and code context to its own AI provider, the same as when you use it directly. That is governed by your agreement with Cursor, Anthropic, or Google.
+- The coding CLI sends prompts and code context to its own AI provider, the same as when you use it directly. That is governed by your agreement with Grok Build, Anthropic, or Google.
 - Preview traffic (the rendered app) passes through the Butterneck server so the share link works.
 - Chat messages travel through the Butterneck server to reach the bridge.
 
@@ -103,7 +103,7 @@ It depends on what else that laptop can reach. With Butterneck the coding CLI ru
 
 ### Does Butterneck run the coding agent on its own servers?
 
-No. The agent runs on a developer's own computer, using the coding CLI already signed in there: Cursor (\`agent\`), Claude Code (\`claude\`) or Antigravity (\`agy\`). Butterneck does not run its own model. Chat messages and preview traffic do pass through the Butterneck server so the share link works. For the trade-off against tools that run each task in a cloud sandbox, see [why a connected computer instead of a cloud sandbox](/blog/ai-prs-need-an-owner#why-a-connected-computer-instead-of-a-cloud-sandbox).
+No. The agent runs on a developer's own computer, using the coding CLI already signed in there: Grok Build (\`agent\`), Claude Code (\`claude\`) or Antigravity (\`agy\`). Butterneck does not run its own model. Chat messages and preview traffic do pass through the Butterneck server so the share link works. For the trade-off against tools that run each task in a cloud sandbox, see [why a connected computer instead of a cloud sandbox](/blog/ai-prs-need-an-owner#why-a-connected-computer-instead-of-a-cloud-sandbox).
 
 ### Is it a real sandbox?
 
@@ -117,7 +117,7 @@ Choose the computer you connect with that in mind. Butterneck doesn't add a cont
 
 No. There is no GitHub, GitLab or Bitbucket app to install, and Butterneck never needs write access to your repository host, because it does not commit, push, open a pull request, merge or deploy. The project is a folder on a developer's connected computer. If a developer sets up a copy from a repository URL, the connector on that computer clones it with the Git access that computer already has. Committing, pushing and opening the pull request stay with the developer, through your team's usual Git process.
 
-### How do you let product managers use Claude Code or Cursor on the company codebase safely?
+### How do you let product managers use Claude Code or Grok Build on the company codebase safely?
 
 There are two routes. If each PM gets their own seat and repository access, treat them like any new engineer: use the admin and sandbox settings your coding tool provides and keep production credentials out of reach. Or keep the coding agent with the developer. In Butterneck the PM asks in a chat on a live preview, and the agent runs on a computer the team connects, in one folder, with \`.env\` files on its ignore list (an instruction, not a hard block), and a stopped turn can be rolled back in most cases. The developer chooses who can send requests, and nothing in Butterneck opens a pull request, merges or deploys, so a developer still decides what ships. The PM doesn't need a coding-assistant seat, the repository or a terminal.
 

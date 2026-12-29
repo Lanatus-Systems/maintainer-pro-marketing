@@ -39,7 +39,7 @@ On plans, Claude Duet is included with Pro, Max, Ultra and Team plans in support
 ## What Butterneck does
 
 - A PM, designer or support lead opens a share link to the app running on a developer's connected computer and types the change in a chat next to the screen they mean. Or they label a Jira Cloud ticket \`butterneck\` and assign it. If your team tracks requests in Jira, see how to go from a [Jira ticket to a live preview](/blog/jira-ticket-to-pr-with-ai) before anyone opens a pull request.
-- The coding agent CLI the developer already uses (Cursor, Claude Code or Antigravity) edits the connected project folder on that computer.
+- The coding agent CLI the developer already uses (Grok Build, Claude Code or Antigravity) edits the connected project folder on that computer.
 - The requester checks the result on the same preview. The developer reviews the diff in their own tools and ships it through the team's usual process.
 
 Butterneck does not commit, push, open a pull request, merge or deploy. Files are edited on the developer's connected computer, the coding CLI sends prompts and code context to its own AI provider, and preview traffic and chat pass through Butterneck's server. AI usage is not included: it runs on the coding agent plan the team already has.
@@ -84,7 +84,7 @@ With Claude Duet, finished work comes back as files or drafts to review. With Bu
 - The people asking are PMs, designers or support leads who want to point at the screen they mean and check the result themselves.
 - You want the AI to edit files and stop there, with a developer deciding what becomes a commit.
 - Requests already live in Jira and you want a label and an assignee to start the work.
-- Your team already pays for Cursor, Claude Code or Antigravity.
+- Your team already pays for Grok Build, Claude Code or Antigravity.
 
 ## FAQ
 
@@ -94,7 +94,7 @@ Only for one job. If you want an agent to make a change to an app your team alre
 
 ### Does Butterneck work with Claude Code?
 
-Yes. Butterneck can use the Claude Code CLI on the developer's connected computer, alongside Cursor and Antigravity. See [Claude Code for product managers](/blog/claude-code-for-product-managers).
+Yes. Butterneck can use the Claude Code CLI on the developer's connected computer, alongside Grok Build and Antigravity. See [Claude Code for product managers](/blog/claude-code-for-product-managers).
 
 ### Does Butterneck open pull requests or deploy changes?
 

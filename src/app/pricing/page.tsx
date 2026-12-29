@@ -91,7 +91,7 @@ export default function PricingPage() {
         <ul className="landing-points">
           <li>AI usage isn’t included in the Pro price.</li>
           <li>
-            Butterneck runs on your team’s Claude Code, Cursor or Antigravity plan. Team, enterprise
+            Butterneck runs on your team’s Claude Code, Grok Build or Antigravity plan. Team, enterprise
             or API plans are recommended.
           </li>
           <li>Butterneck doesn’t run its own model.</li>
