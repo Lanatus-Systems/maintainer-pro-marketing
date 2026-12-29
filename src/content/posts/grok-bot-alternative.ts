@@ -96,7 +96,7 @@ Only for one job. If you use Grok Bot to ask for changes to an app your team alr
 
 ### Does Butterneck build and host new apps like Grok Bot?
 
-No. Butterneck does not build new apps or host anything. It works on an existing project on a developer's connected computer and shares a preview of the running app.
+No. Butterneck does not build new apps or host anything. It works on an existing project on a developer's connected computer and shares a preview of the running app. If you are deciding between building a new app and changing your current one, read our guide to [building a new app or changing the one you have](/blog/ai-app-builder-vs-changing-your-existing-app).
 
 ### Does Butterneck publish or deploy changes?
 

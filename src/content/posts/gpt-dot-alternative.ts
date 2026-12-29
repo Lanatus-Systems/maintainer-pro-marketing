@@ -38,7 +38,7 @@ On price, ChatGPT pricing lists Dots on Plus ($20 a month) and Pro (from $100 a 
 ## What Butterneck does
 
 - A PM, designer or support lead opens a share link to the app running on a developer's connected computer and types the change in a chat next to the screen they mean. Or they label a Jira Cloud ticket \`butterneck\` and assign it. If your team tracks requests in Jira, see how to go from a [Jira ticket to a live preview](/blog/jira-ticket-to-pr-with-ai) before anyone opens a pull request.
-- The coding agent CLI the developer already uses (Cursor, Claude Code or Antigravity) edits the connected project folder on that computer.
+- The coding agent CLI the developer already uses (Cursor, Claude Code or Antigravity) edits the connected project folder on that computer. For a plain-language explanation, see [how agentic coding works for product teams](/blog/agentic-coding-for-product-teams).
 - The requester checks the result on the same preview. The developer reviews the diff in their own tools and ships it through the team's usual process.
 
 Butterneck does not commit, push, open a pull request, merge or deploy. Files are edited on the developer's connected computer, the coding CLI sends prompts and code context to its own AI provider, and preview traffic and chat pass through Butterneck's server. AI usage is not included: it runs on the coding agent plan the team already has.
