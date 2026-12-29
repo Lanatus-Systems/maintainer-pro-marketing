@@ -35,7 +35,7 @@ Grok Bot's launch post calls it "your team of always-on agents. They have their 
 
 The launch post lists jobs Bots do today, such as sales prospecting, inbox management, customer support refunds, and a website builder that "builds the site, purchases the domain, and deploys the final version."
 
-On plans, the Grok pricing page lists Grok Bot on Premium ($30 a month) and the higher Super and Ultra plans, and not on Free or Plus. The launch post also named Grok Build (formerly Cursor) Pro, Pro+, Ultra and Grok Build Teams Standard and Premium. Grok Bot comes with its own usage, separate from Grok and Grok Build plan usage.
+On plans, the Grok pricing page lists Grok Bot on Premium ($30 a month) and the higher Super and Ultra plans, and not on Free or Plus. The launch post also named Cursor Pro, Pro+, Ultra and Cursor Teams Standard and Premium (Cursor is now Grok Build). Grok Bot comes with its own usage, separate from Grok and Cursor plan usage (Cursor is now Grok Build).
 
 ## What Butterneck does
 
@@ -57,7 +57,7 @@ Butterneck does not commit, push, open a pull request, merge or deploy. Files ar
 | End result | Finished work in the tool, or a published app at a live URL | Edited files and an updated preview; a developer decides what ships |
 | Publishing | The owner previews and publishes an app | Butterneck never deploys; the team ships its usual way |
 | Jira | Not covered on the pages we read | Label a ticket \`butterneck\`; a note and preview link are posted back |
-| Price | Included on Grok Premium ($30/month) and higher plans, and on paid Grok Build plans named at launch | Starter free with 100 MB of preview traffic a month; Pro USD 9 a month per workspace, then USD 2 per GB after 5 GB |
+| Price | Included on Grok Premium ($30/month) and higher plans, and on paid Cursor plans named at launch (Cursor is now Grok Build) | Starter free with 100 MB of preview traffic a month; Pro USD 9 a month per workspace, then USD 2 per GB after 5 GB |
 
 ### General agent or change-request tool
 
@@ -104,7 +104,7 @@ No. Butterneck never commits, pushes, opens a pull request, merges or deploys. T
 
 ### What does each cost?
 
-Grok Bot is included on Grok Premium ($30 a month) and higher plans, according to the Grok pricing page on 24 December 2026, and its launch post also named paid Grok Build plans. Butterneck Starter is free, with 100 MB of preview traffic a month. Pro is USD 9 a month per workspace, with 20% off annual billing, 5 GB of preview traffic, then USD 2 per GB. AI usage is not included. See [pricing](/pricing).
+Grok Bot is included on Grok Premium ($30 a month) and higher plans, according to the Grok pricing page on 24 December 2026, and its launch post also named paid Cursor plans (Cursor is now Grok Build). Butterneck Starter is free, with 100 MB of preview traffic a month. Pro is USD 9 a month per workspace, with 20% off annual billing, 5 GB of preview traffic, then USD 2 per GB. AI usage is not included. See [pricing](/pricing).
 
 ### Can a product manager use Butterneck without touching code?
 

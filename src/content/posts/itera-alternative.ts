@@ -135,7 +135,7 @@ The files are edited on a developer's connected computer and Butterneck does not
 
 ### Which coding agents does each support?
 
-Itera's site lists Claude Code, Codex, Grok Build, and Copilot. Butterneck supports the Grok Build, Claude Code, and Antigravity CLIs.
+Itera's site lists Claude Code, Codex, Cursor, and Copilot (Cursor is now Grok Build). Butterneck supports the Grok Build, Claude Code, and Antigravity CLIs.
 
 ### Can I try Butterneck for free?
 
