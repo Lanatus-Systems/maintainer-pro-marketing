@@ -212,7 +212,7 @@ export default function JiraIntegrationPage() {
           </li>
           <li>
             The trade-off: the computer has to be on. If it is off or asleep, the ticket waits and the
-            preview link does not load. Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug.
+            preview link does not load. Want it to stay on when your laptop is closed? Connect a cloud machine you keep online as your connected computer, and SSH into your own server when you need to debug.
           </li>
           <li>
             <code>.env</code> handling is a guardrail, not a hard block. Secret settings files are on

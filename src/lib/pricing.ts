@@ -264,7 +264,7 @@ export function pricingFaqs(currency: BillingCurrency) {
       q: "Does the connected computer have to stay on?",
       lines: [
         "The connected computer has to be on for the preview to load and for work to start.",
-        "Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug.",
+        "Want it to stay on when your laptop is closed? Connect a cloud machine you keep online as your connected computer, and SSH into your own server when you need to debug.",
       ],
     },
     {

@@ -35,7 +35,7 @@ export const STEPS = [
       "Try an example change on the sample shop. No account is required, and nothing is published.",
       "When you want this on your own product, create a workspace. A developer installs a small connector on a computer that already has the project. That computer needs Node.js 22 or newer, and a coding assistant already signed in: Grok Build, Claude Code, or Antigravity (team, enterprise or API plans recommended).",
       "They point it at the project and start the app. Everyone else then opens a live copy.",
-      "Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug.",
+      "Want it to stay on when your laptop is closed? Connect a cloud machine you keep online as your connected computer, and SSH into your own server when you need to debug.",
     ],
   },
   {

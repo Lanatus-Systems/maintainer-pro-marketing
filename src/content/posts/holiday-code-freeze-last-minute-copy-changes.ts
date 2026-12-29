@@ -121,7 +121,7 @@ For the PM's side of the flow, step by step, see [Butterneck for product manager
 
 ## What to know before you try this
 
-- **The connected computer has to be on** for the preview to load and for work to start. Agree who keeps it running over the holidays, or prepare changes before people leave. Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug.
+- **The connected computer has to be on** for the preview to load and for work to start. Agree who keeps it running over the holidays, or prepare changes before people leave. Want it to stay on when your laptop is closed? Connect a cloud machine you keep online as your connected computer, and SSH into your own server when you need to debug.
 - **Your AI provider's terms apply.** The coding agent on the connected developer computer sends code context to its own provider, under that provider's terms.
 - **Keep production secrets and production data off the connected computer**, and use development keys and seed data.
 - **A preview is not an approval to release.** The freeze policy still decides when anything goes live.

@@ -166,7 +166,7 @@ What you get:
 
 What it costs:
 
-- **The computer has to be on.** If the connected computer is off or asleep, requests wait and the preview link doesn't load. A cloud sandbox doesn't have that problem. Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug.
+- **The computer has to be on.** If the connected computer is off or asleep, requests wait and the preview link doesn't load. A cloud sandbox doesn't have that problem. Want it to stay on when your laptop is closed? Connect a cloud machine you keep online as your connected computer, and SSH into your own server when you need to debug.
 - **.env handling is a guardrail, not a hard block.** \`.env\` files and any paths you add are on an ignore list the agent is told to stay out of. That's an instruction to the agent, not an operating-system lock, so keep production secrets off that computer.
 - **Code still goes to your AI provider.** The coding CLI sends code context to its provider, the same as when the developer uses it directly. Chat messages and preview traffic go through Butterneck's server so the share link works.
 
@@ -220,7 +220,7 @@ No. Butterneck never opens pull requests, never merges and never deploys. The AI
 
 ### Why does Butterneck use a connected computer instead of a cloud sandbox?
 
-So there's no environment to set up per ticket, and the agent uses the developer's real dev setup and already-signed-in coding CLI. The trade-off is that the computer has to be on, and \`.env\` handling is a guardrail, not a hard block. Want it always on? Connect a cloud machine as your connected computer, so previews and requests work any time, and SSH into it when you need to debug.
+So there's no environment to set up per ticket, and the agent uses the developer's real dev setup and already-signed-in coding CLI. The trade-off is that the computer has to be on, and \`.env\` handling is a guardrail, not a hard block. Want it to stay on when your laptop is closed? Connect a cloud machine you keep online as your connected computer, and SSH into your own server when you need to debug.
 
 ## Try it
 
