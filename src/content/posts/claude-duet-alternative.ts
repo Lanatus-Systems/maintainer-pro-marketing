@@ -106,7 +106,7 @@ Claude Duet is included with Claude Pro, Max, Ultra and Team plans; Pro is $20 a
 
 ### Can a product manager use Butterneck without touching code?
 
-Yes. A PM opens the share link, types the change next to the screen they mean, and checks the result on the same preview. A developer reviews the diff before anything ships. See [Butterneck for product managers](/product-managers).
+Yes. A PM opens the share link, types the change next to the screen they mean, and checks the result on the same preview. A developer reviews the diff before anything ships. See [Butterneck for product managers](/product-managers). For the full workflow, read [how non-developers can request changes and leave the pull request to a developer](/blog/how-non-engineers-can-ship-frontend-changes-as-pull-requests).
 
 ## Try it
 

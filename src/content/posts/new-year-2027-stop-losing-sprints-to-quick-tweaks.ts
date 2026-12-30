@@ -59,7 +59,7 @@ Our workshop story [The week between the sentence and the project](/blog/the-wee
 
 ## A 2027 reset for small change requests
 
-The reset is not about letting non-developers ship code. It is about changing **where** a small request is made and checked, so the developer's review is the last step, not the first.
+The reset is not about letting non-developers ship code. It is about changing **where** a small request is made and checked, so the developer's review is the last step, not the first. Read how to let [non-developers request changes to a live app](/blog/how-non-engineers-can-ship-frontend-changes-as-pull-requests) while a developer keeps control of what ships.
 
 ### 1. Give small changes their own lane
 

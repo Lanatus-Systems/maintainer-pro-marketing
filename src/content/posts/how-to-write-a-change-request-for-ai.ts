@@ -154,7 +154,7 @@ Say what must stay the same on the Keep line, and say how far the change goes: "
 
 ### Can I use the same template in a Jira ticket?
 
-Yes. With Butterneck's Jira integration, the ticket's title, description, latest comments and attached files become the request, so put the five lines in the description.
+Yes. With Butterneck's Jira integration, the ticket's title, description, latest comments and attached files become the request, so put the five lines in the description. See how [a Jira ticket becomes a live code preview](/blog/jira-ticket-to-pr-with-ai) before a developer decides whether to open a pull request.
 
 ### Can I use this template for a UI change request to a developer?
 

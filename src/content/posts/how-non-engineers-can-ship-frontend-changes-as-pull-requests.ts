@@ -11,7 +11,7 @@ export const post: BlogPost = {
   tags: ["pull requests", "non-developers", "answer", "designers"],
   cover: {
     src: "/blog/cover-live-preview-before-pull-request.png",
-    alt: "Butterneck blog cover: How can non-engineers ship frontend changes as pull requests?",
+    alt: "Butterneck blog cover: Live preview before the PR. The requester checks it is what they meant, then the developer decides what ships",
     width: 1200,
     height: 630,
   },

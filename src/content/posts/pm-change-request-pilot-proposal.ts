@@ -232,7 +232,7 @@ Four weeks is enough to get past setup, see normal volume for two or three weeks
 
 ### What should be in scope for a PM pilot?
 
-Copy, labels, empty states and small UI tweaks, taken from your real backlog. Leave out authentication, permissions, billing and payments, data models and anything with secrets. Those stay engineering-only.
+Copy, labels, empty states and small UI tweaks, taken from your real backlog. Leave out authentication, permissions, billing and payments, data models and anything with secrets. Those stay engineering-only. Read [which UI changes product managers can request themselves](/blog/let-product-managers-change-the-app-without-engineering) and which step stays with a developer.
 
 ### Who reviews the changes during the pilot?
 
