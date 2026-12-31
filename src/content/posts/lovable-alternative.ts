@@ -45,7 +45,7 @@ On code, its GitHub docs say that "your project code is stored and managed insid
 
 ## Where Butterneck fits instead
 
-Butterneck is built for a team whose app already runs, with its own repo, tests and release process, that wants non-developers to ask for small changes without a second codebase.
+Butterneck is built for a team whose app already runs, with its own repo, tests and release process, that wants non-developers to ask for small changes without a second codebase. See [how non-developers can change a live app](/blog/how-non-engineers-can-ship-frontend-changes-as-pull-requests) with Butterneck: the requester checks the live preview, and a developer decides what ships.
 
 - A developer connects a computer that already has the project and a coding CLI signed in: Claude Code, Grok Build's CLI or Antigravity.
 - The app runs on that computer's dev server, and Butterneck gives it a share link.
