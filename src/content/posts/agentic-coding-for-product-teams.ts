@@ -34,6 +34,8 @@ This post explains agentic coding in plain terms, what it does well and badly, a
 
 The shift matters because the input is now plain language. Plain language is something a PM, designer or support lead can already write.
 
+Agentic coding is also not the same as vibe coding. Shailesh Sharma, who writes the Technomanagers newsletter for product managers, puts the difference in one line: "in vibe coding you type what you want and nobody reads the code. In agentic coding an AI agent reads the existing code, plans, builds and tests, and a human checks the result before it goes live." ([Technomanagers](https://www.technomanagers.com/p/vibe-coding-vs-agentic-coding), December 2026) For a product team, that human check is the part to keep.
+
 ## What agentic coding is good at, and where it needs a person
 
 Good fits are small, well-described changes on an app that already runs: copy, layout, a clearer error message, an empty state, a missing field on a form. The agent can find the right files faster than someone new to the codebase.
