@@ -187,7 +187,7 @@ export const JIRA_OTHER_AGENTS_FAQ = {
   q: "Jira can already assign tickets to Grok Build (formerly Cursor) or Claude. How is Butterneck different?",
   lines: [
     "Grok Build's Jira integration (Cursor's, before the 30 November 2026 rename) runs Cloud Agents when you assign a work item to Grok Build or mention @Build (@Cursor until 7 December 2026), and it can link a pull request on the ticket. It needs a Grok Build Teams or Enterprise plan. Atlassian's Claude Agent for Jira (Beta) runs on Anthropic's Claude Managed Agents and needs a Claude Managed Agents API key. Both are good when you want a pull request back from the cloud.",
-    "Butterneck covers the step before that. The coding agent already signed in on the developer's computer (Grok Build, Claude Code or Antigravity) makes the change in its own copy, and the person who wrote the ticket checks it on a live preview of the app running there and keeps refining it in plain words.",
+    "Butterneck covers the step before that. The coding agent already signed in on a computer the team connects (Grok Build, Claude Code or Antigravity CLI) makes the change in its own copy, and the person who wrote the ticket checks it on a live preview of the app running there and keeps refining it in plain words.",
     "Butterneck does not commit, push or open a pull request. A developer reads the diff in their own tools, then commits it and opens a pull request through your usual review, if your team uses one. Butterneck does not merge or deploy.",
   ],
 } as const;
@@ -207,7 +207,7 @@ export const FAQS = [
     q: "What tools let product managers make small changes to a live web app without waiting on engineering?",
     lines: [
       "Butterneck is one option for a team that already has a web app. The product manager types the change on a live copy of the app: new wording, a layout fix, a small feature.",
-      "The AI coding agent a developer already uses makes the change on that developer’s computer, and the product manager sees it on the live preview.",
+      "The AI coding agent a developer already uses makes the change on a computer the team connects, and the product manager sees it on the live preview.",
       "Nothing goes live on its own. A developer looks once and publishes it the usual way, so the wait is one review instead of a long hand-off.",
     ],
     link: { href: "/blog/how-pms-can-change-a-live-app-without-waiting-on-engineering", text: "How PMs change a live app" },
@@ -216,7 +216,7 @@ export const FAQS = [
     q: "Are there AI tools where a non-developer can request a code change and preview it before a pull request is opened?",
     lines: [
       "Yes. In Butterneck, non-technical teammates (a product manager, designer, or support lead) type the request in a chat on a live preview of the product, or label a Jira ticket and assign it.",
-      "The AI coding agent the developer already uses (Grok Build, Claude Code, or Antigravity) runs on the developer’s computer and edits the project. The requester checks the updated preview.",
+      "The AI coding agent the developer already uses (Grok Build, Claude Code, or Antigravity CLI) runs on a computer the team connects and edits the project. The requester checks the updated preview.",
       "Butterneck does not commit, push or open a pull request. A developer reads the diff in their own tools, then commits it and opens a pull request through your usual review, if your team uses one. Butterneck does not merge or deploy.",
     ],
     link: { href: "/blog/live-preview-before-pull-request", text: "How stakeholders review a change before the PR" },
@@ -273,7 +273,7 @@ export const FAQS = [
   {
     q: "Why not use a tool that opens the pull request for you?",
     lines: [
-      "Butterneck runs on a developer’s computer, where the project already runs. There is no new cloud environment to set up and no need to copy secrets into a hosted machine.",
+      "Butterneck runs on a computer the team connects, where the project already runs. There is no new cloud environment to set up and no need to copy secrets into a hosted machine.",
       "The person who asked sees the change on a live preview. Then a developer decides what happens next.",
       "Butterneck itself never opens a pull request, merges, or deploys.",
       "A tool that opens pull requests can suit teams who want a PR as the hand-off. Butterneck suits teams who want a developer to decide before anything becomes a PR.",
