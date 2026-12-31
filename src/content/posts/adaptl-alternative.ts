@@ -25,19 +25,19 @@ Everything about Adaptl below comes from [adaptl.ai](https://adaptl.ai), its [co
 
 ## What Adaptl says it does
 
-Adaptl's home page H1 says it makes AI-built software **easier to own**. The lead line is: "AI made software cheap to build. Adaptl makes it easier to own." Its flow, in its own words:
+Adaptl's home page H1 says: **"Build it with AI. Make it better with Adaptl."** Its lead line is: "Adaptl hears your tools and customers, and knows your product. It plans each build with you, has AI build it and tests it with realistic customers before you merge." (Checked 31 December 2026 on [adaptl.ai](https://adaptl.ai/).) Its flow, in its own words:
 
 - You talk the change through in your users' words. Adaptl knows the product and asks what's missing.
 - You **confirm the plan** in plain English. Nothing is built until a person says yes.
 - Your agent builds it: "Claude Code, Codex, Aider, or any agent on a pull request." You use your own AI key.
 - You try it as your customers: sign in as made-up customers, or describe it and AI tries it ("on your own computer for now" on Adaptl's site). Pin what's wrong; the agent fixes it. Clients can review by link without joining the team.
-- Your team merges. Adaptl "never merges by itself."
+- Your team merges: "A person decides it's ready to merge" and "Your team merges when it works."
 
 Its FAQ still says Adaptl prepares a normal pull request on GitHub and that the preview never uses your customers' records: "Every person and record in a preview is made up." Its \`llms-full.txt\` (5 Nov 2026) also says that once a person confirms the plan, Adaptl opens the issue, branch and draft pull request on GitHub.
 
 Other things on the site and in \`llms.txt\`: **Map** (what the product does), **Lineage** (how it got here), **What changes for users** before merge, helper agents (**Product** and **Speed and memory** marked Working; code review, architecture, errors, cloud and cost marked Coming), and client review links. A playground for exploring a shared project is still linked from marketing, but \`https://inloop.adaptl.ai/playground\` returned **404** when we checked on 4 Nov and again on 5 Nov 2026. Stack detail (PostgreSQL; Django, Prisma, SQLAlchemy or SQL; GitHub; Saleor and Cal.com mentioned for assistants) lives mainly in \`llms.txt\` / \`llms-full.txt\` rather than as a long homepage list.
 
-On price and hosting it says: "Signing up is free. Adaptl runs online at inloop.adaptl.ai, hosted in the EU, or on your own computer." We did not find a public pricing page.
+On price and hosting it says: "Signing up is free. Adaptl runs online at inloop.adaptl.ai or on your own computer." We did not find a public pricing page (as of 31 December 2026).
 
 ## What Butterneck does
 
@@ -56,7 +56,7 @@ Butterneck does not commit, push, open a pull request, merge or deploy. To be ex
 | Data in the preview | Made-up customers written through your app's models | The app as it runs on the developer's connected computer, with whatever data it has there |
 | Agents | Claude Code, Codex, Aider, or an agent mentioned on the PR | Grok Build, Claude Code or Antigravity CLI |
 | Where it runs | Online (EU-hosted) or on your own computer | The connector runs on the developer's connected computer; share link relayed by Butterneck |
-| Jira | Not mentioned on its home page | Label a ticket \`butterneck\`; the preview link is posted back to the ticket |
+| Jira | Connects to Jira (along with Sentry, Linear, Notion and Amplitude) to feed context into builds | Label a ticket \`butterneck\`; the preview link is posted back to the ticket |
 | Try before setup | Playground still advertised; URL 404 on 4–5 Nov 2026 re-check | Sample shop (app.butterneck.com/trial), before connecting a computer |
 | Price | "Signing up is free"; no public pricing page found | Starter free; Pro USD 9 a month plus $2/GB after 5 GB |
 
