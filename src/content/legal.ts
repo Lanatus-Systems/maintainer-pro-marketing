@@ -81,6 +81,7 @@ export const legalPages = {
     path: "/terms",
     kicker: brand.name,
     title: "Terms of service",
+    updated: "December 31, 2026",
     description:
       "Terms for Butterneck: your workspace, the folder you connect, share links, plans, and who decides what goes live.",
     blocks: [
