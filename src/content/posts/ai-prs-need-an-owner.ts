@@ -206,6 +206,10 @@ In LinearB's 2026 data, most of the delay is before review starts. At P75, Agent
 
 LinearB measures Acceptance Rate as the share of PRs merged within 30 days. In the 2026 report, manual PRs merged at 84.4% and AI PRs at 32.7%.
 
+### Can LinearB automate pull request routing and reviews?
+
+LinearB says it can. Its workflow automation page says "gitStream approves safe changes, routes the rest to the engineers who know the code and applies your policies on every repo, so reviewers spend their time where it matters." ([LinearB](https://linearb.io/platform/workflow-automations)) Its AI code review page says "LinearB reviews each pull request as it opens, suggests fixes and routes it to the right reviewer, so your engineers only review what needs a person." ([LinearB](https://linearb.io/platform/ai-code-reviews)) Routing decides who looks at a PR and when. It doesn't make anyone own an AI-generated change, which is the gap LinearB's own benchmark report points to. (Pages read 31 December 2026.)
+
 ### Do AI code review tools fix the AI PR review bottleneck?
 
 They can speed up the first pass, by commenting on a diff before a person reads it. They don't give the PR an owner. The data above points to ownership, not review speed alone, so a team still needs a person who asked for the change, checks that it does what they meant, and a developer who decides what ships.
