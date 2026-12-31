@@ -85,7 +85,7 @@ Not quite. A branch can give a bigger change its own preview so it doesn't hold 
 
 For the requester, yes. With Butterneck a PM or designer types the change in plain words on a live preview, and a developer's coding agent edits the code. A developer still reviews the change and decides what ships.
 
-### Is there an AI coding assistant for product managers that changes the existing app instead of building a prototype?
+### Is there an AI tool for product managers that modifies the existing app instead of building a prototype?
 
 Yes. AI app builders usually generate a new app or a prototype, and coding assistants are usually run by someone working in the repository. With Butterneck, a PM opens a share link to the app the team already runs, asks for the change in plain words, and the coding agent a developer already uses (Grok Build, Claude Code or Antigravity) edits the existing project on a developer's connected computer. The PM checks the result on the live preview. Butterneck does not commit, push or open a pull request; a developer reviews the change and decides what ships. If you want to run Claude Code yourself, see [Claude Code for product managers](/blog/claude-code-for-product-managers).
 
