@@ -16,7 +16,7 @@ export const post: BlogPost = {
     height: 630,
   },
   body: `
-Update, 31 December 2026: since 21 November 2026, [clogless.ai](https://clogless.ai/) describes a different product — data escrow for vendor PII ("Your vendors need your data. They don't need to store it.") — and its former pricing and ticket-to-PR pages now return 404. This post is kept as a dated record of Clogless's earlier ticket-to-PR product (checked 29 October to 21 November 2026).
+Update, 31 December 2026: since 21 November 2026, [clogless.ai](https://clogless.ai/) describes a different product — data escrow for vendors ("Your vendors need your data. They don't need to store it.") — and its former pricing and ticket-to-PR pages now return 404. This post is kept as a dated record of Clogless's earlier ticket-to-PR product (checked 29 October to 21 November 2026).
 
 If you are weighing Clogless and wondering whether an alternative fits your team better, this post compares Clogless and Butterneck side by side. We make Butterneck, so we are not neutral. The two products go after the same problem: small product changes that sit in the engineering backlog. They solve it in different ways. We have tried to stick to what each product says publicly, and to be clear about where Clogless is likely the better pick.
 
