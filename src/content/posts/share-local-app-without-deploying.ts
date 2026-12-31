@@ -103,7 +103,7 @@ The coding assistant on the developer's computer reads the request and edits the
 
 ![A request typed in the chat, and the app in the preview updating after the AI edits the project](/blog/product-chat-updates-app.gif "1280x720")
 
-If your requests start in Jira instead, add the label \`butterneck\` to a ticket and assign it to a teammate whose Jira account is mapped to a computer that has the project. Butterneck opens its own copy named after the ticket, and the title, description, latest comments, and attached files become the request. When the AI is done, a short note and a link to the preview go back on the ticket. Setup, including how each developer's Jira account is mapped to their computer, is on the [Jira integration page](/integrations/jira).
+If your requests start in Jira instead, add the label \`butterneck\` to a ticket and assign it to a teammate whose Jira account is mapped to a computer that has the project. Butterneck opens its own copy named after the ticket, and the title, description, latest comments, and attached files become the request. When the AI is done, a short note and a link to the preview go back on the ticket. Setup, including how each developer's Jira account is mapped to their computer, is on the [Jira integration page](/integrations/jira). For the full walkthrough, see how a [Jira ticket becomes a live code preview](/blog/jira-ticket-to-pr-with-ai) that the requester checks before a developer decides whether to open a pull request.
 
 ## What is edited on a developer's connected computer, and what leaves it
 
