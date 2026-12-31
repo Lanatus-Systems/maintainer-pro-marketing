@@ -33,11 +33,14 @@ export default function BlogIndex() {
           "@type": "Blog",
           name: `${brand.name} blog`,
           url: siteUrl("/blog"),
+          datePublished: "2026-10-27",
+          dateModified: POSTS.map((p) => p.updated ?? p.date).sort().at(-1),
           blogPost: POSTS.map((p) => ({
             "@type": "BlogPosting",
             headline: p.title,
             url: siteUrl(postPath(p.slug)),
             datePublished: p.date,
+            dateModified: p.updated ?? p.date,
           })),
         }}
       />

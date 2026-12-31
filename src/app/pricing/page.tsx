@@ -21,6 +21,7 @@ import {
   faqPageJsonLd,
   organizationJsonLd,
   softwareApplicationJsonLd,
+  webPageJsonLd,
 } from "@/lib/schema";
 import { siteUrl, WALKTHROUGH_URL } from "@/lib/site";
 
@@ -46,7 +47,17 @@ export default function PricingPage() {
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@graph": [organizationJsonLd(), softwareApplicationJsonLd()],
+          "@graph": [
+            organizationJsonLd(),
+            softwareApplicationJsonLd(),
+            webPageJsonLd({
+              name: `Pricing for AI change requests: free Starter, Pro $${usd}`,
+              description: `AI change requests for product teams. Starter is free with ${STARTER_INCLUDED_MB} MB of preview traffic; Pro is $${usd}/month plus $${gbUsd}/GB after ${PRO_INCLUDED_GB} GB. Uses your own coding agent plan.`,
+              path: "/pricing",
+              datePublished: "2026-10-27",
+              dateModified: "2026-12-31",
+            }),
+          ],
         }}
       />
       <JsonLd
