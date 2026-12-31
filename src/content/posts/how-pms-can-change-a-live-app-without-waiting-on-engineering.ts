@@ -13,8 +13,8 @@ export const post: BlogPost = {
   cover: {
     src: "/blog/cover-how-pms-can-change-a-live-app.png",
     alt: "Butterneck blog cover: Let PMs change a live app. They ask in chat, the developer's AI builds it, and you publish",
-    width: 1280,
-    height: 720,
+    width: 1200,
+    height: 630,
   },
   body: `
 A product manager spots a problem on the live app. The button label is wrong. The empty state says nothing useful. A form asks for a field nobody needs. The fix is small. Getting it done is not.
