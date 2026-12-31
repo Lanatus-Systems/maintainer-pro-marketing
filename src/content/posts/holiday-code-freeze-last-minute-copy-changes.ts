@@ -130,6 +130,13 @@ For the PM's side of the flow, step by step, see [Butterneck for product manager
 
 Changes prepared during the freeze and queued for later are a head start on January. They are already checked by the person who asked, and they come with a diff. The same habit helps all year, which is the subject of our New Year post on [why quick tweaks eat sprints](/blog/new-year-2027-stop-losing-sprints-to-quick-tweaks).
 
+When the freeze ends, go through the queued changes before releasing any of them:
+
+- Drop the ones that are out of date, such as a banner for a sale that has already ended. Remove seasonal banners that are still live if they are no longer needed.
+- Open each remaining change on the preview again. Other releases may have changed the same page since the requester checked it.
+- Ask a developer to review each diff against the current code.
+- Release in small groups, and check the live page after each group.
+
 ## FAQ
 
 ### What is a holiday code freeze?
