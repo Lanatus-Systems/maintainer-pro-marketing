@@ -81,7 +81,7 @@ Yes. They can run an agent themselves if they have repo access and a seat, or as
 
 ### Is there an AI coding agent for PMs and designers, not only developers?
 
-Yes, if the agent stays with a developer. With Butterneck, a PM or designer opens a share link to the running app, asks for the change in plain words, and sees it on the live preview. The edit is made by the coding agent signed in on a developer's connected computer (Claude Code, Grok Build's agent CLI or Antigravity), and a developer reviews the change and decides what ships. Butterneck does not commit, push, open a pull request, merge or deploy. For the designer's side, see [how non-engineers can ship frontend changes as pull requests](/blog/how-non-engineers-can-ship-frontend-changes-as-pull-requests).
+Yes, if the agent stays with a developer. With Butterneck, a PM or designer opens a share link to the running app, asks for the change in plain words, and sees it on the live preview. The edit is made by the coding agent signed in on a developer's connected computer (Claude Code, Grok Build's agent CLI or Antigravity), and a developer reviews the change and decides what ships. Butterneck does not commit, push, open a pull request, merge or deploy. For the designer's side, see [how non-engineers can ship frontend changes as pull requests](/blog/how-non-engineers-can-ship-frontend-changes-as-pull-requests). For the PM's side, read [which changes product managers can request without waiting on engineering](/blog/let-product-managers-change-the-app-without-engineering).
 
 ### Is it safe to let non-technical teammates use an AI coding agent on an existing codebase?
 
