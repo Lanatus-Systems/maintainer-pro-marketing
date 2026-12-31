@@ -21,6 +21,7 @@ export function PricingSection({
   intro,
 }: { standalone?: boolean; intro?: ReactNode } = {}) {
   const Heading = standalone ? "h1" : "h2";
+  const PlanHeading = standalone ? "h2" : "h3";
   const [interval, setInterval] = useState<BillingInterval>("month");
   // Inside a PricingCountryProvider (/pricing) the country is shared with the
   // summary, Preview traffic bullet and FAQ; otherwise keep local state.
@@ -113,7 +114,7 @@ export function PricingSection({
               className={plan.highlighted ? "card landing-price is-highlight" : "card landing-price"}
             >
               <p className="landing-price-badge">{plan.badge}</p>
-              <h3>{plan.name}</h3>
+              <PlanHeading>{plan.name}</PlanHeading>
               <p className="landing-price-blurb">{plan.blurb}</p>
               <p className="landing-price-amount">
                 {plan.priced && interval === "year" ? (
