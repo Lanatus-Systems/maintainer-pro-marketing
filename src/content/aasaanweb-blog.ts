@@ -24,7 +24,13 @@ export type AasaanWebPostEntry = {
 export const AASAANWEB_BLOG_FALLBACK_COVER = "/aasaanweb/blog/cover-fallback.png";
 
 export const AASAANWEB_POSTS: AasaanWebPostEntry[] = [
-
+  {
+    slug: "website-banane-ka-kharcha-kitna-aata-hai",
+    draft: true,
+    date: "2026-12-31",
+    lang: "hi-Latn-IN",
+    author: "AasaanWeb team",
+  },
   {
     slug: "landing-page-kaise-banaye",
     draft: false,
