@@ -260,6 +260,6 @@ No. The requester describes the change and checks it on a live preview. The deve
 
 ## Try it
 
-[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring the in-scope list from your backlog; we'll run one of the changes on a live copy. Or see [pricing](/pricing): the free plan is enough to try the chat flow, and a longer pilot fits Pro.
+[Book a 30-minute demo](https://calendar.app.google/p2McAaz4ZwXBiG5m9) and bring the in-scope list from your backlog; we'll run one of the changes on a live copy. Or see [pricing](/pricing): the free Starter plan is enough to try the chat flow, and a longer pilot fits Pro.
 `,
 };
