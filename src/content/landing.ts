@@ -266,7 +266,7 @@ export const FAQS = [
     lines: [
       "Yes. Each request stream is its own copy with its own live preview link, and each Jira ticket labeled butterneck opens its own copy, named after the ticket.",
       "A developer chooses the folder for each copy. Make it a git worktree under .worktrees/ and each copy gets its own checkout and branch, so several requests can be in flight without touching the main working copy.",
-      "Copies count toward your plan (see Pricing). Butterneck does not commit, push, open a pull request, merge or deploy, so a developer reviews each change and decides what ships.",
+      "Preview traffic from those copies counts toward your plan (see Pricing). Butterneck does not commit, push, open a pull request, merge or deploy, so a developer reviews each change and decides what ships.",
     ],
     link: { href: "/blog/run-ai-coding-agent-sandbox-on-your-machine#isolation-one-folder-per-request-stream", text: "How each copy is isolated" },
   },

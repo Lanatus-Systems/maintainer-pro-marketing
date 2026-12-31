@@ -116,7 +116,7 @@ const INTERNAL_TOOLS_FAQS = [
   {
     q: "Can several teams ask for changes at the same time?",
     lines: [
-      "Yes. Each request stream is its own copy with its own live preview link, and each Jira ticket labeled butterneck opens its own copy, named after the ticket. Copies count toward your plan; see Pricing.",
+      "Yes. Each request stream is its own copy with its own live preview link, and each Jira ticket labeled butterneck opens its own copy, named after the ticket. Preview traffic from those copies counts toward your plan; see Pricing.",
     ],
   },
   {

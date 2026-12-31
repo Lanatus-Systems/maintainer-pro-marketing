@@ -205,7 +205,7 @@ Updating the same ticket does not open a second copy.
 
 ### Can several tickets be worked on at once?
 
-Yes. Each ticket labelled \`butterneck\` opens its own copy, named after the ticket, and that copy's preview link goes back on the same ticket, so two tickets in progress don't share one staging site. Updating the same ticket later doesn't open a second copy. Copies count toward your plan; see [pricing](/pricing).
+Yes. Each ticket labelled \`butterneck\` opens its own copy, named after the ticket, and that copy's preview link goes back on the same ticket, so two tickets in progress don't share one staging site. Updating the same ticket later doesn't open a second copy. Preview traffic from those copies counts toward your plan; see [pricing](/pricing).
 
 ### Which AI coding agents does it use?
 
