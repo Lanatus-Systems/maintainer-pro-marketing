@@ -96,6 +96,7 @@ The requester doesn't need to know how the code works. They need a short list, a
 - Nothing else on the page moved or changed.
 - Links and buttons near the change still go where they did.
 - If the same text appears on another page, check that page too, or ask the developer whether it should change there as well.
+- You can reach the changed links, buttons and fields with the Tab key, see which one is selected, and use it without a mouse. If a dialog opens, check that you can close it.
 
 **The data**
 
