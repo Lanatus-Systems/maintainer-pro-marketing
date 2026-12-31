@@ -89,6 +89,10 @@ For changes to screens that already exist, yes. The designer opens the share lin
 
 For the small items on the list, yes. Design debt is the gap between the app as built and its design system: a hardcoded color where a token belongs, spacing set by eye, an error state that looks different on every form. Most of those are the changes in "Which frontend changes to start with" above. A designer opens the share link to the running app, types the fix in the chat (for example, "use our spacing token on this row instead of 14px") and checks it on the screen they mean. A developer then reads the diff, which is also where they confirm the fix uses the existing token rather than adding another hardcoded value, and ships it the usual way or drops it. Changes to a shared component other teams rely on, and anything that needs a flow redesigned, start with an engineer. Butterneck doesn't commit, push or open a pull request.
 
+### What GitHub access does a PM or designer need to open a pull request?
+
+To push a branch in your repository, they need GitHub's [Write role](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization), which GitHub describes as "Recommended for contributors who actively push to your project". Read and Triage can't push. Pair Write with the main-branch rules below, so their branch still reaches main only through a reviewed pull request. With Butterneck, the person who asks doesn't need repository access: they type the change in a chat on a share link to the running app, and the developer who checks it commits it.
+
 ### Can a designer open the pull request themselves?
 
 They can if your Git setup allows it, but with Butterneck the developer opens it after reviewing the change. Butterneck doesn't open PRs.
