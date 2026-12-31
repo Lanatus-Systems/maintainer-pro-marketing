@@ -122,7 +122,7 @@ const INTERNAL_TOOLS_FAQS = [
   {
     q: "Can we see it before connecting an internal tool?",
     lines: [
-      "Yes. Open the sample shop at https://app.butterneck.com/trial, pick an example change and see it on the screen. You don't need an account. Your own tool still needs a connected computer.",
+      "Yes. Open the sample shop at https://app.butterneck.com/trial, pick an example change or write your own and see it on the screen. You don't need an account. Your own tool still needs a connected computer.",
     ],
   },
 ] as const;

@@ -118,7 +118,7 @@ const PM_FAQS = [
   {
     q: "Can I try it before our developer connects anything?",
     lines: [
-      "Yes. Open the sample shop at https://app.butterneck.com/trial, pick an example change and see it on the screen. You don't need an account.",
+      "Yes. Open the sample shop at https://app.butterneck.com/trial, pick an example change or write your own and see it on the screen. You don't need an account.",
       "To ask for changes on your own product, create a workspace, and a developer connects the project.",
     ],
   },
