@@ -45,7 +45,7 @@ export function GET() {
     ...POSTS.map((p) => `- [${p.title}](${siteUrl(postPath(p.slug))}): ${p.description}`),
     "",
     "The product app (signup, login, workspaces) is at https://app.butterneck.com.",
-    "Sample shop: try an example change at https://app.butterneck.com/trial without an account; a developer view shows what the developer side looks like.",
+    "Sample shop: try an example change or write your own at https://app.butterneck.com/trial without an account; a developer view shows what the developer side looks like.",
     "",
   ];
   return new Response(lines.join("\n"), {
