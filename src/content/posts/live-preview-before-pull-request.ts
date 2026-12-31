@@ -220,6 +220,8 @@ Yes, for small visual fixes. Instead of filing a ticket with a screenshot, the d
 
 Fieldguide's designers work in a similar way: they describe a small visual fix on a ticket, an internal tool opens a pull request "with a preview link and visual verification", the designer checks it on the preview, and then they "tag in an engineer for a final code review". The time to see these fixes live went "from 3-5 days to within 24 hours on average" ([Fieldguide, October 2026](https://www.fieldguide.com/blog/designers-prs)). In Butterneck the preview comes before any pull request. Fieldguide is one of four companies in [who lets non-engineers ship](/blog/who-lets-non-engineers-ship).
 
+Karl Koch, a design engineer at DuckDuckGo, describes what happens without a running preview. He is building an internal Claude Code skill that lets a designer describe a change and have Claude make it in DuckDuckGo's search results code. Because the designers "don't have a development box to run the result themselves", he has the agent build the result, take before-and-after screenshots and write a short report, and he names the limit: "a still image also can't tell you how an interaction behaves" ([Karl Koch, 1 December 2026](https://karlkoch.me/writing/what-i-check-before-shipping-ai-generated-ui)). In Butterneck the designer opens the running app on the share link and clicks through the change there, before a developer reviews the code.
+
 A developer still reviews the code, especially shared components and styles other screens use, and decides what ships. Butterneck doesn't commit, push or open a pull request. For a full QA pass on a production-like build, use your staging environment or branch preview.
 
 ### Does Butterneck open a pull request after the preview?
