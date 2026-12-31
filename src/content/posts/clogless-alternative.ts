@@ -16,7 +16,7 @@ export const post: BlogPost = {
     height: 630,
   },
   body: `
-Update, 22 November 2026: since 21 November 2026, clogless.ai describes a different product (data escrow for vendors), and the Clogless pages this comparison cites now show that page. This comparison describes Clogless as its earlier site did (checked 29 October to 21 November 2026).
+Update, 31 December 2026: since 21 November 2026, [clogless.ai](https://clogless.ai/) describes a different product — data escrow for vendor PII ("Your vendors need your data. They don't need to store it.") — and its former pricing and ticket-to-PR pages now return 404. This post is kept as a dated record of Clogless's earlier ticket-to-PR product (checked 29 October to 21 November 2026).
 
 If you are weighing Clogless and wondering whether an alternative fits your team better, this post compares Clogless and Butterneck side by side. We make Butterneck, so we are not neutral. The two products go after the same problem: small product changes that sit in the engineering backlog. They solve it in different ways. We have tried to stick to what each product says publicly, and to be clear about where Clogless is likely the better pick.
 
@@ -77,7 +77,7 @@ Clogless covers more ground: six ticketing tools (Butterneck supports only Jira 
 
 ### Pricing
 
-Clogless lists Starter at $99 per month and Team at $489 per month, billed monthly on an annual commitment (as of Oct 30, 2026, per [Clogless's pricing page](https://clogless.ai/pricing)), plus Enterprise through sales. Starter includes 1 project or repo and 2 environments; Team includes 4 and 8. AI usage is listed as "Credit / BYOK". We did not see a per-seat price on the page.
+Clogless lists Starter at $99 per month and Team at $489 per month, billed monthly on an annual commitment (as of Oct 30, 2026, on Clogless's former pricing page, which now returns 404), plus Enterprise through sales. Starter includes 1 project or repo and 2 environments; Team includes 4 and 8. AI usage is listed as "Credit / BYOK". We did not see a per-seat price on the page.
 
 Butterneck has a free Starter plan with 100 MB of preview traffic a month. Pro is USD 9 a month, then USD 2 per GB after 5 GB, billed monthly, with 20% off annual billing. You also pay for your own coding assistant subscription. Details on [pricing](/pricing). A workspace owner on Starter can also start a one-month Pro trial from the Billing page, once per workspace.
 
@@ -94,7 +94,7 @@ Butterneck has a free Starter plan with 100 MB of preview traffic a month. Pro i
 | Back on the ticket | Not found on their public pages | A note and a preview link |
 | Pricing | $99/mo Starter, $489/mo Team, billed monthly on an annual commitment | Free Starter; Pro $9 a month plus $2/GB after 5 GB; one-month Pro trial |
 
-Clogless prices: $99/mo Starter and $489/mo Team, billed monthly on an annual commitment (as of Oct 30, 2026, per [Clogless's pricing page](https://clogless.ai/pricing)).
+Clogless prices: $99/mo Starter and $489/mo Team, billed monthly on an annual commitment (as of Oct 30, 2026, on Clogless's former pricing page, which now returns 404).
 
 ## When Clogless fits better
 
