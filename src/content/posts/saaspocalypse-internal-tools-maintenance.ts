@@ -25,6 +25,8 @@ export const post: BlogPost = {
   body: `
 In early February 2026, software stocks fell hard, and the selloff picked up a name: the SaaSpocalypse. Most of the coverage asked whether SaaS companies would survive. Less of it asked what happens inside the companies on the other side of the story, the ones that decide to build their own tools. Building a tool is only the start. Someone has to maintain it afterwards.
 
+> **In short:** The SaaSpocalypse, the early-2026 selloff in software stocks, pushed many build-versus-buy decisions toward build. A tool a company builds itself then needs upkeep, mostly small, visible changes asked for by the people who use it. Butterneck lets those people ask on a live preview of the running tool, and a developer decides what ships.
+
 ## What the SaaSpocalypse was
 
 The term joins "SaaS" and "apocalypse". It describes the panic in software stocks in early 2026, and the fear behind it: that AI agents could replace many of the SaaS products companies pay for.
