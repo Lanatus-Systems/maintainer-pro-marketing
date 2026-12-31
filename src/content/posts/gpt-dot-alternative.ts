@@ -5,7 +5,7 @@ export const post: BlogPost = {
   title: "GPT Dot alternative for changing an existing app: an honest comparison of OpenAI dots and Butterneck",
   seoTitle: "GPT Dot alternative: OpenAI dots vs Butterneck",
   description:
-    "How OpenAI's dots in ChatGPT (GPT Dot) and Butterneck compare for product teams: always-on agents vs change requests on a running app, pull requests, and pricing.",
+    "How OpenAI's dots in ChatGPT (GPT Dot) and Butterneck compare: always-on agents vs change requests on a running app, pull requests, and pricing.",
   date: "2026-12-24",
   author: "The Butterneck team",
   tags: ["GPT Dot alternative", "OpenAI dots", "comparison", "AI change requests", "product teams"],

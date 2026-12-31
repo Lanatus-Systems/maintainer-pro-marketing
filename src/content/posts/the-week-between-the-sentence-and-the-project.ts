@@ -5,7 +5,7 @@ export const post: BlogPost = {
   title: "The week between the sentence and the project",
   seoTitle: "The week between the sentence and the project",
   description:
-    "A one-line change request turns into a thread: three questions, one screenshot, and a comment that was the real request. Put the sentence on a live preview, let the person who asked look, and a developer decides what ships.",
+    "A one-line change request turns into a thread of questions and screenshots. Put the sentence on a live preview, let the requester look, and a developer decides.",
   date: "2026-12-13",
   updated: "2026-12-15",
   author: "The Butterneck team",

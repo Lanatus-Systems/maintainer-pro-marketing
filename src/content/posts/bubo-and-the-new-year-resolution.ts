@@ -5,7 +5,7 @@ export const post: BlogPost = {
   title: "Bubo and the new year resolution",
   seoTitle: "Bubo and the new year resolution",
   description:
-    "On New Year's Eve, the workshop makes one resolution: stop passing tiny changes through five hands in the dark. Look at the running screen first on a live preview from a connected developer computer, and let a developer review the real diff and decide what ships.",
+    "On New Year's Eve, the workshop resolves to stop passing tiny changes through five hands. Check a live preview first, and a developer reviews the diff and decides.",
   date: "2026-12-22",
   author: "The Butterneck team",
   tags: ["Bubo", "stories", "New Year", "change requests", "live preview", "human in the loop", "product teams"],

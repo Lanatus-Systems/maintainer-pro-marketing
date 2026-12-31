@@ -32,7 +32,7 @@ const PRICING_FAQS = pricingFaqs("USD");
 
 export const metadata = pageMeta({
   title: `Pricing for AI change requests: free Starter, Pro $${usd}`,
-  description: `AI change requests for product teams: Starter free with ${STARTER_INCLUDED_MB} MB of preview traffic; Pro $${usd}/month plus $${gbUsd}/GB after ${PRO_INCLUDED_GB} GB, with a one-month trial. AI runs on your own coding agent plan.`,
+  description: `AI change requests for product teams. Starter is free with ${STARTER_INCLUDED_MB} MB of preview traffic; Pro is $${usd}/month plus $${gbUsd}/GB after ${PRO_INCLUDED_GB} GB. Uses your own coding agent plan.`,
   path: "/pricing",
 });
 

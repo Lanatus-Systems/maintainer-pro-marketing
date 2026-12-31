@@ -5,7 +5,7 @@ export const post: BlogPost = {
   title: "Bubo and the Christmas Eve banner",
   seoTitle: "Bubo and the Christmas Eve banner",
   description:
-    "On Christmas Eve, a well-meaning marketing lead asks for one festive snowflake banner before the holiday rush. It looks right on desktop and breaks the mobile header. Bubo keeps the workshop window shut until the person who asked has looked at a live preview on a connected developer computer, and a developer decides what goes live.",
+    "A festive banner looks right on desktop and breaks the mobile header. Bubo keeps the window shut until the requester checks a live preview and a developer decides.",
   date: "2026-12-22",
   author: "The Butterneck team",
   tags: ["Bubo", "stories", "Christmas", "holiday code freeze", "change requests", "live preview", "product teams"],

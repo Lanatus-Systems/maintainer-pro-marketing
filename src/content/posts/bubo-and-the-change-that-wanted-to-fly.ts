@@ -5,7 +5,7 @@ export const post: BlogPost = {
   title: "Bubo and the change that wanted to fly",
   seoTitle: "Bubo and the change that wanted to fly",
   description:
-    "A small change wants to go live before anyone has looked. Bubo keeps the window shut until the person who asked has seen it on a live preview, and a developer decides what ships.",
+    "A small change wants to go live before anyone looks. Bubo keeps the window shut until the requester sees it on a live preview, and a developer decides what ships.",
   date: "2026-12-11",
   updated: "2026-12-15",
   author: "The Butterneck team",
