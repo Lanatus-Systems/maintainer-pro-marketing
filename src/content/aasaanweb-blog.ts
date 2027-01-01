@@ -25,6 +25,13 @@ export const AASAANWEB_BLOG_FALLBACK_COVER = "/aasaanweb/blog/cover-fallback.png
 
 export const AASAANWEB_POSTS: AasaanWebPostEntry[] = [
   {
+    slug: "indiamart-vs-apni-website",
+    draft: false,
+    date: "2027-01-01",
+    lang: "hi-Latn-IN",
+    author: "AasaanWeb team",
+  },
+  {
     slug: "website-banane-ka-kharcha-kitna-aata-hai",
     draft: false,
     date: "2026-12-31",
